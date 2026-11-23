@@ -1,89 +1,7 @@
 {
-  "last_updated": "11/23/2026, 7:20:16 AM IST",
+  "last_updated": "11/23/2026, 3:52:35 PM IST",
   "source": "AryanStreams Official Feed",
   "events": [
-    {
-      "id": 2471,
-      "title": "CD Guadalajara vs Cruz Azul",
-      "slug": "CD-Guadalajara-vs-Cruz-Azul",
-      "cat": "Football",
-      "status": "ended",
-      "event": {
-        "name": "Liga MX, Apertura",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
-        "teamA": "CD Guadalajara",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1938/image",
-        "teamB": "Cruz Azul",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1947/image",
-        "startTimeIST": "2026-11-23 04:37:00 IST",
-        "endTimeIST": "2026-11-23 06:57:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 2447,
-      "title": "Chicago Fire vs Charlotte FC",
-      "slug": "Chicago-Fire-vs-Charlotte-FC",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "MLS",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "teamA": "Chicago Fire",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2505/image",
-        "teamB": "Charlotte FC",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/404108/image",
-        "startTimeIST": "2026-11-23 05:00:00 IST",
-        "endTimeIST": "2026-11-23 07:20:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "TSN SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
-          "api": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
-        },
-        {
-          "id": 2,
-          "title": "FOX DESPORTS",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-          "api": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
-        },
-        {
-          "id": 3,
-          "title": "FOX SPORTS 1",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/enc/ajfoeddkbz/out/v1/b78800b9b2304879b15843f455836829/cenc.mpd",
-          "api": "f6564ec2aee819046328a0e153be574d:ff46a8a1031eb27ef22576a077c98ab7"
-        }
-      ]
-    },
-    {
-      "id": 2473,
-      "title": "Querétaro FC vs Club Necaxa",
-      "slug": "Querétaro-FC-vs-Club-Necaxa",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "Liga MX, Apertura",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
-        "teamA": "Querétaro FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1951/image",
-        "teamB": "Club Necaxa",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1944/image",
-        "startTimeIST": "2026-11-23 06:40:00 IST",
-        "endTimeIST": "2026-11-23 09:00:00 IST"
-      },
-      "streams": []
-    },
     {
       "id": 2476,
       "title": "Spain U17 vs Fiji U17",
@@ -361,6 +279,46 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/34312/image",
         "startTimeIST": "2026-11-23 23:45:00 IST",
         "endTimeIST": "2026-11-24 02:05:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 2544,
+      "title": "Jong Ajax vs Jong AZ Alkmaar",
+      "slug": "Jong-Ajax-vs-Jong-AZ-Alkmaar",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Eerste Divisie",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/131/image/dark",
+        "teamA": "Jong Ajax",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/46160/image",
+        "teamB": "Jong AZ Alkmaar",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/46161/image",
+        "startTimeIST": "2026-11-24 00:30:00 IST",
+        "endTimeIST": "2026-11-24 02:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 2545,
+      "title": "Jong PSV Eindhoven vs Jong FC Utrecht",
+      "slug": "Jong-PSV-Eindhoven-vs-Jong-FC-Utrecht",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Eerste Divisie",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/131/image/dark",
+        "teamA": "Jong PSV Eindhoven",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/46168/image",
+        "teamB": "Jong FC Utrecht",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/53067/image",
+        "startTimeIST": "2026-11-24 00:30:00 IST",
+        "endTimeIST": "2026-11-24 02:50:00 IST"
       },
       "streams": []
     },
@@ -865,7 +823,7 @@
       "streams": []
     },
     {
-      "id": 2517,
+      "id": 2859,
       "title": "Manchester City vs SSC Napoli",
       "slug": "Manchester-City-vs-SSC-Napoli",
       "cat": "Football",
@@ -885,7 +843,27 @@
       "streams": []
     },
     {
-      "id": 2518,
+      "id": 2863,
+      "title": "Manchester City vs SSC Napoli",
+      "slug": "Manchester-City-vs-SSC-Napoli",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "UEFA Champions League",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "teamA": "Manchester City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
+        "teamB": "SSC Napoli",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2714/image",
+        "startTimeIST": "2026-11-25 01:30:00 IST",
+        "endTimeIST": "2026-11-25 03:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 2860,
       "title": "RB Leipzig vs RC Lens",
       "slug": "RB-Leipzig-vs-RC-Lens",
       "cat": "Football",
@@ -905,7 +883,27 @@
       "streams": []
     },
     {
-      "id": 2519,
+      "id": 2864,
+      "title": "RB Leipzig vs RC Lens",
+      "slug": "RB-Leipzig-vs-RC-Lens",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "UEFA Champions League",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "teamA": "RB Leipzig",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/36360/image",
+        "teamB": "RC Lens",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1648/image",
+        "startTimeIST": "2026-11-25 01:30:00 IST",
+        "endTimeIST": "2026-11-25 03:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 2861,
       "title": "Real Madrid vs PSV Eindhoven",
       "slug": "Real-Madrid-vs-PSV-Eindhoven",
       "cat": "Football",
@@ -925,7 +923,47 @@
       "streams": []
     },
     {
-      "id": 2520,
+      "id": 2865,
+      "title": "Real Madrid vs PSV Eindhoven",
+      "slug": "Real-Madrid-vs-PSV-Eindhoven",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "UEFA Champions League",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "teamA": "Real Madrid",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2829/image",
+        "teamB": "PSV Eindhoven",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2952/image",
+        "startTimeIST": "2026-11-25 01:30:00 IST",
+        "endTimeIST": "2026-11-25 03:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 2862,
+      "title": "ŠK Slovan Bratislava vs Real Betis",
+      "slug": "ŠK-Slovan-Bratislava-vs-Real-Betis",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "UEFA Champions League",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "teamA": "ŠK Slovan Bratislava",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2404/image",
+        "teamB": "Real Betis",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2816/image",
+        "startTimeIST": "2026-11-25 01:30:00 IST",
+        "endTimeIST": "2026-11-25 03:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 2866,
       "title": "ŠK Slovan Bratislava vs Real Betis",
       "slug": "ŠK-Slovan-Bratislava-vs-Real-Betis",
       "cat": "Football",
@@ -1041,6 +1079,186 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/371631/image",
         "startTimeIST": "2026-11-25 19:15:00 IST",
         "endTimeIST": "2026-11-25 21:35:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 2550,
+      "title": "Sabah FK vs FC Barcelona",
+      "slug": "Sabah-FK-vs-FC-Barcelona",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "UEFA Champions League",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "teamA": "Sabah FK",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/267828/image",
+        "teamB": "FC Barcelona",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2817/image",
+        "startTimeIST": "2026-11-25 23:15:00 IST",
+        "endTimeIST": "2026-11-26 01:35:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 2551,
+      "title": "SK Slavia Praha vs Villarreal",
+      "slug": "SK-Slavia-Praha-vs-Villarreal",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "UEFA Champions League",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "teamA": "SK Slavia Praha",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2216/image",
+        "teamB": "Villarreal",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2819/image",
+        "startTimeIST": "2026-11-25 23:15:00 IST",
+        "endTimeIST": "2026-11-26 01:35:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 2552,
+      "title": "Atlético Madrid vs Viking FK",
+      "slug": "Atlético-Madrid-vs-Viking-FK",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "UEFA Champions League",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "teamA": "Atlético Madrid",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2836/image",
+        "teamB": "Viking FK",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1164/image",
+        "startTimeIST": "2026-11-26 01:30:00 IST",
+        "endTimeIST": "2026-11-26 03:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 2553,
+      "title": "Club Brugge KV vs Liverpool FC",
+      "slug": "Club-Brugge-KV-vs-Liverpool-FC",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "UEFA Champions League",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "teamA": "Club Brugge KV",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2888/image",
+        "teamB": "Liverpool FC",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/44/image",
+        "startTimeIST": "2026-11-26 01:30:00 IST",
+        "endTimeIST": "2026-11-26 03:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 2554,
+      "title": "Inter vs VfB Stuttgart",
+      "slug": "Inter-vs-VfB-Stuttgart",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "UEFA Champions League",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "teamA": "Inter",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2697/image",
+        "teamB": "VfB Stuttgart",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2677/image",
+        "startTimeIST": "2026-11-26 01:30:00 IST",
+        "endTimeIST": "2026-11-26 03:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 2555,
+      "title": "LOSC Lille vs FC Bayern München",
+      "slug": "LOSC-Lille-vs-FC-Bayern-München",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "UEFA Champions League",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "teamA": "LOSC Lille",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1643/image",
+        "teamB": "FC Bayern München",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2672/image",
+        "startTimeIST": "2026-11-26 01:30:00 IST",
+        "endTimeIST": "2026-11-26 03:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 2556,
+      "title": "Paris Saint-Germain vs AS Roma",
+      "slug": "Paris-Saint-Germain-vs-AS-Roma",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "UEFA Champions League",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "teamA": "Paris Saint-Germain",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1644/image",
+        "teamB": "AS Roma",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2702/image",
+        "startTimeIST": "2026-11-26 01:30:00 IST",
+        "endTimeIST": "2026-11-26 03:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 2557,
+      "title": "Shakhtar Donetsk vs Fenerbahçe",
+      "slug": "Shakhtar-Donetsk-vs-Fenerbahçe",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "UEFA Champions League",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "teamA": "Shakhtar Donetsk",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3313/image",
+        "teamB": "Fenerbahçe",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3052/image",
+        "startTimeIST": "2026-11-26 01:30:00 IST",
+        "endTimeIST": "2026-11-26 03:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 2558,
+      "title": "Sporting CP vs Manchester United",
+      "slug": "Sporting-CP-vs-Manchester-United",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "UEFA Champions League",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "teamA": "Sporting CP",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3001/image",
+        "teamB": "Manchester United",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/35/image",
+        "startTimeIST": "2026-11-26 01:30:00 IST",
+        "endTimeIST": "2026-11-26 03:50:00 IST"
       },
       "streams": []
     }
