@@ -1,55 +1,15 @@
 {
-  "last_updated": "11/25/2026, 7:28:09 AM IST",
+  "last_updated": "11/25/2026, 4:36:15 PM IST",
   "source": "AryanStreams Official Feed",
-  "football_count": 29,
+  "football_count": 33,
   "cricket_count": 10,
   "events": [
-    {
-      "id": 3776,
-      "title": "San Jose Earthquakes vs Houston Dynamo",
-      "slug": "San-Jose-Earthquakes-vs-Houston-Dynamo",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "MLS",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "teamA": "San Jose Earthquakes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/21825/image",
-        "teamB": "Houston Dynamo",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2508/image",
-        "startTimeIST": "2026-11-25 08:30:00 IST",
-        "endTimeIST": "2026-11-25 10:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 2537,
-      "title": "Melbourne Victory vs Thể Công - Viettel",
-      "slug": "Melbourne-Victory-vs-Thể-Công-Viettel",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "AFC Champions League Two",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
-        "teamA": "Melbourne Victory",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5970/image",
-        "teamB": "Thể Công - Viettel",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/231270/image",
-        "startTimeIST": "2026-11-25 13:15:00 IST",
-        "endTimeIST": "2026-11-25 15:35:00 IST"
-      },
-      "streams": []
-    },
     {
       "id": 2538,
       "title": "Gamba Osaka vs Port FC",
       "slug": "Gamba-Osaka-vs-Port-FC",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "AFC Champions League Elite",
         "category": "Football",
@@ -62,14 +22,29 @@
         "startTimeIST": "2026-11-25 15:30:00 IST",
         "endTimeIST": "2026-11-25 17:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "TAPMAD - AQ",
+          "type": "m3u8",
+          "link": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8",
+          "api": ""
+        },
+        {
+          "id": 2,
+          "title": "FANCODE AQ (IND)",
+          "type": "m3u8",
+          "link": "https://in-mc-vod.fancode.com/mumbai/4248759_english_hls_8e543051a454617_1ta-di_h264/index.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 2539,
       "title": "Kashima Antlers vs Jeonbuk Hyundai Motors",
       "slug": "Kashima-Antlers-vs-Jeonbuk-Hyundai-Motors",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "AFC Champions League Elite",
         "category": "Football",
@@ -82,7 +57,29 @@
         "startTimeIST": "2026-11-25 15:30:00 IST",
         "endTimeIST": "2026-11-25 17:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "SPORTDIGITAL AQ",
+          "type": "m3u8",
+          "link": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8",
+          "api": ""
+        },
+        {
+          "id": 2,
+          "title": "TAPMAD - AQ",
+          "type": "m3u8",
+          "link": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
+          "api": ""
+        },
+        {
+          "id": 3,
+          "title": "FANCODE AQ (IND)",
+          "type": "m3u8",
+          "link": "https://in-mc-vod.fancode.com/mumbai/4248758_english_hls_df11de56b866843_1ta-di_h264/index.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 2540,
@@ -101,6 +98,46 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/7646/image",
         "startTimeIST": "2026-11-25 17:45:00 IST",
         "endTimeIST": "2026-11-25 20:05:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3897,
+      "title": "Ecuador U17 vs South Korea U17",
+      "slug": "Ecuador-U17-vs-South-Korea-U17",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "U17 World Championship",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "teamA": "Ecuador U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/48835/image",
+        "teamB": "South Korea U17",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/22652/image",
+        "startTimeIST": "2026-11-25 18:00:00 IST",
+        "endTimeIST": "2026-11-25 20:20:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3898,
+      "title": "Uganda U17 vs New Caledonia U17",
+      "slug": "Uganda-U17-vs-New-Caledonia-U17",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "U17 World Championship",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "teamA": "Uganda U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1077159/image",
+        "teamB": "New Caledonia U17",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/265146/image",
+        "startTimeIST": "2026-11-25 18:00:00 IST",
+        "endTimeIST": "2026-11-25 20:20:00 IST"
       },
       "streams": []
     },
@@ -425,6 +462,66 @@
       "streams": []
     },
     {
+      "id": 3899,
+      "title": "Bolton Wanderers vs West Bromwich Albion",
+      "slug": "Bolton-Wanderers-vs-West-Bromwich-Albion",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Championship",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "teamA": "Bolton Wanderers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5/image",
+        "teamB": "West Bromwich Albion",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/8/image",
+        "startTimeIST": "2026-11-26 01:15:00 IST",
+        "endTimeIST": "2026-11-26 03:35:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3900,
+      "title": "Burnley vs Birmingham City",
+      "slug": "Burnley-vs-Birmingham-City",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Championship",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "teamA": "Burnley",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6/image",
+        "teamB": "Birmingham City",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/9/image",
+        "startTimeIST": "2026-11-26 01:15:00 IST",
+        "endTimeIST": "2026-11-26 03:35:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3901,
+      "title": "Watford vs Blackburn Rovers",
+      "slug": "Watford-vs-Blackburn-Rovers",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Championship",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "teamA": "Watford",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24/image",
+        "teamB": "Blackburn Rovers",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/46/image",
+        "startTimeIST": "2026-11-26 01:15:00 IST",
+        "endTimeIST": "2026-11-26 03:35:00 IST"
+      },
+      "streams": []
+    },
+    {
       "id": 2552,
       "title": "Atlético Madrid vs Viking FK",
       "slug": "Atlético-Madrid-vs-Viking-FK",
@@ -565,6 +662,26 @@
       "streams": []
     },
     {
+      "id": 3902,
+      "title": "Stoke City vs Millwall",
+      "slug": "Stoke-City-vs-Millwall",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Championship",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "teamA": "Stoke City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/29/image",
+        "teamB": "Millwall",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/25/image",
+        "startTimeIST": "2026-11-26 01:30:00 IST",
+        "endTimeIST": "2026-11-26 03:50:00 IST"
+      },
+      "streams": []
+    },
+    {
       "id": 3888,
       "title": "Atlético Mineiro vs Corinthians",
       "slug": "Atlético-Mineiro-vs-Corinthians",
@@ -589,7 +706,7 @@
       "title": "South Africa vs Bangladesh",
       "slug": "South-Africa-vs-Bangladesh",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "ICC World Test Championship",
         "category": "Cricket",
@@ -607,8 +724,8 @@
           "id": 1,
           "title": "WILLOW - AQ",
           "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/faxkswwplm/out/v1/6360aca9a29e49108a0d7c44fce32af7/cenc.mpd",
-          "api": "2c0a5ca2bcc67426156a65d85d53f5ae:02b0a91443f3b8682dd08912875eeb61"
+          "link": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/fhmmqyl8ck/out/v1/34dd0d9326ac481e816ff0573f59be3b/cenc.mpd",
+          "api": "1b2d04c3583cb8cd35fdf091453a9927:9584b37353992c00415eac1ae42cb3df"
         },
         {
           "id": 2,
@@ -621,7 +738,7 @@
           "id": 3,
           "title": "TAPMAD - AQ",
           "type": "m3u8",
-          "link": "https://serieAleague.akamaized.net/hls/live/2107107/tap-BK-PSL-D1-E/master.m3u8",
+          "link": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
           "api": ""
         },
         {
@@ -649,8 +766,8 @@
           "id": 7,
           "title": "WILLOW S2 - AQ",
           "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/faxkswwplm/out/v1/6360aca9a29e49108a0d7c44fce32af7/cenc.mpd",
-          "api": "2c0a5ca2bcc67426156a65d85d53f5ae:02b0a91443f3b8682dd08912875eeb61"
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/fhmmqyl8ck/out/v1/34dd0d9326ac481e816ff0573f59be3b/cenc.mpd",
+          "api": "1b2d04c3583cb8cd35fdf091453a9927:9584b37353992c00415eac1ae42cb3df"
         },
         {
           "id": 8,
@@ -679,6 +796,13 @@
           "type": "m3u8",
           "link": "https://playztv-apps.pages.dev/ptv-sports/index.m3u8",
           "api": ""
+        },
+        {
+          "id": 12,
+          "title": "FANCODE [IND]",
+          "type": "m3u8",
+          "link": "https://in-mc-vod.fancode.com/mumbai/4250651_english_hls_d4285d152438599_1ta-di_h264/index.m3u8",
+          "api": ""
         }
       ]
     },
@@ -687,7 +811,7 @@
       "title": "Melbourne Renegades Women vs Brisbane Heat Women",
       "slug": "Melbourne-Renegades-Women-vs-Brisbane-Heat-Women",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Women's Big Bash League",
         "category": "Cricket",
@@ -700,14 +824,57 @@
         "startTimeIST": "2026-11-25 13:40:00 IST",
         "endTimeIST": ""
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "WILLOW - AQ",
+          "type": "mpd",
+          "link": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/8s0mwls1j6/out/v1/3af3f6a860de4f43b2867101e5a26cce/cenc.mpd",
+          "api": "26c4fabdcc5a260a6e451538cfb05b78:92f785e2cf78b827cc1505bce8326fac"
+        },
+        {
+          "id": 2,
+          "title": "CRICKET AU AQ",
+          "type": "m3u8",
+          "link": "https://host-64-235-250-99.contentfabric.io/qlibs/ilibBFVVnZD2HsyW1Rmi5atMjddq2NQ/q/hq__2ZSbXCxaSwFFBUKQ6zJP1r1zTb6LraaFvz4JpdbGM499UGTZPdBUaC4QRMnbx4Qgff2KqxypDuiQ/rep/playout/default/hls-aes128/playlist.m3u8?authorization=acssjc6EVhp1qQPKscddSPaexvFJxAWLJVo5ag7d2YUvPsEZBffyWCAhWzaA4z5HiuqESb8bWwFvQy54ymw6HkywYyTp6s5uff5iK1y1RSvJaMh8bFcN3DYuB6J6kZ6oGTG5gTG1aENGxqN8eQL8qpPC9LS2k9i7F26VGQXz8VUtBaRSdJcr56NEzc7EWRyDrv8HhoPmmKTciJBitAoZVMsD2GbUJdJ2GMYqtE6ZoLKPzxVUasxZ5wxED4Bo2LV2XkPUosrY7AoJ5Soj4LbmAzGsi6rQrPki99Zq6UDhuNKSLfAjkH8Sb6fb4ESC1GyAjjvEhcrM2LWtKgYe7RPVSS7vz61SSucYduKsUpRM12LoJCqyk28Zxk9xiyVDr1xrfQs59cQuKVsCqRr1yLVAHn4KPf33n1mpEBCYYcy6SXX6nK1B9CdpxQ2WibrYkpgqAD8RuA6wExpExV8Rk5Cydd5TXcMGFiE1ggWzGxU21LVCdWthwTwSavSpNLgVWvFKvaShPWBAQZ9N5DCjZdz2PKnJqykV6naF5EtphgPNgKRHNsck8v2QM6Z6vQQnf1DiV67C8Y2o3LZpmicjawqqVdLRpsh9VcWGt58FemP19iXdx&sid=07B5BF5786DC",
+          "api": ""
+        },
+        {
+          "id": 3,
+          "title": "TAPMAD - AQ",
+          "type": "m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "api": ""
+        },
+        {
+          "id": 4,
+          "title": "WILLOW HD",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+        },
+        {
+          "id": 5,
+          "title": "TAPMAD HD",
+          "type": "m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "api": ""
+        },
+        {
+          "id": 6,
+          "title": "FANCODE [IND]",
+          "type": "m3u8",
+          "link": "https://in-mc-vod.fancode.com/mumbai/4250419_english_hls_ed10a05d9311864_1ta-di_h264/index.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 1997,
       "title": "Italia T10 2026",
       "slug": "Italia-T10-vs-Italia-T",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Italia T10 2026",
         "category": "Cricket",
@@ -926,9 +1093,9 @@
       ]
     },
     {
-      "id": 3874,
-      "title": "Bangladesh A vs India A",
-      "slug": "Bangladesh-A-vs-India-A",
+      "id": 3892,
+      "title": "Bangladesh A vs Pakistan A",
+      "slug": "Bangladesh-A-vs-Pakistan-A",
       "cat": "Cricket",
       "status": "upcoming",
       "event": {
@@ -938,27 +1105,12 @@
         "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn2rCtrI68Agu71aIWID9YxzlqXN-3c88k4cwPQQhwEA&s=10",
         "teamA": "Bangladesh A",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/187809/image",
-        "teamB": "India A",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+        "teamB": "Pakistan A",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/213104/image",
         "startTimeIST": "2026-11-27 15:30:00 IST",
         "endTimeIST": ""
       },
       "streams": []
-    },
-    {
-      "id": "B0HMNQS3S4",
-      "title": "Womens Big Bash League 2026 - 33rd Match - Melbourne Renegades Women vs Brisbane Heat Women",
-      "slug": "womens-big-bash-league-2026-33rd-match-melbourne-renegades-women-vs-brisbane-heat-women",
-      "cat": "Live Events",
-      "status": "live",
-      "event": {
-        "name": "Womens Big Bash League 2026 - 33rd Match - Melbourne Renegades Women vs Brisbane Heat Women",
-        "category": "Cricket",
-        "teamA": "Team A",
-        "teamB": "Team B",
-        "startTimeIST": ""
-      },
-      "dashStreams": []
     },
     {
       "id": "B0HMC669H2",
@@ -968,6 +1120,21 @@
       "status": "live",
       "event": {
         "name": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India",
+        "category": "Cricket",
+        "teamA": "Team A",
+        "teamB": "Team B",
+        "startTimeIST": ""
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "B0HN5TK1Q2",
+      "title": "Womens Big Bash League 2026 - 34th Match - Sydney Thunder Women vs Adelaide Strikers Women",
+      "slug": "womens-big-bash-league-2026-34th-match-sydney-thunder-women-vs-adelaide-strikers-women",
+      "cat": "Live Events",
+      "status": "live",
+      "event": {
+        "name": "Womens Big Bash League 2026 - 34th Match - Sydney Thunder Women vs Adelaide Strikers Women",
         "category": "Cricket",
         "teamA": "Team A",
         "teamB": "Team B",
