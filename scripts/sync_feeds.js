@@ -635,87 +635,87 @@ async function syncSports() {
 const CRICKET_CHANNELS = {
     willow1: {
         name: 'Willow Cricket HD (Server 1)',
-        url: 'https://trend48.st/live-tv?ch=willow-usa'
+        url: 'https://pijirege.st/live-tv?ch=willow-usa'
     },
     willow2: {
         name: 'Willow Cricket 2 (Server 2)',
-        url: 'https://trend48.st/live-tv?ch=willowxtra-usa'
+        url: 'https://pijirege.st/live-tv?ch=willowxtra-usa'
     },
     willow_usa: {
         name: 'Willow USA (Trend48)',
-        url: 'https://trend48.st/live-tv?ch=willow-usa'
+        url: 'https://pijirege.st/live-tv?ch=willow-usa'
     },
     sky_cricket: {
         name: 'Sky Sports Cricket (UK)',
-        url: 'https://trend48.st/live-tv?ch=skysportscricket-uk'
+        url: 'https://pijirege.st/live-tv?ch=skysportscricket-uk'
     },
     fox_cricket: {
         name: 'Fox Sports 501 (Cricket)',
-        url: 'https://trend48.st/live-tv?ch=foxsports501-au'
+        url: 'https://pijirege.st/live-tv?ch=foxsports501-au'
     },
     supersport_cricket: {
         name: 'SuperSport Cricket (ZA)',
-        url: 'https://trend48.st/live-tv?ch=supersportcricket-za'
+        url: 'https://pijirege.st/live-tv?ch=supersportcricket-za'
     },
     asports: {
         name: 'A Sports HD (Pakistan)',
-        url: 'https://trend48.st/live-tv?ch=asports-pk'
+        url: 'https://pijirege.st/live-tv?ch=asports-pk'
     },
     tensports_pk: {
         name: 'Ten Sports PK',
-        url: 'https://trend48.st/live-tv?ch=tensports-pk'
+        url: 'https://pijirege.st/live-tv?ch=tensports-pk'
     },
     sony_sports: {
         name: 'Sony Sports Ten 1 HD',
-        url: 'https://trend48.st/live-tv?ch=sonyten1-in'
+        url: 'https://pijirege.st/live-tv?ch=sonyten1-in'
     },
     sony_sports_3: {
         name: 'Sony Sports Ten 3 HD',
-        url: 'https://trend48.st/live-tv?ch=sonyten3-in'
+        url: 'https://pijirege.st/live-tv?ch=sonyten3-in'
     },
     sony_sports_5: {
         name: 'Sony Sports Ten 5 HD',
-        url: 'https://trend48.st/live-tv?ch=sonyten5-in'
+        url: 'https://pijirege.st/live-tv?ch=sonyten5-in'
     },
     ptv_sports: {
         name: 'PTV Sports HD',
-        url: 'https://trend48.st/live-tv?ch=ptvsports-pk'
+        url: 'https://pijirege.st/live-tv?ch=ptvsports-pk'
     },
     star_sports1: {
         name: 'Star Sports 1 HD',
-        url: 'https://trend48.st/live-tv?ch=starsports1-in'
+        url: 'https://pijirege.st/live-tv?ch=starsports1-in'
     }
 };
 
 const FOOTBALL_CHANNELS = {
     sky_pl: {
         name: 'Sky Sports Premier League (Server 1)',
-        url: 'https://trend48.st/live-tv?ch=skysportspremierleague-uk'
+        url: 'https://pijirege.st/live-tv?ch=skysportspremierleague-uk'
     },
     sky_main: {
         name: 'Sky Sports Main Event (Server 2)',
-        url: 'https://trend48.st/live-tv?ch=skysportsmainevent-uk'
+        url: 'https://pijirege.st/live-tv?ch=skysportsmainevent-uk'
     },
     tnt1: {
         name: 'TNT Sports 1 (Server 3)',
-        url: 'https://trend48.st/live-tv?ch=tntsports1-uk'
+        url: 'https://pijirege.st/live-tv?ch=tntsports1-uk'
     },
     bein1fr: {
         name: 'beIN Sports 1 FR (Server 4)',
-        url: 'https://trend48.st/live-tv?ch=beinsports1-fr'
+        url: 'https://pijirege.st/live-tv?ch=beinsports1-fr'
     },
     movistar_laliga: {
         name: 'Movistar LaLiga (Server 5)',
-        url: 'https://trend48.st/live-tv?ch=movistarlaliga-es'
+        url: 'https://pijirege.st/live-tv?ch=movistarlaliga-es'
     }
 };
 
 const GENERIC_CHANNELS = {
-    srv1: { name: 'Sky Sports Main Event (Server 1)', url: 'https://trend48.st/live-tv?ch=skysportsmainevent-uk' },
-    srv2: { name: 'TNT Sports 1 (Server 2)', url: 'https://trend48.st/live-tv?ch=tntsports1-uk' },
-    srv3: { name: 'Willow Cricket HD (Server 3)', url: 'https://trend48.st/live-tv?ch=willow-usa' },
-    srv4: { name: 'beIN Sports 1 FR (Server 4)', url: 'https://trend48.st/live-tv?ch=beinsports1-fr' },
-    srv5: { name: 'Sony Sports Ten 1 HD (Server 5)', url: 'https://trend48.st/live-tv?ch=sonyten1-in' }
+    srv1: { name: 'Sky Sports Main Event (Server 1)', url: 'https://pijirege.st/live-tv?ch=skysportsmainevent-uk' },
+    srv2: { name: 'TNT Sports 1 (Server 2)', url: 'https://pijirege.st/live-tv?ch=tntsports1-uk' },
+    srv3: { name: 'Willow Cricket HD (Server 3)', url: 'https://pijirege.st/live-tv?ch=willow-usa' },
+    srv4: { name: 'beIN Sports 1 FR (Server 4)', url: 'https://pijirege.st/live-tv?ch=beinsports1-fr' },
+    srv5: { name: 'Sony Sports Ten 1 HD (Server 5)', url: 'https://pijirege.st/live-tv?ch=sonyten1-in' }
 };
 
 function isWillow1Linear(u) {
