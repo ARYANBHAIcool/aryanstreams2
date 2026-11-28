@@ -1,53 +1,13 @@
 {
-  "last_updated": "11/28/2026, 10:03:50 AM IST",
+  "last_updated": "11/28/2026, 7:04:31 PM IST",
   "source": "AryanStreams Official Feed",
   "events": [
-    {
-      "id": 4030,
-      "title": "Real Salt Lake vs Vancouver Whitecaps",
-      "slug": "Real-Salt-Lake-vs-Vancouver-Whitecaps",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "MLS",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "teamA": "Real Salt Lake",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5133/image",
-        "teamB": "Vancouver Whitecaps",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/22010/image",
-        "startTimeIST": "2026-11-28 08:30:00 IST",
-        "endTimeIST": "2026-11-28 10:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 4367,
-      "title": "Central Coast Mariners vs Auckland FC",
-      "slug": "Central-Coast-Mariners-vs-Auckland-FC",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "A-League Men",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "teamA": "Central Coast Mariners",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5966/image",
-        "teamB": "Auckland FC",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/800224/image",
-        "startTimeIST": "2026-11-28 14:10:00 IST",
-        "endTimeIST": "2026-11-28 16:30:00 IST"
-      },
-      "streams": []
-    },
     {
       "id": 4031,
       "title": "Hertha BSC vs Karlsruher SC",
       "slug": "Hertha-BSC-vs-Karlsruher-SC",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "2. Bundesliga",
         "category": "Football",
@@ -60,14 +20,22 @@
         "startTimeIST": "2026-11-28 17:30:00 IST",
         "endTimeIST": "2026-11-28 19:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "SKY BUNDESLIGA - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd",
+          "api": "42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e"
+        }
+      ]
     },
     {
       "id": 4032,
       "title": "Holstein Kiel vs 1. FC Kaiserslautern",
       "slug": "Holstein-Kiel-vs-1.-FC-Kaiserslautern",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "2. Bundesliga",
         "category": "Football",
@@ -80,14 +48,22 @@
         "startTimeIST": "2026-11-28 17:30:00 IST",
         "endTimeIST": "2026-11-28 19:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "SKY BUNDESLIGA - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uvs2xhdiej/out/v1/433bf6d117f7498bbec46459d95e4856/cenc.mpd",
+          "api": "eb5d2d0b9a495fd6d6e3564017b4114c:e6c14d3d9c6b4f3933991cb90324f1da"
+        }
+      ]
     },
     {
       "id": 4033,
       "title": "SG Dynamo Dresden vs FC St. Pauli",
       "slug": "SG-Dynamo-Dresden-vs-FC-St.-Pauli",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "2. Bundesliga",
         "category": "Football",
@@ -100,14 +76,22 @@
         "startTimeIST": "2026-11-28 17:30:00 IST",
         "endTimeIST": "2026-11-28 19:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "beIN SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        }
+      ]
     },
     {
       "id": 4638,
       "title": "Al-Hazem vs Al-Nassr",
       "slug": "Al-Hazem-vs-Al-Nassr",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Saudi Pro League",
         "category": "Football",
@@ -120,14 +104,29 @@
         "startTimeIST": "2026-11-28 17:45:00 IST",
         "endTimeIST": "2026-11-28 20:05:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "SPORTDIGITAL FUSSBALL - AQ",
+          "type": "mpd",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        },
+        {
+          "id": 2,
+          "title": "FOX DESPORTS HD",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+          "api": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
+        }
+      ]
     },
     {
       "id": 4639,
       "title": "Blackburn Rovers vs Charlton Athletic",
       "slug": "Blackburn-Rovers-vs-Charlton-Athletic",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Championship",
         "category": "Football",
@@ -140,14 +139,22 @@
         "startTimeIST": "2026-11-28 18:00:00 IST",
         "endTimeIST": "2026-11-28 20:20:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "PLAYZ TV LIVE",
+          "type": "m3u8",
+          "link": "https://www.rtmpcdn.com/live/c6aaf932-9ba9-4f5a-b154-a9de997c9be4.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 4640,
       "title": "Lincoln City vs Wolverhampton",
       "slug": "Lincoln-City-vs-Wolverhampton",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Championship",
         "category": "Football",
@@ -160,14 +167,22 @@
         "startTimeIST": "2026-11-28 18:00:00 IST",
         "endTimeIST": "2026-11-28 20:20:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "PARAMOUNT+ - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/x6ginyunf7/out/v1/ed32e46a405247b7a8f07c9f8d4391fb/cenc.mpd",
+          "api": "64fcc9ada4b24f5f671f04b0599ac141:2207c97243479b71f98ff8a2eb778de8"
+        }
+      ]
     },
     {
       "id": 4641,
       "title": "Preston North End vs Norwich City",
       "slug": "Preston-North-End-vs-Norwich-City",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Championship",
         "category": "Football",
@@ -180,14 +195,22 @@
         "startTimeIST": "2026-11-28 18:00:00 IST",
         "endTimeIST": "2026-11-28 20:20:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "beIN ENGLISH - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd?",
+          "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
+        }
+      ]
     },
     {
       "id": 4013,
       "title": "Real Betis vs Rayo Vallecano",
       "slug": "Real-Betis-vs-Rayo-Vallecano",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "LaLiga",
         "category": "Football",
@@ -200,14 +223,22 @@
         "startTimeIST": "2026-11-28 18:30:00 IST",
         "endTimeIST": "2026-11-28 20:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "PREMIER SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "api": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        }
+      ]
     },
     {
       "id": 4232,
       "title": "UD Las Palmas vs FC Andorra",
       "slug": "UD-Las-Palmas-vs-FC-Andorra",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "LaLiga 2",
         "category": "Football",
@@ -220,7 +251,15 @@
         "startTimeIST": "2026-11-28 18:30:00 IST",
         "endTimeIST": "2026-11-28 20:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "LALIGA HYPEMOTION ES - AQ",
+          "type": "mpd",
+          "link": "https://cache4.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "api": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+        }
+      ]
     },
     {
       "id": 4642,
@@ -683,7 +722,7 @@
       "streams": []
     },
     {
-      "id": 5298,
+      "id": 6437,
       "title": "Angers vs RC Lens",
       "slug": "Angers-vs-RC-Lens",
       "cat": "Football",
@@ -703,7 +742,7 @@
       "streams": []
     },
     {
-      "id": 5307,
+      "id": 6446,
       "title": "Angers vs RC Lens",
       "slug": "Angers-vs-RC-Lens",
       "cat": "Football",
@@ -943,7 +982,7 @@
       "streams": []
     },
     {
-      "id": 5299,
+      "id": 6438,
       "title": "Le Mans vs LOSC Lille",
       "slug": "Le-Mans-vs-LOSC-Lille",
       "cat": "Football",
@@ -963,7 +1002,7 @@
       "streams": []
     },
     {
-      "id": 5308,
+      "id": 6447,
       "title": "Le Mans vs LOSC Lille",
       "slug": "Le-Mans-vs-LOSC-Lille",
       "cat": "Football",
@@ -983,7 +1022,7 @@
       "streams": []
     },
     {
-      "id": 5300,
+      "id": 6439,
       "title": "OGC Nice vs Troyes",
       "slug": "OGC-Nice-vs-Troyes",
       "cat": "Football",
@@ -1003,7 +1042,7 @@
       "streams": []
     },
     {
-      "id": 5309,
+      "id": 6448,
       "title": "OGC Nice vs Troyes",
       "slug": "OGC-Nice-vs-Troyes",
       "cat": "Football",
@@ -1023,7 +1062,7 @@
       "streams": []
     },
     {
-      "id": 5301,
+      "id": 6440,
       "title": "Paris Saint-Germain vs Lorient",
       "slug": "Paris-Saint-Germain-vs-Lorient",
       "cat": "Football",
@@ -1043,7 +1082,7 @@
       "streams": []
     },
     {
-      "id": 5310,
+      "id": 6449,
       "title": "Paris Saint-Germain vs Lorient",
       "slug": "Paris-Saint-Germain-vs-Lorient",
       "cat": "Football",
@@ -1183,6 +1222,26 @@
       "streams": []
     },
     {
+      "id": 5500,
+      "title": "Atlas FC vs CD Toluca",
+      "slug": "Atlas-FC-vs-CD-Toluca",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Liga MX, Apertura",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
+        "teamA": "Atlas FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1949/image",
+        "teamB": "CD Toluca",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1931/image",
+        "startTimeIST": "2026-11-29 06:30:00 IST",
+        "endTimeIST": "2026-11-29 08:50:00 IST"
+      },
+      "streams": []
+    },
+    {
       "id": 4674,
       "title": "Los Angeles FC vs St.Louis City",
       "slug": "Los-Angeles-FC-vs-St.Louis-City",
@@ -1263,7 +1322,7 @@
       "streams": []
     },
     {
-      "id": 5302,
+      "id": 6441,
       "title": "Udinese vs Fiorentina",
       "slug": "Udinese-vs-Fiorentina",
       "cat": "Football",
@@ -1283,7 +1342,7 @@
       "streams": []
     },
     {
-      "id": 5311,
+      "id": 6450,
       "title": "Udinese vs Fiorentina",
       "slug": "Udinese-vs-Fiorentina",
       "cat": "Football",
@@ -1303,7 +1362,7 @@
       "streams": []
     },
     {
-      "id": 5303,
+      "id": 6442,
       "title": "Everton vs Liverpool FC",
       "slug": "Everton-vs-Liverpool-FC",
       "cat": "Football",
@@ -1323,7 +1382,7 @@
       "streams": []
     },
     {
-      "id": 5312,
+      "id": 6451,
       "title": "Everton vs Liverpool FC",
       "slug": "Everton-vs-Liverpool-FC",
       "cat": "Football",
@@ -1363,7 +1422,7 @@
       "streams": []
     },
     {
-      "id": 5304,
+      "id": 6443,
       "title": "1. FC Magdeburg vs Energie Cottbus",
       "slug": "1.-FC-Magdeburg-vs-Energie-Cottbus",
       "cat": "Football",
@@ -1383,7 +1442,7 @@
       "streams": []
     },
     {
-      "id": 5313,
+      "id": 6452,
       "title": "1. FC Magdeburg vs Energie Cottbus",
       "slug": "1.-FC-Magdeburg-vs-Energie-Cottbus",
       "cat": "Football",
@@ -1403,7 +1462,7 @@
       "streams": []
     },
     {
-      "id": 5305,
+      "id": 6444,
       "title": "Eintracht Braunschweig vs VfL Wolfsburg",
       "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
       "cat": "Football",
@@ -1423,7 +1482,7 @@
       "streams": []
     },
     {
-      "id": 5314,
+      "id": 6453,
       "title": "Eintracht Braunschweig vs VfL Wolfsburg",
       "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
       "cat": "Football",
@@ -1483,7 +1542,7 @@
       "streams": []
     },
     {
-      "id": 5306,
+      "id": 6445,
       "title": "Valencia vs Osasuna",
       "slug": "Valencia-vs-Osasuna",
       "cat": "Football",
@@ -1503,7 +1562,7 @@
       "streams": []
     },
     {
-      "id": 5315,
+      "id": 6454,
       "title": "Valencia vs Osasuna",
       "slug": "Valencia-vs-Osasuna",
       "cat": "Football",
