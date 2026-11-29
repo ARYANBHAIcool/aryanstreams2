@@ -1,115 +1,7 @@
 {
-  "last_updated": "11/29/2026, 7:50:09 AM IST",
+  "last_updated": "11/29/2026, 4:11:57 PM IST",
   "source": "AryanStreams Official Feed",
   "events": [
-    {
-      "id": 4673,
-      "title": "Botafogo vs Bahia",
-      "slug": "Botafogo-vs-Bahia",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "Campeonato Brasileiro Série A",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-        "teamA": "Botafogo",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1958/image",
-        "teamB": "Bahia",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1955/image",
-        "startTimeIST": "2026-11-29 05:30:00 IST",
-        "endTimeIST": "2026-11-29 07:50:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "PREMIERE BR - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd?",
-          "api": "56b79c1782b30e6b6fc973b0e8fd4104:fa38aaa865a57eda7c77444697ba8ed3"
-        }
-      ]
-    },
-    {
-      "id": 5500,
-      "title": "Atlas FC vs CD Toluca",
-      "slug": "Atlas-FC-vs-CD-Toluca",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "Liga MX, Apertura",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
-        "teamA": "Atlas FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1949/image",
-        "teamB": "CD Toluca",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1931/image",
-        "startTimeIST": "2026-11-29 06:30:00 IST",
-        "endTimeIST": "2026-11-29 08:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 4674,
-      "title": "Los Angeles FC vs St.Louis City",
-      "slug": "Los-Angeles-FC-vs-St.Louis-City",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "MLS",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "teamA": "Los Angeles FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/274650/image",
-        "teamB": "St.Louis City",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/407803/image",
-        "startTimeIST": "2026-11-29 07:00:00 IST",
-        "endTimeIST": "2026-11-29 09:20:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 4675,
-      "title": "Wellington Phoenix vs Adelaide United",
-      "slug": "Wellington-Phoenix-vs-Adelaide-United",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "A-League Men",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "teamA": "Wellington Phoenix",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/7568/image",
-        "teamB": "Adelaide United",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2946/image",
-        "startTimeIST": "2026-11-29 07:30:00 IST",
-        "endTimeIST": "2026-11-29 09:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 4676,
-      "title": "Portland Timbers vs FC Dallas",
-      "slug": "Portland-Timbers-vs-FC-Dallas",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "MLS",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "teamA": "Portland Timbers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22007/image",
-        "teamB": "FC Dallas",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2512/image",
-        "startTimeIST": "2026-11-29 09:00:00 IST",
-        "endTimeIST": "2026-11-29 11:20:00 IST"
-      },
-      "streams": []
-    },
     {
       "id": 4677,
       "title": "FC Goa vs Kerala Blasters",
@@ -1047,26 +939,6 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/468403/image",
         "startTimeIST": "2026-11-30 19:00:00 IST",
         "endTimeIST": "2026-11-30 21:20:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 4672,
-      "title": "FC Cincinnati vs Nashville SC",
-      "slug": "FC-Cincinnati-vs-Nashville-SC",
-      "cat": "Football",
-      "status": "ended",
-      "event": {
-        "name": "MLS",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "teamA": "FC Cincinnati",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/215167/image",
-        "teamB": "Nashville SC",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/337612/image",
-        "startTimeIST": "2026-11-29 05:00:00 IST",
-        "endTimeIST": "2026-11-29 07:20:00 IST"
       },
       "streams": []
     }
