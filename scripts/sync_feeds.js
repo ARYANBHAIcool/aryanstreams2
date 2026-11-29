@@ -635,27 +635,27 @@ async function syncSports() {
 const CRICKET_CHANNELS = {
     willow1: {
         name: 'Willow Cricket HD (Server 1)',
-        url: 'https://pijirege.st/live-tv?ch=willow-usa'
+        url: 'https://shoewiki.click/spd8gpoh-6586'
     },
     willow2: {
         name: 'Willow Cricket 2 (Server 2)',
-        url: 'https://pijirege.st/live-tv?ch=willowxtra-usa'
+        url: 'https://shoewiki.click/14quawd5-8819'
     },
     willow_usa: {
         name: 'Willow USA (Trend48)',
-        url: 'https://pijirege.st/live-tv?ch=willow-usa'
+        url: 'https://shoewiki.click/spd8gpoh-6586'
     },
     sky_cricket: {
         name: 'Sky Sports Cricket (UK)',
-        url: 'https://pijirege.st/live-tv?ch=skysportscricket-uk'
+        url: 'https://shoewiki.click/qfx4038p-95'
     },
     fox_cricket: {
         name: 'Fox Sports 501 (Cricket)',
-        url: 'https://pijirege.st/live-tv?ch=foxsports501-au'
+        url: 'https://shoewiki.click/imifneoj-1417'
     },
     supersport_cricket: {
         name: 'SuperSport Cricket (ZA)',
-        url: 'https://pijirege.st/live-tv?ch=supersportcricket-za'
+        url: 'https://shoewiki.click/77jkgpj2-8058'
     },
     asports: {
         name: 'A Sports HD (Pakistan)',
@@ -667,15 +667,15 @@ const CRICKET_CHANNELS = {
     },
     sony_sports: {
         name: 'Sony Sports Ten 1 HD',
-        url: 'https://pijirege.st/live-tv?ch=sonyten1-in'
+        url: 'https://shoewiki.click/toarnao3-525'
     },
     sony_sports_3: {
         name: 'Sony Sports Ten 3 HD',
-        url: 'https://pijirege.st/live-tv?ch=sonyten3-in'
+        url: 'https://shoewiki.click/iit0e7qs-6560'
     },
     sony_sports_5: {
         name: 'Sony Sports Ten 5 HD',
-        url: 'https://pijirege.st/live-tv?ch=sonyten5-in'
+        url: 'https://shoewiki.click/oay9sxar-3985'
     },
     ptv_sports: {
         name: 'PTV Sports HD',
@@ -690,32 +690,32 @@ const CRICKET_CHANNELS = {
 const FOOTBALL_CHANNELS = {
     sky_pl: {
         name: 'Sky Sports Premier League (Server 1)',
-        url: 'https://pijirege.st/live-tv?ch=skysportspremierleague-uk'
+        url: 'https://shoewiki.click/kzd3hrqz-4314'
     },
     sky_main: {
         name: 'Sky Sports Main Event (Server 2)',
-        url: 'https://pijirege.st/live-tv?ch=skysportsmainevent-uk'
+        url: 'https://shoewiki.click/n58ajgfx-472'
     },
     tnt1: {
         name: 'TNT Sports 1 (Server 3)',
-        url: 'https://pijirege.st/live-tv?ch=tntsports1-uk'
+        url: 'https://shoewiki.click/e0lyrkhr-1002'
     },
     bein1fr: {
         name: 'beIN Sports 1 FR (Server 4)',
-        url: 'https://pijirege.st/live-tv?ch=beinsports1-fr'
+        url: 'https://shoewiki.click/gbw09ann-983'
     },
     movistar_laliga: {
         name: 'Movistar LaLiga (Server 5)',
-        url: 'https://pijirege.st/live-tv?ch=movistarlaliga-es'
+        url: 'https://shoewiki.click/vowrwhdn-2491'
     }
 };
 
 const GENERIC_CHANNELS = {
-    srv1: { name: 'Sky Sports Main Event (Server 1)', url: 'https://pijirege.st/live-tv?ch=skysportsmainevent-uk' },
-    srv2: { name: 'TNT Sports 1 (Server 2)', url: 'https://pijirege.st/live-tv?ch=tntsports1-uk' },
-    srv3: { name: 'Willow Cricket HD (Server 3)', url: 'https://pijirege.st/live-tv?ch=willow-usa' },
-    srv4: { name: 'beIN Sports 1 FR (Server 4)', url: 'https://pijirege.st/live-tv?ch=beinsports1-fr' },
-    srv5: { name: 'Sony Sports Ten 1 HD (Server 5)', url: 'https://pijirege.st/live-tv?ch=sonyten1-in' }
+    srv1: { name: 'Sky Sports Main Event (Server 1)', url: 'https://shoewiki.click/n58ajgfx-472' },
+    srv2: { name: 'TNT Sports 1 (Server 2)', url: 'https://shoewiki.click/e0lyrkhr-1002' },
+    srv3: { name: 'Willow Cricket HD (Server 3)', url: 'https://shoewiki.click/spd8gpoh-6586' },
+    srv4: { name: 'beIN Sports 1 FR (Server 4)', url: 'https://shoewiki.click/gbw09ann-983' },
+    srv5: { name: 'Sony Sports Ten 1 HD (Server 5)', url: 'https://shoewiki.click/toarnao3-525' }
 };
 
 function isWillow1Linear(u) {
