@@ -1095,8 +1095,28 @@ async function syncEvents() {
             fetchJson('https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json')
         ]);
 
-        const footballEvents = (fbV6 && fbV6.events && fbV6.events.length > 0) ? fbV6.events : ((fbV5 && fbV5.events) || []);
-        let cricketEvents = (crV6 && crV6.events && crV6.events.length > 0) ? crV6.events : ((crV5 && crV5.events) || []);
+        const isActiveEvent = (ev) => {
+            if (!ev) return false;
+            const st = String(ev.status || '').toLowerCase();
+            if (st === 'ended' || st === 'finished' || st === 'completed') return false;
+            const parseIst = (s) => {
+                if (!s) return 0;
+                const m = String(s).match(/^(\d{4})-(\d{2})-(\d{2})[\sT](\d{2}):(\d{2})(?::(\d{2}))?/);
+                return m ? new Date(`${m[1]}-${m[2]}-${m[3]}T${m[4]}:${m[5]}:${m[6] || '00'}+05:30`).getTime() : (new Date(s).getTime() || 0);
+            };
+            const endMs = parseIst(ev.event && ev.event.endTimeIST);
+            const startMs = parseIst(ev.event && ev.event.startTimeIST);
+            const nowMs = Date.now();
+            if (endMs > 0 && nowMs > endMs + 15 * 60 * 1000) return false;
+            if (!endMs && st !== 'live' && startMs > 0) {
+                const maxDur = ((ev.cat || '').toLowerCase().includes('cricket') || (ev.event && String(ev.event.category || '').toLowerCase() === 'cricket')) ? 9 * 3600 * 1000 : 3.5 * 3600 * 1000;
+                if (nowMs > startMs + maxDur) return false;
+            }
+            return true;
+        };
+
+        const footballEvents = ((fbV6 && fbV6.events && fbV6.events.length > 0) ? fbV6.events : ((fbV5 && fbV5.events) || [])).filter(isActiveEvent);
+        let cricketEvents = ((crV6 && crV6.events && crV6.events.length > 0) ? crV6.events : ((crV5 && crV5.events) || [])).filter(isActiveEvent);
 
         if (srhadyWillow && srhadyWillow.Matches && Array.isArray(srhadyWillow.Matches)) {
             srhadyWillow.Matches.forEach(m => {

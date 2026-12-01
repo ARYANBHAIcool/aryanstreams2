@@ -370,6 +370,58 @@
         return new Date(y + '-' + m + '-' + d + 'T' + h + ':' + min + ':' + s + '-05:00').getTime();
     }
 
+    function parseIstTime(str) {
+        if (!str) return 0;
+        var match = String(str).match(/^(\d{4})-(\d{2})-(\d{2})[\sT](\d{2}):(\d{2})(?::(\d{2}))?/);
+        if (match) {
+            return new Date(match[1] + '-' + match[2] + '-' + match[3] + 'T' + match[4] + ':' + match[5] + ':' + (match[6] || '00') + '+05:30').getTime();
+        }
+        return new Date(str).getTime() || 0;
+    }
+
+    function parseFutxTime(str) {
+        if (!str) return 0;
+        var s = String(str).trim();
+        if (/(?:Z|[+-]\d{2}:?\d{2})$/i.test(s)) return new Date(s).getTime() || 0;
+        return new Date(s + '+03:00').getTime() || 0;
+    }
+
+    function getMatchDurationMs(cat) {
+        var c = (cat || 'football').toLowerCase();
+        if (c === 'cricket') return 9 * 3600 * 1000;
+        if (c === 'f1' || c === 'motor-sports' || c === 'motorsports' || c === 'fights' || c === 'american-football' || c === 'nfl') {
+            return 4 * 3600 * 1000;
+        }
+        return 3.25 * 3600 * 1000;
+    }
+
+    function isMatchExpired(matchOrStart, endMs, isLiveExplicit, cat, now) {
+        now = now || Date.now();
+        var startMs = matchOrStart;
+        if (typeof matchOrStart === 'object' && matchOrStart !== null) {
+            if (matchOrStart.alwaysLive) return false;
+            if (matchOrStart.status === 'ended') return true;
+            startMs = matchOrStart.date || 0;
+            endMs = matchOrStart.endDate || 0;
+            isLiveExplicit = matchOrStart.isLiveExplicit === true;
+            cat = matchOrStart.category;
+        }
+        if (endMs > 0) {
+            return now > (endMs + 15 * 60 * 1000);
+        }
+        if (isLiveExplicit) {
+            // Safety cap even for upstream-flagged live rows if stale for >14h
+            if (startMs > 0 && now > startMs + Math.max(getMatchDurationMs(cat), 12 * 3600 * 1000)) {
+                return true;
+            }
+            return false;
+        }
+        if (startMs > 0) {
+            return now > (startMs + getMatchDurationMs(cat));
+        }
+        return false;
+    }
+
     function mapTimGenre(genreId) {
         var map = {
             1: 'football',
@@ -487,11 +539,11 @@
         var pTrendyLive = fetch('https://trendy48.online/api/matches/live', { signal: signal }).then(function (r) { return r.json(); }).catch(function () { return []; });
         var pTimStreams = fetch('https://tim-streams.com/api/live-upcoming', { signal: signal }).then(function (r) { return r.json(); }).catch(function () { return { events: [] }; });
         var pTimChannels = fetchTimChannelMap(signal);
-        var pAdilFootball = fetch(basePrefix + 'data/events/football.json', { signal: signal }).then(function (r) { return r.ok ? r.json() : Promise.reject(); }).catch(function () {
-            return fetch('https://sonujson-v6.pages.dev/Data/events/football.json', { signal: signal }).then(function (r) { return r.json(); });
+        var pAdilFootball = fetch('https://sonujson-v6.pages.dev/Data/events/football.json', { signal: signal }).then(function (r) { return r.ok ? r.json() : Promise.reject(); }).catch(function () {
+            return fetch(basePrefix + 'data/events/football.json', { signal: signal }).then(function (r) { return r.json(); });
         }).catch(function () { return { events: [] }; });
-        var pAdilCricket = fetch(basePrefix + 'data/events/cricket.json', { signal: signal }).then(function (r) { return r.ok ? r.json() : Promise.reject(); }).catch(function () {
-            return fetch('https://sonujson-v6.pages.dev/Data/events/cricket.json', { signal: signal }).then(function (r) { return r.json(); });
+        var pAdilCricket = fetch('https://sonujson-v6.pages.dev/Data/events/cricket.json', { signal: signal }).then(function (r) { return r.ok ? r.json() : Promise.reject(); }).catch(function () {
+            return fetch(basePrefix + 'data/events/cricket.json', { signal: signal }).then(function (r) { return r.json(); });
         }).catch(function () { return { events: [] }; });
         var pFutxFootball = fetch('https://www.futbol-x.xyz/api/football.json', { signal: signal }).then(function (r) { return r.json(); }).catch(function () { return { streams: [] }; });
         var pFutxFights = fetch('https://www.futbol-x.xyz/api/fights.json', { signal: signal }).then(function (r) { return r.json(); }).catch(function () { return { streams: [] }; });
@@ -503,6 +555,7 @@
             pAdilFootball, pAdilCricket,
             pFutxFootball, pFutxFights, pFutxBasket, pFutxMotor
         ]).then(function (results) {
+            var now = Date.now();
             var tToday = Array.isArray(results[0]) ? results[0] : [];
             var tLive = Array.isArray(results[1]) ? results[1] : [];
             var timData = results[2] || { events: [] };
@@ -521,20 +574,27 @@
 
             var unified = [];
 
-            // 1. Trendy48 with Category-Aware Broadcaster Servers
+            // 1. Trendy48 with Category-Aware Broadcaster Servers (skipping expired fixtures)
             tToday.forEach(function (m) {
                 if (!m || !m.title) return;
-                var teams = extractTeams(m.title);
                 var cat = (m.category || 'football').toLowerCase();
                 if (cat === 'motor-sports' || cat === 'motorsports' || /formula\s*1|\bf1\b/i.test(m.id + ' ' + m.title)) {
                     cat = 'f1';
                 }
+                var isLiveExplicit = liveMatchesMap[m.id] === true;
+                var startMs = m.date || 0;
+                if (isMatchExpired(startMs, 0, isLiveExplicit, cat, now)) return;
+
+                var teams = extractTeams(m.title);
                 unified.push({
                     id: m.id,
                     title: m.title,
                     category: cat,
-                    date: m.date || 0,
-                    isLive: liveMatchesMap[m.id] === true,
+                    date: startMs,
+                    endDate: startMs > 0 ? (startMs + getMatchDurationMs(cat)) : 0,
+                    alwaysLive: startMs === 0,
+                    isLiveExplicit: isLiveExplicit,
+                    isLive: isLiveExplicit,
                     teams: teams,
                     sources: getTrendyMasterServers(m, timChannelMap)
                 });
@@ -544,12 +604,14 @@
             var timEvents = (timData && Array.isArray(timData.events)) ? timData.events : [];
             timEvents.forEach(function (te) {
                 if (!te || !te.name) return;
+                var cat = mapTimGenre(te.genre);
+                var startTime = parseEstTime(te.time);
+                if (isMatchExpired(startTime, 0, false, cat, now)) return;
+
                 var teams = extractTeams(te.name);
                 var target = unified.find(function (m) { return isSameMatch(m.teams, teams); });
 
-                var startTime = parseEstTime(te.time);
-                var now = Date.now();
-                var isLive = (startTime > 0 && now >= (startTime - 5 * 60 * 1000) && now <= (startTime + 150 * 60 * 1000));
+                var isLive = (startTime > 0 && now >= (startTime - 5 * 60 * 1000) && now <= (startTime + getMatchDurationMs(cat)));
 
                 if (!target) {
                     var cleanTitle = te.name;
@@ -560,8 +622,10 @@
                     target = {
                         id: 'tim-' + (te.url || Math.random().toString(36).substring(7)),
                         title: cleanTitle,
-                        category: mapTimGenre(te.genre),
+                        category: cat,
                         date: startTime,
+                        endDate: startTime > 0 ? (startTime + getMatchDurationMs(cat)) : 0,
+                        isLiveExplicit: false,
                         isLive: isLive,
                         teams: teams,
                         sources: []
@@ -595,12 +659,22 @@
                 }
             });
 
-            // 3. AdilX (Football & Cricket DASH / HLS)
+            // 3. AdilX (Football & Cricket DASH / HLS — skips ended & expired matches)
             var adilEvents = [].concat(aFootball.events || [], aCricket.events || []);
             adilEvents.forEach(function (ev) {
+                var status = (ev.status || '').toLowerCase();
+                if (status === 'ended' || status === 'finished' || status === 'completed') return;
+
+                var cat = (ev.event && ev.event.category ? ev.event.category : (ev.cat === 'Cricket' ? 'cricket' : 'football')).toLowerCase();
+                var startMs = (ev.event && ev.event.startTimeIST) ? parseIstTime(ev.event.startTimeIST) : 0;
+                var endMs = (ev.event && ev.event.endTimeIST) ? parseIstTime(ev.event.endTimeIST) : 0;
+                var isLive = status === 'live';
+
+                if (isMatchExpired(startMs, endMs, isLive, cat, now)) return;
+
                 var teamA = (ev.event && ev.event.teamA) || '';
                 var teamB = (ev.event && ev.event.teamB) || '';
-                var title = (teamA && teamB) ? (teamA + ' vs ' + teamB) : (ev.title || (ev.event && ev.event.name) || 'Live Match');
+                var title = (teamA && teamB && teamA.toLowerCase() !== teamB.toLowerCase()) ? (teamA + ' vs ' + teamB) : (ev.title || (ev.event && ev.event.name) || 'Live Match');
                 var teams = { t1: cleanTeam(teamA), t2: cleanTeam(teamB) };
                 if (!teams.t1 && !teams.t2) {
                     var p = extractTeams(title);
@@ -609,43 +683,52 @@
                 }
 
                 var target = unified.find(function (m) { return isSameMatch(m.teams, teams); });
-                var isLive = ev.status === 'live';
 
                 if (!target) {
                     target = {
                         id: 'adil-' + (ev.id || ev.slug || Math.random().toString(36).substring(7)),
                         title: title,
-                        category: (ev.event && ev.event.category ? ev.event.category : (ev.cat === 'Cricket' ? 'cricket' : 'football')).toLowerCase(),
-                        date: (ev.event && ev.event.startTimeIST) ? new Date(ev.event.startTimeIST).getTime() : 0,
+                        category: cat,
+                        date: startMs,
+                        endDate: endMs || (startMs > 0 ? startMs + getMatchDurationMs(cat) : 0),
+                        isLiveExplicit: isLive,
                         isLive: isLive,
                         teams: teams,
                         sources: []
                     };
                     unified.push(target);
-                } else if (isLive) {
-                    target.isLive = true;
+                } else {
+                    if (isLive) { target.isLive = true; target.isLiveExplicit = true; }
+                    if (endMs && (!target.endDate || endMs > target.endDate)) target.endDate = endMs;
                 }
 
-                if (Array.isArray(ev.dashStreams)) {
-                    ev.dashStreams.forEach(function (ds) {
-                        if (!ds.url) return;
-                        var isDash = ds.type === 'dash' || ds.url.indexOf('.mpd') !== -1;
-                        var pUrl = shakaBase + '?mpd=' + encodeURIComponent(ds.url) + (isDash && ds.key ? '&key=' + encodeURIComponent(ds.key) : '');
+                var adilStreams = [].concat(
+                    Array.isArray(ev.dashStreams) ? ev.dashStreams : [],
+                    Array.isArray(ev.streams) ? ev.streams : []
+                );
+                adilStreams.forEach(function (ds) {
+                    var streamUrl = (ds && (ds.url || ds.link) || '').trim();
+                    if (!streamUrl) return;
+                    var streamKey = (ds.key || ds.api || '').trim();
+                    var isDash = ds.type === 'dash' || ds.type === 'mpd' || streamUrl.indexOf('.mpd') !== -1;
+                    var pUrl = shakaBase + '?mpd=' + encodeURIComponent(streamUrl) + (isDash && streamKey ? '&key=' + encodeURIComponent(streamKey) : '');
 
-                        target.sources.push({
-                            index: target.sources.length + 1,
-                            name: 'Server ' + (target.sources.length + 1),
-                            detail: ds.title ? ('AdilX ' + ds.title) : (isDash ? 'AdilX UHD (DASH)' : 'AdilX HD'),
-                            type: isDash ? 'dash' : 'hls',
-                            url: ds.url,
-                            key: ds.key,
-                            playerUrl: pUrl
-                        });
+                    var alreadyExists = target.sources.some(function (s) { return s.url === streamUrl; });
+                    if (alreadyExists) return;
+
+                    target.sources.push({
+                        index: target.sources.length + 1,
+                        name: 'Server ' + (target.sources.length + 1),
+                        detail: ds.title ? ('AdilX ' + ds.title) : (isDash ? 'AdilX UHD (DASH)' : 'AdilX HD'),
+                        type: isDash ? 'dash' : 'hls',
+                        url: streamUrl,
+                        key: streamKey,
+                        playerUrl: pUrl
                     });
-                }
+                });
             });
 
-            // 4. Futbol-X (Football, Fights, Basketball, Motorsports)
+            // 4. Futbol-X (Football, Fights, Basketball, Motorsports — UTC+03:00 aware expiry)
             var fxCats = [
                 { cat: 'football', data: fFootball },
                 { cat: 'fights', data: fFights },
@@ -662,28 +745,35 @@
 
                     streams.forEach(function (s) {
                         if (!s.name) return;
+                        var cat = (s.tag && /f1/i.test(s.tag)) ? 'f1' : (c.cat || s.tag || 'football').toLowerCase();
+                        var startTime = s.starts_at ? parseFutxTime(s.starts_at) : 0;
+                        var endTime = s.ends_at ? parseFutxTime(s.ends_at) : (startTime > 0 ? startTime + getMatchDurationMs(cat) : 0);
+                        var alwaysLive = s.always_live === 1;
+
+                        if (!alwaysLive && isMatchExpired(startTime, endTime, false, cat, now)) return;
+
                         var teams = extractTeams(s.name);
                         var target = unified.find(function (m) { return isSameMatch(m.teams, teams); });
-
-                        var now = Date.now();
-                        var startTime = s.starts_at ? new Date(s.starts_at).getTime() : 0;
-                        var endTime = s.ends_at ? new Date(s.ends_at).getTime() : (startTime + 10800000);
-                        var isLive = s.always_live === 1 || (startTime > 0 && now >= startTime && now <= endTime);
+                        var isLive = alwaysLive || (startTime > 0 && now >= startTime && now <= endTime);
 
                         if (!target) {
                             target = {
                                 id: 'futx-' + (s.uri_name || Math.random().toString(36).substring(7)),
                                 title: s.name,
-                                category: (s.tag && /f1/i.test(s.tag)) ? 'f1' : (c.cat || s.tag || 'football').toLowerCase(),
+                                category: cat,
                                 date: startTime,
+                                endDate: endTime,
+                                alwaysLive: alwaysLive,
+                                isLiveExplicit: false,
                                 isLive: isLive,
                                 poster: s.poster,
                                 teams: teams,
                                 sources: []
                             };
                             unified.push(target);
-                        } else if (isLive) {
-                            target.isLive = true;
+                        } else {
+                            if (isLive) target.isLive = true;
+                            if (endTime && (!target.endDate || endTime > target.endDate)) target.endDate = endTime;
                         }
 
                         var livePage = s.uri_name ? ('https://www.futbol-x.xyz/live/' + encodeURIComponent(s.uri_name)) : '';
@@ -721,14 +811,15 @@
                 });
             });
 
-            // 5. Finalize sequential server numbers everywhere
-            unified.forEach(function (m) {
-                if (Array.isArray(m.sources)) {
-                    m.sources.forEach(function (s, idx) {
-                        s.index = idx + 1;
-                        s.name = 'Server ' + (idx + 1);
-                    });
-                }
+            // 5. Drop any expired or sourceless matches and finalize sequential server numbers
+            unified = unified.filter(function (m) {
+                if (!m || !Array.isArray(m.sources) || m.sources.length === 0) return false;
+                if (isMatchExpired(m, 0, false, m.category, now)) return false;
+                m.sources.forEach(function (s, idx) {
+                    s.index = idx + 1;
+                    s.name = 'Server ' + (idx + 1);
+                });
+                return true;
             });
 
             return {
@@ -838,6 +929,10 @@
         extractTeams: extractTeams,
         isSameMatch: isSameMatch,
         parseEstTime: parseEstTime,
+        parseIstTime: parseIstTime,
+        parseFutxTime: parseFutxTime,
+        getMatchDurationMs: getMatchDurationMs,
+        isMatchExpired: isMatchExpired,
         mapTimGenre: mapTimGenre,
         resolveChannelBySlug: resolveChannelBySlug,
         refreshChannelUrl: refreshChannelUrl,

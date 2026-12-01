@@ -772,9 +772,12 @@
 
         <div id="error-view" class="hidden">
             <div class="err-icon">📡</div>
-            <h2>Stream Offline</h2>
-            <p>Please check the channel link or join our social channels for updates and fresh backup streams.</p>
-            <a href="https://t.me/aryanstreams" target="_blank" class="btn-signal">Join Telegram</a>
+            <h2 id="error-title">Stream Offline</h2>
+            <p id="error-desc">Please check the channel link or join our social channels for updates and fresh backup streams.</p>
+            <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+                <a href="asop/index.html" class="btn-signal" style="background:#f97316;color:#000;">Live Matches (ASOP)</a>
+                <a href="https://t.me/aryanstreams" target="_blank" class="btn-signal">Join Telegram</a>
+            </div>
         </div>
     </main>
 
@@ -1232,38 +1235,6 @@
             "foxcricket":       { type: "iframe", name: "Fox Sports 501 (Cricket)",          url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvaW1pZm5lb2otMTQxNw" },
             "sonysports":       { type: "iframe", name: "Sony Sports Network",               url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvdG9hcm5hbzMtNTI1" },
 
-            // Australia vs South Africa Live Stream Aliases
-            "ausvssa":                         { type: "iframe", name: "Australia vs South Africa - 2nd Test (Willow HD)", url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvc3BkOGdwb2gtNjU4Ng" },
-            "aussavsa":                        { type: "iframe", name: "Australia vs South Africa - 2nd Test (Willow HD)", url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvc3BkOGdwb2gtNjU4Ng" },
-            "aus_vs_sa":                       { type: "iframe", name: "Australia vs South Africa - 2nd Test (Willow HD)", url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvc3BkOGdwb2gtNjU4Ng" },
-            "savsaus":                         { type: "iframe", name: "Australia vs South Africa - 2nd Test (Willow HD)", url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvc3BkOGdwb2gtNjU4Ng" },
-            "sa_vs_aus":                       { type: "iframe", name: "Australia vs South Africa - 2nd Test (Willow HD)", url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvc3BkOGdwb2gtNjU4Ng" },
-            "australia":                       { type: "iframe", name: "Australia vs South Africa - 2nd Test (Willow HD)", url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvc3BkOGdwb2gtNjU4Ng" },
-            "southafrica":                     { type: "iframe", name: "Australia vs South Africa - 2nd Test (Willow HD)", url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvc3BkOGdwb2gtNjU4Ng" },
-            "b0hfwwjwh6":                      { type: "iframe", name: "Australia vs South Africa - 2nd Test (Willow HD)", url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvc3BkOGdwb2gtNjU4Ng" },
-            "match-b0hfwwjwh6":                { type: "iframe", name: "Australia vs South Africa - 2nd Test (Willow HD)", url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvc3BkOGdwb2gtNjU4Ng" },
-
-            // Pakistan vs Sri Lanka Live Stream Aliases (Willow Cricket 2)
-            "pakvssl":                         { type: "iframe", name: "Pakistan vs Sri Lanka - 1st ODI (Willow Cricket 2)", url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvMTRxdWF3ZDUtODgxOQ" },
-            "pak_vs_sl":                       { type: "iframe", name: "Pakistan vs Sri Lanka - 1st ODI (Willow Cricket 2)", url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvMTRxdWF3ZDUtODgxOQ" },
-            "pakistan":                        { type: "iframe", name: "Pakistan vs Sri Lanka - 1st ODI (Willow Cricket 2)", url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvMTRxdWF3ZDUtODgxOQ" },
-            "srilanka":                        { type: "iframe", name: "Pakistan vs Sri Lanka - 1st ODI (Willow Cricket 2)", url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvMTRxdWF3ZDUtODgxOQ" },
-            "slvspak":                         { type: "iframe", name: "Pakistan vs Sri Lanka - 1st ODI (Willow Cricket 2)", url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvMTRxdWF3ZDUtODgxOQ" },
-            "pakvsl":                          { type: "iframe", name: "Pakistan vs Sri Lanka - 1st ODI (Willow Cricket 2)", url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvMTRxdWF3ZDUtODgxOQ" },
-            "b0hmql4njs":                      { type: "iframe", name: "Pakistan vs Sri Lanka - 1st ODI (Willow Cricket 2)", url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvMTRxdWF3ZDUtODgxOQ" },
-            "match-b0hmql4njs":                { type: "iframe", name: "Pakistan vs Sri Lanka - 1st ODI (Willow Cricket 2)", url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvMTRxdWF3ZDUtODgxOQ" },
-            "pakvssl_sky":                     { type: "iframe", name: "Pakistan vs Sri Lanka (Sky Sports Cricket)",        url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvcWZ4NDAzOHAtOTU" },
-            "pakvssl_sony":                    { type: "iframe", name: "Pakistan vs Sri Lanka (Sony Sports Network)",        url: "https://bintv-sources.pages.dev/?id=aHR0cHM6Ly9laGdlbWJ4ZS5jZmQvYmludHYvdG9hcm5hbzMtNTI1" },
-
-            // ── AJ Auxerre vs. Paris FC (Ligue 1 - StreamCorner) ──────────────
-            "auxerre_vs_paris":                { type: "iframe", name: "AJ Auxerre vs. Paris FC - Source 1 (beIN Sports)", url: "https://amazon.com.getsugatensho.sbs/charlie?p=hy2werj4erpxgmz4g44eoodei5scw5dvm4vtg7jwjmzfyqdaifatenr3ie4xyr2kerbtmscai5yx2qdum5eswojleqqxiklsoj4hcrblna7ems3uja2ugsj4orewm6bzezduqq3dg46wqodumzqhu6tqpuvsk4zdl43ucst4emsuayrvhm3uayd3gyssokskei7sw4zboaveonjyiquhg6t6muzt4ykbgb3t4rjtmrtea5jfinruim3bgyquszs7obcdartuinrheykehu4ta5shg5rd4p2dhbrecmdainrxs7lzjjasusdumayeqyschbquq6t3jbycuqjvonfswr34ir6egjlxpu2dsjl4oq6dgilspi4ceolumrdck6seov2t4sbfir2cgjbceequcyr7hjcuasrzoi2gms33pevcgirehi4dukr6grfxcncjhu3cgp2apazcqojepj6wirzfgystoi3wh57em7r3merdmsl3pz6ck5t2incssrschv4uaod5ejrx2qlqff7gcyttobfsk6j2hq6ggsdehbecsplgmy5su4dunbste2bzizzheorgji3gms24l4vcc624jjocuolbi5stkzlqgmsucxcchv6cq43dgbdhck2beryxwoj2oarukszigzqwo6d2efugi4lbpyqxyodvgjpsw5rfmasxk53coavduxzsgy3dwx2ipzcd4qbgpm4xa52cjbudkyjsiesx2rr7gu6euzciifyhkk3umm4ccsseie6emztaorescrdeiz2sm5drgrsgqqzker2x2kzzozbceizel53sgpkamnzgmojsom7espzvmb3eajlil46texdtey7cuy3gjiygeqj2pjscq7b7ou6cu524efeuuzj2gnsd6rleofpugsclef5ekptagrzxuqkljfzhiqr6mnrwgrrefaud2kt4fnstu7khlr3ug2btfb2sqosdh42dapl5hirf65dgof2dqy3vpvfxkzligvdhsrs7hv5dq43fojbxujd2pqsxc2dyirrge7lrmyzemnbzhz5skn35hbqeaqb3ey4umrt5oqugiolfo43ewq3xhvdtqizwja7hoszhpvdgamrsez3wqnbumvcxqszymy6dm4dbi5ft4nlsem5sg4d6hbasusdaoq3genrdevshqmzqmr2ccy32hz2cssrshb3xaqtroquee4shhqydsplxh5eggyjtfa2t2ycghvpuanjkoz2so4luhi7t2zcgpavdam3hoerugmtwfiqtkp2hhjsvyi3xpy5uux2kiurwgp2fpryx24dilqsugxd5pa4eaijghfydsxbjl5euqmq&player=bitmovin" },
-            "auxerre_vs_paris1":               { type: "iframe", name: "AJ Auxerre vs. Paris FC - Source 1 (beIN Sports)", url: "https://amazon.com.getsugatensho.sbs/charlie?p=hy2werj4erpxgmz4g44eoodei5scw5dvm4vtg7jwjmzfyqdaifatenr3ie4xyr2kerbtmscai5yx2qdum5eswojleqqxiklsoj4hcrblna7ems3uja2ugsj4orewm6bzezduqq3dg46wqodumzqhu6tqpuvsk4zdl43ucst4emsuayrvhm3uayd3gyssokskei7sw4zboaveonjyiquhg6t6muzt4ykbgb3t4rjtmrtea5jfinruim3bgyquszs7obcdartuinrheykehu4ta5shg5rd4p2dhbrecmdainrxs7lzjjasusdumayeqyschbquq6t3jbycuqjvonfswr34ir6egjlxpu2dsjl4oq6dgilspi4ceolumrdck6seov2t4sbfir2cgjbceequcyr7hjcuasrzoi2gms33pevcgirehi4dukr6grfxcncjhu3cgp2apazcqojepj6wirzfgystoi3wh57em7r3merdmsl3pz6ck5t2incssrschv4uaod5ejrx2qlqff7gcyttobfsk6j2hq6ggsdehbecsplgmy5su4dunbste2bzizzheorgji3gms24l4vcc624jjocuolbi5stkzlqgmsucxcchv6cq43dgbdhck2beryxwoj2oarukszigzqwo6d2efugi4lbpyqxyodvgjpsw5rfmasxk53coavduxzsgy3dwx2ipzcd4qbgpm4xa52cjbudkyjsiesx2rr7gu6euzciifyhkk3umm4ccsseie6emztaorescrdeiz2sm5drgrsgqqzker2x2kzzozbceizel53sgpkamnzgmojsom7espzvmb3eajlil46texdtey7cuy3gjiygeqj2pjscq7b7ou6cu524efeuuzj2gnsd6rleofpugsclef5ekptagrzxuqkljfzhiqr6mnrwgrrefaud2kt4fnstu7khlr3ug2btfb2sqosdh42dapl5hirf65dgof2dqy3vpvfxkzligvdhsrs7hv5dq43fojbxujd2pqsxc2dyirrge7lrmyzemnbzhz5skn35hbqeaqb3ey4umrt5oqugiolfo43ewq3xhvdtqizwja7hoszhpvdgamrsez3wqnbumvcxqszymy6dm4dbi5ft4nlsem5sg4d6hbasusdaoq3genrdevshqmzqmr2ccy32hz2cssrshb3xaqtroquee4shhqydsplxh5eggyjtfa2t2ycghvpuanjkoz2so4luhi7t2zcgpavdam3hoerugmtwfiqtkp2hhjsvyi3xpy5uux2kiurwgp2fpryx24dilqsugxd5pa4eaijghfydsxbjl5euqmq&player=bitmovin" },
-            "auxerre_vs_paris2":               { type: "iframe", name: "AJ Auxerre vs. Paris FC - Source 2 (Ligue 1+ FR)",  url: "https://amazon.com.getsugatensho.sbs/beta?p=mzohyrbemj2uc4zwov2ua43cpbqss6kkejegozdxojptmpteezdxcnsfee3ts4bjmbftu4jxpfrdiozyibqtk4jdjjedi5r5precgmskgyrecijbe55tox2defpwmjdqpi5egy3vivogeslieqrcs5ztfnasc4dhpnthyprdmq2dw7dgmyswapjdgj4swqzqff3so5jtou7we434hvqdikrwgjbwkkrtgmquoortgb3ukm3smj7heq3revydgrrhl56dg7rbjirtuybzhzbgmqcejb2dkmdvo54donl2prreek3qh43h4otypbqci4zvhquxcjkcibcxqiklhv6usn3vgvrxykzehuqxczj2m4uf6kdemvbdkm3tpq4ew5dbondhqnbgmmvsenrknb6ea4s7jn6eursil45dy4d2oiqx2zk7oy4xuqbjou3gkrjeibuciz2jpqsdsrcajj6ci7ryhbrxwrr3grrgqx2boesegn2coeruqkzsgzzvymbqijucgydvm46cwscag5zhw5bepesdsisfhrscsqsceq7wezlwiq2sgs34l55hy5ttmzzx4rzcivbdgkzlmqvemmdroq7eaprcg5dhs6dapith2ptrgzysent3pvbhgjjeozzsupj2hvrcux2leftdkjzlezftwkrfimstsozfezfci7sijbdt4pkfh5bwc7rzem5eondug4zum7dbmndxyxdei4regnbzjeydu5tsfi3cwpjtmj7hik3te5zxi4jggmzt2olvjm5tyqldoauf66lvprbhso2epvytqr3hivqtizrzgj3gosj5fiuh2ob4gqvgcqdspiuegpzqevrhc53givrugjrhej3cusjumr2waycley7tm5dzfi2hmrr6enocsqtupyva&player=bitmovin" },
-            "auxerre":                         { type: "iframe", name: "AJ Auxerre vs. Paris FC - Source 1 (beIN Sports)", url: "https://amazon.com.getsugatensho.sbs/charlie?p=hy2werj4erpxgmz4g44eoodei5scw5dvm4vtg7jwjmzfyqdaifatenr3ie4xyr2kerbtmscai5yx2qdum5eswojleqqxiklsoj4hcrblna7ems3uja2ugsj4orewm6bzezduqq3dg46wqodumzqhu6tqpuvsk4zdl43ucst4emsuayrvhm3uayd3gyssokskei7sw4zboaveonjyiquhg6t6muzt4ykbgb3t4rjtmrtea5jfinruim3bgyquszs7obcdartuinrheykehu4ta5shg5rd4p2dhbrecmdainrxs7lzjjasusdumayeqyschbquq6t3jbycuqjvonfswr34ir6egjlxpu2dsjl4oq6dgilspi4ceolumrdck6seov2t4sbfir2cgjbceequcyr7hjcuasrzoi2gms33pevcgirehi4dukr6grfxcncjhu3cgp2apazcqojepj6wirzfgystoi3wh57em7r3merdmsl3pz6ck5t2incssrschv4uaod5ejrx2qlqff7gcyttobfsk6j2hq6ggsdehbecsplgmy5su4dunbste2bzizzheorgji3gms24l4vcc624jjocuolbi5stkzlqgmsucxcchv6cq43dgbdhck2beryxwoj2oarukszigzqwo6d2efugi4lbpyqxyodvgjpsw5rfmasxk53coavduxzsgy3dwx2ipzcd4qbgpm4xa52cjbudkyjsiesx2rr7gu6euzciifyhkk3umm4ccsseie6emztaorescrdeiz2sm5drgrsgqqzker2x2kzzozbceizel53sgpkamnzgmojsom7espzvmb3eajlil46texdtey7cuy3gjiygeqj2pjscq7b7ou6cu524efeuuzj2gnsd6rleofpugsclef5ekptagrzxuqkljfzhiqr6mnrwgrrefaud2kt4fnstu7khlr3ug2btfb2sqosdh42dapl5hirf65dgof2dqy3vpvfxkzligvdhsrs7hv5dq43fojbxujd2pqsxc2dyirrge7lrmyzemnbzhz5skn35hbqeaqb3ey4umrt5oqugiolfo43ewq3xhvdtqizwja7hoszhpvdgamrsez3wqnbumvcxqszymy6dm4dbi5ft4nlsem5sg4d6hbasusdaoq3genrdevshqmzqmr2ccy32hz2cssrshb3xaqtroquee4shhqydsplxh5eggyjtfa2t2ycghvpuanjkoz2so4luhi7t2zcgpavdam3hoerugmtwfiqtkp2hhjsvyi3xpy5uux2kiurwgp2fpryx24dilqsugxd5pa4eaijghfydsxbjl5euqmq&player=bitmovin" },
-            "parisfc":                         { type: "iframe", name: "AJ Auxerre vs. Paris FC - Source 1 (beIN Sports)", url: "https://amazon.com.getsugatensho.sbs/charlie?p=hy2werj4erpxgmz4g44eoodei5scw5dvm4vtg7jwjmzfyqdaifatenr3ie4xyr2kerbtmscai5yx2qdum5eswojleqqxiklsoj4hcrblna7ems3uja2ugsj4orewm6bzezduqq3dg46wqodumzqhu6tqpuvsk4zdl43ucst4emsuayrvhm3uayd3gyssokskei7sw4zboaveonjyiquhg6t6muzt4ykbgb3t4rjtmrtea5jfinruim3bgyquszs7obcdartuinrheykehu4ta5shg5rd4p2dhbrecmdainrxs7lzjjasusdumayeqyschbquq6t3jbycuqjvonfswr34ir6egjlxpu2dsjl4oq6dgilspi4ceolumrdck6seov2t4sbfir2cgjbceequcyr7hjcuasrzoi2gms33pevcgirehi4dukr6grfxcncjhu3cgp2apazcqojepj6wirzfgystoi3wh57em7r3merdmsl3pz6ck5t2incssrschv4uaod5ejrx2qlqff7gcyttobfsk6j2hq6ggsdehbecsplgmy5su4dunbste2bzizzheorgji3gms24l4vcc624jjocuolbi5stkzlqgmsucxcchv6cq43dgbdhck2beryxwoj2oarukszigzqwo6d2efugi4lbpyqxyodvgjpsw5rfmasxk53coavduxzsgy3dwx2ipzcd4qbgpm4xa52cjbudkyjsiesx2rr7gu6euzciifyhkk3umm4ccsseie6emztaorescrdeiz2sm5drgrsgqqzker2x2kzzozbceizel53sgpkamnzgmojsom7espzvmb3eajlil46texdtey7cuy3gjiygeqj2pjscq7b7ou6cu524efeuuzj2gnsd6rleofpugsclef5ekptagrzxuqkljfzhiqr6mnrwgrrefaud2kt4fnstu7khlr3ug2btfb2sqosdh42dapl5hirf65dgof2dqy3vpvfxkzligvdhsrs7hv5dq43fojbxujd2pqsxc2dyirrge7lrmyzemnbzhz5skn35hbqeaqb3ey4umrt5oqugiolfo43ewq3xhvdtqizwja7hoszhpvdgamrsez3wqnbumvcxqszymy6dm4dbi5ft4nlsem5sg4d6hbasusdaoq3genrdevshqmzqmr2ccy32hz2cssrshb3xaqtroquee4shhqydsplxh5eggyjtfa2t2ycghvpuanjkoz2so4luhi7t2zcgpavdam3hoerugmtwfiqtkp2hhjsvyi3xpy5uux2kiurwgp2fpryx24dilqsugxd5pa4eaijghfydsxbjl5euqmq&player=bitmovin" },
-            "5e5dea16e2eee90b365eff3d98aa1a57":        { type: "iframe", name: "AJ Auxerre vs. Paris FC - Source 1 (beIN Sports)", url: "https://amazon.com.getsugatensho.sbs/charlie?p=hy2werj4erpxgmz4g44eoodei5scw5dvm4vtg7jwjmzfyqdaifatenr3ie4xyr2kerbtmscai5yx2qdum5eswojleqqxiklsoj4hcrblna7ems3uja2ugsj4orewm6bzezduqq3dg46wqodumzqhu6tqpuvsk4zdl43ucst4emsuayrvhm3uayd3gyssokskei7sw4zboaveonjyiquhg6t6muzt4ykbgb3t4rjtmrtea5jfinruim3bgyquszs7obcdartuinrheykehu4ta5shg5rd4p2dhbrecmdainrxs7lzjjasusdumayeqyschbquq6t3jbycuqjvonfswr34ir6egjlxpu2dsjl4oq6dgilspi4ceolumrdck6seov2t4sbfir2cgjbceequcyr7hjcuasrzoi2gms33pevcgirehi4dukr6grfxcncjhu3cgp2apazcqojepj6wirzfgystoi3wh57em7r3merdmsl3pz6ck5t2incssrschv4uaod5ejrx2qlqff7gcyttobfsk6j2hq6ggsdehbecsplgmy5su4dunbste2bzizzheorgji3gms24l4vcc624jjocuolbi5stkzlqgmsucxcchv6cq43dgbdhck2beryxwoj2oarukszigzqwo6d2efugi4lbpyqxyodvgjpsw5rfmasxk53coavduxzsgy3dwx2ipzcd4qbgpm4xa52cjbudkyjsiesx2rr7gu6euzciifyhkk3umm4ccsseie6emztaorescrdeiz2sm5drgrsgqqzker2x2kzzozbceizel53sgpkamnzgmojsom7espzvmb3eajlil46texdtey7cuy3gjiygeqj2pjscq7b7ou6cu524efeuuzj2gnsd6rleofpugsclef5ekptagrzxuqkljfzhiqr6mnrwgrrefaud2kt4fnstu7khlr3ug2btfb2sqosdh42dapl5hirf65dgof2dqy3vpvfxkzligvdhsrs7hv5dq43fojbxujd2pqsxc2dyirrge7lrmyzemnbzhz5skn35hbqeaqb3ey4umrt5oqugiolfo43ewq3xhvdtqizwja7hoszhpvdgamrsez3wqnbumvcxqszymy6dm4dbi5ft4nlsem5sg4d6hbasusdaoq3genrdevshqmzqmr2ccy32hz2cssrshb3xaqtroquee4shhqydsplxh5eggyjtfa2t2ycghvpuanjkoz2so4luhi7t2zcgpavdam3hoerugmtwfiqtkp2hhjsvyi3xpy5uux2kiurwgp2fpryx24dilqsugxd5pa4eaijghfydsxbjl5euqmq&player=bitmovin" },
-            "match-5e5dea16e2eee90b365eff3d98aa1a57":  { type: "iframe", name: "AJ Auxerre vs. Paris FC - Source 1 (beIN Sports)", url: "https://amazon.com.getsugatensho.sbs/charlie?p=hy2werj4erpxgmz4g44eoodei5scw5dvm4vtg7jwjmzfyqdaifatenr3ie4xyr2kerbtmscai5yx2qdum5eswojleqqxiklsoj4hcrblna7ems3uja2ugsj4orewm6bzezduqq3dg46wqodumzqhu6tqpuvsk4zdl43ucst4emsuayrvhm3uayd3gyssokskei7sw4zboaveonjyiquhg6t6muzt4ykbgb3t4rjtmrtea5jfinruim3bgyquszs7obcdartuinrheykehu4ta5shg5rd4p2dhbrecmdainrxs7lzjjasusdumayeqyschbquq6t3jbycuqjvonfswr34ir6egjlxpu2dsjl4oq6dgilspi4ceolumrdck6seov2t4sbfir2cgjbceequcyr7hjcuasrzoi2gms33pevcgirehi4dukr6grfxcncjhu3cgp2apazcqojepj6wirzfgystoi3wh57em7r3merdmsl3pz6ck5t2incssrschv4uaod5ejrx2qlqff7gcyttobfsk6j2hq6ggsdehbecsplgmy5su4dunbste2bzizzheorgji3gms24l4vcc624jjocuolbi5stkzlqgmsucxcchv6cq43dgbdhck2beryxwoj2oarukszigzqwo6d2efugi4lbpyqxyodvgjpsw5rfmasxk53coavduxzsgy3dwx2ipzcd4qbgpm4xa52cjbudkyjsiesx2rr7gu6euzciifyhkk3umm4ccsseie6emztaorescrdeiz2sm5drgrsgqqzker2x2kzzozbceizel53sgpkamnzgmojsom7espzvmb3eajlil46texdtey7cuy3gjiygeqj2pjscq7b7ou6cu524efeuuzj2gnsd6rleofpugsclef5ekptagrzxuqkljfzhiqr6mnrwgrrefaud2kt4fnstu7khlr3ug2btfb2sqosdh42dapl5hirf65dgof2dqy3vpvfxkzligvdhsrs7hv5dq43fojbxujd2pqsxc2dyirrge7lrmyzemnbzhz5skn35hbqeaqb3ey4umrt5oqugiolfo43ewq3xhvdtqizwja7hoszhpvdgamrsez3wqnbumvcxqszymy6dm4dbi5ft4nlsem5sg4d6hbasusdaoq3genrdevshqmzqmr2ccy32hz2cssrshb3xaqtroquee4shhqydsplxh5eggyjtfa2t2ycghvpuanjkoz2so4luhi7t2zcgpavdam3hoerugmtwfiqtkp2hhjsvyi3xpy5uux2kiurwgp2fpryx24dilqsugxd5pa4eaijghfydsxbjl5euqmq&player=bitmovin" },
-
             // ── TNT Sports Network (UK) ──────────────────────────────────────
             "tnt1":             { type: "iframe", name: "TNT Sports 1 HD",                 url: "shaka_player.html?mpd=https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd&kid=69a5aa835a061ce64a630d1046727e40&key=d02feac8a999bd06bf4059bf33411749" },
             "tnt2":             { type: "iframe", name: "TNT Sports 2 HD",                 url: "shaka_player.html?mpd=https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd&kid=f3df7843080ae743bf865dc5fdf64c68&key=567c863bc12eb74788ea74888c042e1b" },
@@ -1301,7 +1272,6 @@
             "beinsports4":      { type: "iframe", name: "beIN Sports 4 MENA HD",             url: "https://shoewiki.click/pxx4l615-6526" },
             "psg":              { type: "iframe", name: "Paris Saint-Germain (beIN Sports USA)", url: "https://shoewiki.click/9shjacii-7101" },
             "psg_web":          { type: "iframe", name: "Paris Saint-Germain (beIN Sports USA)", url: "https://shoewiki.click/9shjacii-7101" },
-            "psgvslyon":        { type: "iframe", name: "PSG vs Lyon (beIN Sports USA)",     url: "https://shoewiki.click/9shjacii-7101" },
             "parissaintgermain":{ type: "iframe", name: "Paris Saint-Germain (beIN Sports USA)", url: "https://shoewiki.click/9shjacii-7101" },
 
             "beinus_direct":    { type: "iframe", name: "beIN Sports USA (Direct Embed)",    url: "https://shoewiki.click/9shjacii-7101" },
@@ -1388,189 +1358,24 @@
             "psg4":             { type: "iframe", name: "Paris Saint-Germain (Server 4 - beIN 2 France)", url: "https://shoewiki.click/ahl77cgo-3597" },
             "psg5":             { type: "iframe", name: "Paris Saint-Germain (Server 5 - beIN 2 MENA)", url: "https://shoewiki.click/klk0j7p2-3347" },
             "psg6":             { type: "iframe", name: "Paris Saint-Germain (Server 6 - beIN 3 MENA)", url: "https://shoewiki.click/ketbclv0-4795" },
-            "psg5":             { type: "iframe", name: "Paris Saint-Germain (Server 5 - beIN 2 MENA)", url: "https://shoewiki.click/klk0j7p2-3347" },
-            "psg6":             { type: "iframe", name: "Paris Saint-Germain (Server 6 - beIN 3 MENA)", url: "https://shoewiki.click/ketbclv0-4795" },
             "psg_web":          { type: "iframe", name: "Paris Saint-Germain (beIN USA Web)", url: "https://shoewiki.click/9shjacii-7101" },
             "parissaintgermain":{ type: "iframe", name: "Paris Saint-Germain (beIN Sports USA HD)", url: "https://shoewiki.click/9shjacii-7101" },
             "paris_saint_germain": { type: "iframe", name: "Paris Saint-Germain (beIN Sports USA HD)", url: "https://shoewiki.click/9shjacii-7101" },
 
-            // PSG Matches (Lyon, Le Havre, Monaco, etc. - all routed to permanent direct HD)
-            "psgvslyon":        { type: "iframe", name: "Paris Saint-Germain vs Lyon (beIN Sports USA)", url: "https://shoewiki.click/9shjacii-7101" },
-            "psgvslyon1":       { type: "iframe", name: "Paris Saint-Germain vs Lyon (beIN Sports USA)", url: "https://shoewiki.click/9shjacii-7101" },
-            "psgvslyon2":       { type: "iframe", name: "Paris Saint-Germain vs Lyon (beIN 1 France)", url: "https://shoewiki.click/gbw09ann-983" },
-            "psgvslyon3":       { type: "iframe", name: "Paris Saint-Germain vs Lyon (beIN 1 MENA)", url: "https://shoewiki.click/gh9m7u89-8471" },
-            "psgvslyon4":       { type: "iframe", name: "Paris Saint-Germain vs Lyon (beIN 2 France)", url: "https://shoewiki.click/ahl77cgo-3597" },
-            "m-paris-saint-germain-vs-lyon-1025": { type: "iframe", name: "Paris Saint-Germain vs Lyon (beIN Sports USA)", url: "https://shoewiki.click/9shjacii-7101" },
-            "m-le-havre-ac-vs-paris-saint-germain-1030": { type: "iframe", name: "Paris Saint-Germain (beIN Sports USA)", url: "https://shoewiki.click/9shjacii-7101" },
-            "lehavrevspsg":     { type: "iframe", name: "Paris Saint-Germain (beIN Sports USA)", url: "https://shoewiki.click/9shjacii-7101" },
-            "lehavrevspsg1":    { type: "iframe", name: "Paris Saint-Germain (beIN Sports USA)", url: "https://shoewiki.click/9shjacii-7101" },
-            "lehavrevspsg2":    { type: "iframe", name: "Paris Saint-Germain (beIN 1 France)", url: "https://shoewiki.click/gbw09ann-983" },
-            "psgvslehavre":     { type: "iframe", name: "Paris Saint-Germain (beIN Sports USA)", url: "https://shoewiki.click/9shjacii-7101" },
-            "psgvslehavre1":    { type: "iframe", name: "Paris Saint-Germain (beIN Sports USA)", url: "https://shoewiki.click/9shjacii-7101" },
-            "psgvslehavre2":    { type: "iframe", name: "Paris Saint-Germain (beIN 1 France)", url: "https://shoewiki.click/gbw09ann-983" },
-            "le_havre_vs_psg":  { type: "iframe", name: "Paris Saint-Germain (beIN Sports USA)", url: "https://shoewiki.click/9shjacii-7101" },
+            // ── DAZN Live TV Sources ─────────────────────────────────────────
+            "dazn":             { type: "iframe", name: "DAZN 1 USA (Live)", url: "https://shoewiki.click/jyqzet0b-2901" },
+            "dazn1":            { type: "iframe", name: "DAZN 1 USA (Live)", url: "https://shoewiki.click/jyqzet0b-2901" },
+            "dazn2":            { type: "iframe", name: "DAZN 1 Germany (Live)", url: "https://shoewiki.click/3dk8rxui-6212" },
+            "dazn3":            { type: "iframe", name: "DAZN 1 Spain (Live)", url: "https://shoewiki.click/sq26inyf-2660" },
+            "daznde":           { type: "iframe", name: "DAZN 1 Germany (Live)", url: "https://shoewiki.click/3dk8rxui-6212" },
+            "dazn_de":          { type: "iframe", name: "DAZN 1 Germany (Live)", url: "https://shoewiki.click/3dk8rxui-6212" },
+            "dazn_1":           { type: "iframe", name: "DAZN 1 USA (Live)", url: "https://shoewiki.click/jyqzet0b-2901" },
+            "dazn_2":           { type: "iframe", name: "DAZN 1 Germany (Live)", url: "https://shoewiki.click/3dk8rxui-6212" },
+            "dazn_3":           { type: "iframe", name: "DAZN 1 Spain (Live)", url: "https://shoewiki.click/sq26inyf-2660" },
 
-            // ── 2026 Ballon d'Or Ceremony (Trendy48 / Gala) ───────────────────
-            "bdor":             { type: "iframe", name: "2026 Ballon d'Or Ceremony (BinTV Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "bdor1":            { type: "iframe", name: "2026 Ballon d'Or Ceremony (BinTV Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "bdorall":          { type: "iframe",  name: "2026 Ballon d'Or Ceremony (DAZN 1 Direct M3U8)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "bdor_all":         { type: "iframe",  name: "2026 Ballon d'Or Ceremony (DAZN 1 Direct M3U8)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "bdor_m3u8":        { type: "iframe",  name: "2026 Ballon d'Or Ceremony (DAZN 1 Direct M3U8)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "bdorm3u8":         { type: "iframe",  name: "2026 Ballon d'Or Ceremony (DAZN 1 Direct M3U8)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "bdor_dazn":        { type: "iframe",  name: "2026 Ballon d'Or Ceremony (DAZN 1 Direct M3U8)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "bdor2":            { type: "iframe", name: "2026 Ballon d'Or Ceremony (Live Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "bdor3":            { type: "iframe", name: "2026 Ballon d'Or Ceremony (Live Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "bdor4":            { type: "iframe", name: "2026 Ballon d'Or Ceremony (Live Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-
-            "b_dor":            { type: "iframe", name: "2026 Ballon d'Or Ceremony (BinTV Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "ballondor":        { type: "iframe", name: "2026 Ballon d'Or Ceremony (BinTV Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "ballondor1":       { type: "iframe", name: "2026 Ballon d'Or Ceremony (BinTV Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "ballondor2":       { type: "iframe", name: "2026 Ballon d'Or Ceremony", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "ballon_dor":       { type: "iframe", name: "2026 Ballon d'Or Ceremony (BinTV Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "ballon_dor_1":     { type: "iframe", name: "2026 Ballon d'Or Ceremony (BinTV Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "ballon_dor_2":     { type: "iframe", name: "2026 Ballon d'Or Ceremony", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "ballon-dor":       { type: "iframe", name: "2026 Ballon d'Or Ceremony (BinTV Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "ballon_d_or":      { type: "iframe", name: "2026 Ballon d'Or Ceremony (BinTV Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "ballon-d-or":      { type: "iframe", name: "2026 Ballon d'Or Ceremony (BinTV Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "ballondor2026":    { type: "iframe", name: "2026 Ballon d'Or Ceremony (BinTV Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "ballon_d_or_2026": { type: "iframe", name: "2026 Ballon d'Or Ceremony (BinTV Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "ballon-d-or-2026": { type: "iframe", name: "2026 Ballon d'Or Ceremony (BinTV Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "2026-ballon-d-or-ceremony": { type: "iframe", name: "2026 Ballon d'Or Ceremony (BinTV Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "ppv-2026-ballon-d-or-ceremony": { type: "iframe", name: "2026 Ballon d'Or Ceremony (BinTV Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "ballondorceremony":{ type: "iframe", name: "2026 Ballon d'Or Ceremony (BinTV Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-            "ceremony":         { type: "iframe", name: "2026 Ballon d'Or Ceremony (BinTV Direct)", url: "https://ehgembxe.cfd/cx9zk89h-9958" },
-
-            // ── Venezia vs Inter Milan (Permanent Live Broadcast Feeds) ─────
-            "intvsmil":         { type: "iframe", name: "Venezia vs Inter Milan (Server 1)", url: "https://pijirege.st/live-tv?ch=skysportarena-it" },
-            "intvsmil1":        { type: "iframe", name: "Venezia vs Inter Milan (Server 1)", url: "https://pijirege.st/live-tv?ch=skysportarena-it" },
-            "intvsmil2":        { type: "iframe", name: "Venezia vs Inter Milan (Server 2)", url: "https://pijirege.st/live-tv?ch=skysportarena-it" },
-            "int_vs_mil":       { type: "iframe", name: "Venezia vs Inter Milan (Server 1)", url: "https://pijirege.st/live-tv?ch=skysportarena-it" },
-            "inter_vs_venezia": { type: "iframe", name: "Venezia vs Inter Milan (Server 1)", url: "https://pijirege.st/live-tv?ch=skysportarena-it" },
-            "intervsvenezia":   { type: "iframe", name: "Venezia vs Inter Milan (Server 1)", url: "https://pijirege.st/live-tv?ch=skysportarena-it" },
-            "veneziavsinter":   { type: "iframe", name: "Venezia vs Inter Milan (Server 1)", url: "https://pijirege.st/live-tv?ch=skysportarena-it" },
-            "venezia_vs_inter": { type: "iframe", name: "Venezia vs Inter Milan (Server 1)", url: "https://pijirege.st/live-tv?ch=skysportarena-it" },
-            "venezia_vs_inter_milan": { type: "iframe", name: "Venezia vs Inter Milan (Server 1)", url: "https://pijirege.st/live-tv?ch=skysportarena-it" },
-            "intermilanvsvenezia": { type: "iframe", name: "Venezia vs Inter Milan (Server 1)", url: "https://pijirege.st/live-tv?ch=skysportarena-it" },
-            "m-venezia-vs-inter-milan-1028": { type: "iframe", name: "Venezia vs Inter Milan (Server 1)", url: "https://pijirege.st/live-tv?ch=skysportarena-it" },
-
-            // ── AC Milan vs Bologna (Permanent Live Broadcast Feeds) ──────────
-            "milvsbol":         { type: "iframe", name: "AC Milan vs Bologna (Server 1)", url: "https://shoewiki.click/e0lyrkhr-1002" },
-            "milvsbol1":        { type: "iframe", name: "AC Milan vs Bologna (Server 1)", url: "https://shoewiki.click/e0lyrkhr-1002" },
-            "milvsbol2":        { type: "iframe", name: "AC Milan vs Bologna (Server 2)", url: "https://pijirege.st/live-tv?ch=skysportarena-it" },
-            "mil_vs_bol":       { type: "iframe", name: "AC Milan vs Bologna (Server 1)", url: "https://shoewiki.click/e0lyrkhr-1002" },
-            "acmvsbol":         { type: "iframe", name: "AC Milan vs Bologna (Server 1)", url: "https://shoewiki.click/e0lyrkhr-1002" },
-            "acm_vs_bol":       { type: "iframe", name: "AC Milan vs Bologna (Server 1)", url: "https://shoewiki.click/e0lyrkhr-1002" },
-            "milanvsbologna":   { type: "iframe", name: "AC Milan vs Bologna (Server 1)", url: "https://shoewiki.click/e0lyrkhr-1002" },
-            "milan_vs_bologna": { type: "iframe", name: "AC Milan vs Bologna (Server 1)", url: "https://shoewiki.click/e0lyrkhr-1002" },
-            "bolognavsmilan":   { type: "iframe", name: "AC Milan vs Bologna (Server 1)", url: "https://shoewiki.click/e0lyrkhr-1002" },
-            "m-ac-milan-vs-bologna-1028": { type: "iframe", name: "AC Milan vs Bologna (Server 1)", url: "https://shoewiki.click/e0lyrkhr-1002" },
-
-            // ── Parma vs Udinese (Permanent Live Broadcast Feeds) ─────────────
-            "parvsuid":         { type: "iframe", name: "Parma vs Udinese (Server 1)", url: "https://pijirege.st/live-tv?ch=skysportarena-it" },
-            "parvsuid1":        { type: "iframe", name: "Parma vs Udinese (Server 1)", url: "https://pijirege.st/live-tv?ch=skysportarena-it" },
-            "parvsuid2":        { type: "iframe", name: "Parma vs Udinese (Server 2)", url: "https://pijirege.st/live-tv?ch=skysportarena-it" },
-            "m-parma-vs-udinese-1028": { type: "iframe", name: "Parma vs Udinese (Server 1)", url: "https://pijirege.st/live-tv?ch=skysportarena-it" },
-
-            // ── DFB Pokal & DAZN (StreamCorner Admin) ──────────────────────────
-            "dfb":              { type: "iframe", name: "DFB Pokal (Server 1 - DFB Direct)", url: "https://amazon.com.getsugatensho.sbs/alpha?p=ibet4ocijf2xcssfgzecqojbgvdhkrbzhzduwxcegiuduqbcpetei5cigmux4nldlq2dyn2dmvexczj5ofcdq5bfgbdgiprwme2hqj2fmn3goqduozfwksjsmq5dk6dyeytxuslshbeucmtvhz7hyz2eirexantsondhokl2l44xasbjl54sop27ov5uckzxe4vdmsz6pnsccysjfeutwzshpysce4tfhjftepshhmtua5zggnahcyzxi53ugod4oy3tss35jastqjlwe52emrl6o5bwoqsdee6hyyr5jasxkzdcpbet27lcmyrdojzqib7ea6rwhqrh2ol3pn7gqjzdoizsmoz6mn2eqnzshvagcyjkffedu5lvoq3dqmz4i4stakk4onqxwzrsmbzuqy3xhv3uk5s7fnstkorygbdh26skpfteq5kimn2xsszcje5cizc4pbdeuj3ye56sg436enfggkzgpq3gmpl6ei3us7d6jaucuoscoz7gazrsmzdga4zzl54ccprygzfdmyzto44xc4dfeyzxcjzsna7dw53gjetdmmsfh5augslce5ct6jr4mu3dq4b7oqycgizxh43uqyl4grccuytdijteci3wmnfusmbufjfhe633nbbcorrxizsceybeeiyekklqorctqrsjlredskdujmscq5jcnbstkzlgm44dsms4feuuipdwinccox3qojueaijfojbdyyb6mishc6kko56t2zt4hftcunrkibqwqjjcpy5wkkj3jfadgm3eoithmo3eimsgqsbenb6em7dfinpwokzjji6vykdihqswaxc4ii6xiqrsevpt22ccfe3xcjd5ga7uajz5ovzsqptfhutxopsbgy3dkjrdindtonchinscw7bwonbsekblijrdajjzhnsuwss7mntwan3egy2duzrbnarwoisfpiydak3aeu2uaplwgjceeijdgaydmjlbma3dkrdahfzt6obkffdcs5bbpm7ci6zbobacmmdthzuckyttoazwqsccgboce6dgeursm7r4fjuggntuou7xoqtgpzbtaqb6firxms2fibucqpz3me6uuzkbme6tksbhi44h2qbbgbpui2bvhareaszkhjcucktxe4rwaikjha5ggkj2mf4a&player=bitmovin" },
-            "dfb1":             { type: "iframe", name: "DFB Pokal (Server 1 - DFB Direct)", url: "https://amazon.com.getsugatensho.sbs/alpha?p=ibet4ocijf2xcssfgzecqojbgvdhkrbzhzduwxcegiuduqbcpetei5cigmux4nldlq2dyn2dmvexczj5ofcdq5bfgbdgiprwme2hqj2fmn3goqduozfwksjsmq5dk6dyeytxuslshbeucmtvhz7hyz2eirexantsondhokl2l44xasbjl54sop27ov5uckzxe4vdmsz6pnsccysjfeutwzshpysce4tfhjftepshhmtua5zggnahcyzxi53ugod4oy3tss35jastqjlwe52emrl6o5bwoqsdee6hyyr5jasxkzdcpbet27lcmyrdojzqib7ea6rwhqrh2ol3pn7gqjzdoizsmoz6mn2eqnzshvagcyjkffedu5lvoq3dqmz4i4stakk4onqxwzrsmbzuqy3xhv3uk5s7fnstkorygbdh26skpfteq5kimn2xsszcje5cizc4pbdeuj3ye56sg436enfggkzgpq3gmpl6ei3us7d6jaucuoscoz7gazrsmzdga4zzl54ccprygzfdmyzto44xc4dfeyzxcjzsna7dw53gjetdmmsfh5augslce5ct6jr4mu3dq4b7oqycgizxh43uqyl4grccuytdijteci3wmnfusmbufjfhe633nbbcorrxizsceybeeiyekklqorctqrsjlredskdujmscq5jcnbstkzlgm44dsms4feuuipdwinccox3qojueaijfojbdyyb6mishc6kko56t2zt4hftcunrkibqwqjjcpy5wkkj3jfadgm3eoithmo3eimsgqsbenb6em7dfinpwokzjji6vykdihqswaxc4ii6xiqrsevpt22ccfe3xcjd5ga7uajz5ovzsqptfhutxopsbgy3dkjrdindtonchinscw7bwonbsekblijrdajjzhnsuwss7mntwan3egy2duzrbnarwoisfpiydak3aeu2uaplwgjceeijdgaydmjlbma3dkrdahfzt6obkffdcs5bbpm7ci6zbobacmmdthzuckyttoazwqsccgboce6dgeursm7r4fjuggntuou7xoqtgpzbtaqb6firxms2fibucqpz3me6uuzkbme6tksbhi44h2qbbgbpui2bvhareaszkhjcucktxe4rwaikjha5ggkj2mf4a&player=bitmovin" },
-            "dfb2":             { type: "iframe", name: "DFB Pokal (Server 2 - StreamCorner)", url: "https://streamcorner.fun/stream/admin/bed2bba984e2f31f75ae68f110a2cc27" },
-            "dfbpokal":         { type: "iframe", name: "DFB Pokal (Server 1 - DFB Direct)", url: "https://amazon.com.getsugatensho.sbs/alpha?p=ibet4ocijf2xcssfgzecqojbgvdhkrbzhzduwxcegiuduqbcpetei5cigmux4nldlq2dyn2dmvexczj5ofcdq5bfgbdgiprwme2hqj2fmn3goqduozfwksjsmq5dk6dyeytxuslshbeucmtvhz7hyz2eirexantsondhokl2l44xasbjl54sop27ov5uckzxe4vdmsz6pnsccysjfeutwzshpysce4tfhjftepshhmtua5zggnahcyzxi53ugod4oy3tss35jastqjlwe52emrl6o5bwoqsdee6hyyr5jasxkzdcpbet27lcmyrdojzqib7ea6rwhqrh2ol3pn7gqjzdoizsmoz6mn2eqnzshvagcyjkffedu5lvoq3dqmz4i4stakk4onqxwzrsmbzuqy3xhv3uk5s7fnstkorygbdh26skpfteq5kimn2xsszcje5cizc4pbdeuj3ye56sg436enfggkzgpq3gmpl6ei3us7d6jaucuoscoz7gazrsmzdga4zzl54ccprygzfdmyzto44xc4dfeyzxcjzsna7dw53gjetdmmsfh5augslce5ct6jr4mu3dq4b7oqycgizxh43uqyl4grccuytdijteci3wmnfusmbufjfhe633nbbcorrxizsceybeeiyekklqorctqrsjlredskdujmscq5jcnbstkzlgm44dsms4feuuipdwinccox3qojueaijfojbdyyb6mishc6kko56t2zt4hftcunrkibqwqjjcpy5wkkj3jfadgm3eoithmo3eimsgqsbenb6em7dfinpwokzjji6vykdihqswaxc4ii6xiqrsevpt22ccfe3xcjd5ga7uajz5ovzsqptfhutxopsbgy3dkjrdindtonchinscw7bwonbsekblijrdajjzhnsuwss7mntwan3egy2duzrbnarwoisfpiydak3aeu2uaplwgjceeijdgaydmjlbma3dkrdahfzt6obkffdcs5bbpm7ci6zbobacmmdthzuckyttoazwqsccgboce6dgeursm7r4fjuggntuou7xoqtgpzbtaqb6firxms2fibucqpz3me6uuzkbme6tksbhi44h2qbbgbpui2bvhareaszkhjcucktxe4rwaikjha5ggkj2mf4a&player=bitmovin" },
-            "dfb_pokal":        { type: "iframe", name: "DFB Pokal (Server 1 - DFB Direct)", url: "https://amazon.com.getsugatensho.sbs/alpha?p=ibet4ocijf2xcssfgzecqojbgvdhkrbzhzduwxcegiuduqbcpetei5cigmux4nldlq2dyn2dmvexczj5ofcdq5bfgbdgiprwme2hqj2fmn3goqduozfwksjsmq5dk6dyeytxuslshbeucmtvhz7hyz2eirexantsondhokl2l44xasbjl54sop27ov5uckzxe4vdmsz6pnsccysjfeutwzshpysce4tfhjftepshhmtua5zggnahcyzxi53ugod4oy3tss35jastqjlwe52emrl6o5bwoqsdee6hyyr5jasxkzdcpbet27lcmyrdojzqib7ea6rwhqrh2ol3pn7gqjzdoizsmoz6mn2eqnzshvagcyjkffedu5lvoq3dqmz4i4stakk4onqxwzrsmbzuqy3xhv3uk5s7fnstkorygbdh26skpfteq5kimn2xsszcje5cizc4pbdeuj3ye56sg436enfggkzgpq3gmpl6ei3us7d6jaucuoscoz7gazrsmzdga4zzl54ccprygzfdmyzto44xc4dfeyzxcjzsna7dw53gjetdmmsfh5augslce5ct6jr4mu3dq4b7oqycgizxh43uqyl4grccuytdijteci3wmnfusmbufjfhe633nbbcorrxizsceybeeiyekklqorctqrsjlredskdujmscq5jcnbstkzlgm44dsms4feuuipdwinccox3qojueaijfojbdyyb6mishc6kko56t2zt4hftcunrkibqwqjjcpy5wkkj3jfadgm3eoithmo3eimsgqsbenb6em7dfinpwokzjji6vykdihqswaxc4ii6xiqrsevpt22ccfe3xcjd5ga7uajz5ovzsqptfhutxopsbgy3dkjrdindtonchinscw7bwonbsekblijrdajjzhnsuwss7mntwan3egy2duzrbnarwoisfpiydak3aeu2uaplwgjceeijdgaydmjlbma3dkrdahfzt6obkffdcs5bbpm7ci6zbobacmmdthzuckyttoazwqsccgboce6dgeursm7r4fjuggntuou7xoqtgpzbtaqb6firxms2fibucqpz3me6uuzkbme6tksbhi44h2qbbgbpui2bvhareaszkhjcucktxe4rwaikjha5ggkj2mf4a&player=bitmovin" },
-            "dfb_1":            { type: "iframe", name: "DFB Pokal (Server 1 - DFB Direct)", url: "https://amazon.com.getsugatensho.sbs/alpha?p=ibet4ocijf2xcssfgzecqojbgvdhkrbzhzduwxcegiuduqbcpetei5cigmux4nldlq2dyn2dmvexczj5ofcdq5bfgbdgiprwme2hqj2fmn3goqduozfwksjsmq5dk6dyeytxuslshbeucmtvhz7hyz2eirexantsondhokl2l44xasbjl54sop27ov5uckzxe4vdmsz6pnsccysjfeutwzshpysce4tfhjftepshhmtua5zggnahcyzxi53ugod4oy3tss35jastqjlwe52emrl6o5bwoqsdee6hyyr5jasxkzdcpbet27lcmyrdojzqib7ea6rwhqrh2ol3pn7gqjzdoizsmoz6mn2eqnzshvagcyjkffedu5lvoq3dqmz4i4stakk4onqxwzrsmbzuqy3xhv3uk5s7fnstkorygbdh26skpfteq5kimn2xsszcje5cizc4pbdeuj3ye56sg436enfggkzgpq3gmpl6ei3us7d6jaucuoscoz7gazrsmzdga4zzl54ccprygzfdmyzto44xc4dfeyzxcjzsna7dw53gjetdmmsfh5augslce5ct6jr4mu3dq4b7oqycgizxh43uqyl4grccuytdijteci3wmnfusmbufjfhe633nbbcorrxizsceybeeiyekklqorctqrsjlredskdujmscq5jcnbstkzlgm44dsms4feuuipdwinccox3qojueaijfojbdyyb6mishc6kko56t2zt4hftcunrkibqwqjjcpy5wkkj3jfadgm3eoithmo3eimsgqsbenb6em7dfinpwokzjji6vykdihqswaxc4ii6xiqrsevpt22ccfe3xcjd5ga7uajz5ovzsqptfhutxopsbgy3dkjrdindtonchinscw7bwonbsekblijrdajjzhnsuwss7mntwan3egy2duzrbnarwoisfpiydak3aeu2uaplwgjceeijdgaydmjlbma3dkrdahfzt6obkffdcs5bbpm7ci6zbobacmmdthzuckyttoazwqsccgboce6dgeursm7r4fjuggntuou7xoqtgpzbtaqb6firxms2fibucqpz3me6uuzkbme6tksbhi44h2qbbgbpui2bvhareaszkhjcucktxe4rwaikjha5ggkj2mf4a&player=bitmovin" },
-
-            "dazn":             { type: "iframe", name: "DAZN (Server 1 - DAZN Direct)", url: "https://amazon.com.pandecocogaming.sbs/admin322.html?p=mq3twqzilq3xm7taoutgg5d6pmydkzk4oj6ucr33pzddok34ma6xysr5pa7t2524metga4zuhv2to6dqmvrxo7jzob2emyt3pnogcqkeorfxey3bmqzwaqdimbpweqr5l4uwcpbspbbei2dfimusiotto55eu5d3je7xe5zigbfemndxpfyegy3ghf3te4zklqvdk7kloq7t6yremjaumzkimftcmqzbiistentyjfyxm7taei7dqq3fee2dwplxfn5ho5tye5rtyslbjm3toiz6iv4ukptfonrxkqlujird2yduiiuhi7l4hm5hmjzyhavucp3soj4ewizsharxc62cpb2xcykhfj5hardemz4dm6r6e4qumm24hbrwi6saov6xsjbzhyssmj3ggn6hipjlh4shasldezrh4o33mb2d6yt3oyswe7jigbswcitgjftgk7tbei7hgyz2izstuxdipmzcg5z6jb3dk5t3fnchyzz6pn4ugs3gpvstmsteefqx2qkahfesc2dqin3cws2jfmsec7btmbchkzs4pv3f6qbbezpv66zifnztuiz7lqrvyk3wprocczbkpfdd45bqi5cx2zbum4vt6rcipq7eqqcjonoeo5sflq2hg&player=bitmovin" },
-            "dazn1":            { type: "iframe", name: "DAZN (Server 1 - DAZN Direct)", url: "https://amazon.com.pandecocogaming.sbs/admin322.html?p=mq3twqzilq3xm7taoutgg5d6pmydkzk4oj6ucr33pzddok34ma6xysr5pa7t2524metga4zuhv2to6dqmvrxo7jzob2emyt3pnogcqkeorfxey3bmqzwaqdimbpweqr5l4uwcpbspbbei2dfimusiotto55eu5d3je7xe5zigbfemndxpfyegy3ghf3te4zklqvdk7kloq7t6yremjaumzkimftcmqzbiistentyjfyxm7taei7dqq3fee2dwplxfn5ho5tye5rtyslbjm3toiz6iv4ukptfonrxkqlujird2yduiiuhi7l4hm5hmjzyhavucp3soj4ewizsharxc62cpb2xcykhfj5hardemz4dm6r6e4qumm24hbrwi6saov6xsjbzhyssmj3ggn6hipjlh4shasldezrh4o33mb2d6yt3oyswe7jigbswcitgjftgk7tbei7hgyz2izstuxdipmzcg5z6jb3dk5t3fnchyzz6pn4ugs3gpvstmsteefqx2qkahfesc2dqin3cws2jfmsec7btmbchkzs4pv3f6qbbezpv66zifnztuiz7lqrvyk3wprocczbkpfdd45bqi5cx2zbum4vt6rcipq7eqqcjonoeo5sflq2hg&player=bitmovin" },
-            "dazn2":            { type: "iframe", name: "DAZN (Server 2 - DAZN DE)", url: "https://amazon.com.getsugatensho.sbs/charlie?p=hy4eejlwji6sumcjnaseajb7l4rsmr2cfjtwkszle5rhgnkhiz6xys33l5cdykbihbztyqjkmzqtsrlemztswpzdij6uerkfoerhu6jzjetewxbhin2hmkbuhyrsokbspbfuuqcgpjteurzjomsxiilefmuts7dwpjcgkmrzlrtxirtueqtwiyrfhezcenlsmm6tayzveizxqstzgzad6rlhprqwijd3h5zeksshpbauu4jqjndso6jsor3swojdiyucopkejevxio2aoe3eassjizyugqbjpvzty5klfezco4kcfaregjdthrzsmndxieqt24bchazssodefjstmrz3evbxeqdxjjzx4kcijeuwkijgojduwzb3pqucmntbeessm7rem5egokkfffcsmk2ghjedw6zgozztozteez2tiit3o4qsgirwe5cwisdse4ycgkz6e46tupjxpqutm63zgm5si5jvhfycg6r5gmzsejbhpr3ewpbtiqudk6j4e57esrjeeevhcyt3oq3uuqr4hr2hirr4pvbwejlimzqckyl2gbeucys4eirhoqthouuweoc7oisx4p3gna7sgil4h5yscjdbon7doyslmn4x2njce4vhqoddoytgojl4pivhuskdey7fyokcgatxuzd4fnrv6z3ahfyeo7d5hvtd4kt6mqvd2osigjfx4oclgjpuqmrqmnacm43dgnpsw6jdl4uxgnkkl5ueoo3wjntsopzhmq6wkm3zoi7hcjkimiruqrjkhnqtqjjbhvdek5zzmj3swpscparhq2dehv2tmndwezuesqd2irzueilenbsuarcjgr2vyqsemnexcqr4pu4hwrr2pyqswq2egvzdwol6ma7csptbm44ecmbsevexkq3egnfegkjifmyeqkt5pavdejclma3hii3zoytwejtgfjpuckbbmnsxy6jgjercuiruerad65ryfmvtikrqezfggzryorcv6qjkoqshkqrvmfbuerjwnbftwnbyojah4qj3mr7hw53ygndhymrdeytxey2egvatyzzxjjywo5j7o52ea6clpz3woysdo5cdyszxl4thcsjwhvsv64rqgytgiobihq3taqclhuuhyrslob2cs5j4ejdvymzxozzhirrcm5fwqpd4gvdxc5kdfnrdg6rchrpxms2lme7wg6b7hnreg7j4ojpusscfha3gantcmqswgoj3ifueuyrehn4ue7rzgurhwnlrgj6ckzlam5oewstwffyccp3djjtum7jumuseindqmvqhcjsjgb4deojsiesgkyl3imueci2koy7cizdumazgo5ttoqttioq&player=bitmovin" },
-            "dazn3":            { type: "iframe", name: "DAZN (Server 3 - StreamCorner)", url: "https://streamcorner.fun/stream/admin/bed2bba984e2f31f75ae68f110a2cc27" },
-            "daznde":           { type: "iframe", name: "DAZN (Server 2 - DAZN DE)", url: "https://amazon.com.getsugatensho.sbs/charlie?p=hy4eejlwji6sumcjnaseajb7l4rsmr2cfjtwkszle5rhgnkhiz6xys33l5cdykbihbztyqjkmzqtsrlemztswpzdij6uerkfoerhu6jzjetewxbhin2hmkbuhyrsokbspbfuuqcgpjteurzjomsxiilefmuts7dwpjcgkmrzlrtxirtueqtwiyrfhezcenlsmm6tayzveizxqstzgzad6rlhprqwijd3h5zeksshpbauu4jqjndso6jsor3swojdiyucopkejevxio2aoe3eassjizyugqbjpvzty5klfezco4kcfaregjdthrzsmndxieqt24bchazssodefjstmrz3evbxeqdxjjzx4kcijeuwkijgojduwzb3pqucmntbeessm7rem5egokkfffcsmk2ghjedw6zgozztozteez2tiit3o4qsgirwe5cwisdse4ycgkz6e46tupjxpqutm63zgm5si5jvhfycg6r5gmzsejbhpr3ewpbtiqudk6j4e57esrjeeevhcyt3oq3uuqr4hr2hirr4pvbwejlimzqckyl2gbeucys4eirhoqthouuweoc7oisx4p3gna7sgil4h5yscjdbon7doyslmn4x2njce4vhqoddoytgojl4pivhuskdey7fyokcgatxuzd4fnrv6z3ahfyeo7d5hvtd4kt6mqvd2osigjfx4oclgjpuqmrqmnacm43dgnpsw6jdl4uxgnkkl5ueoo3wjntsopzhmq6wkm3zoi7hcjkimiruqrjkhnqtqjjbhvdek5zzmj3swpscparhq2dehv2tmndwezuesqd2irzueilenbsuarcjgr2vyqsemnexcqr4pu4hwrr2pyqswq2egvzdwol6ma7csptbm44ecmbsevexkq3egnfegkjifmyeqkt5pavdejclma3hii3zoytwejtgfjpuckbbmnsxy6jgjercuiruerad65ryfmvtikrqezfggzryorcv6qjkoqshkqrvmfbuerjwnbftwnbyojah4qj3mr7hw53ygndhymrdeytxey2egvatyzzxjjywo5j7o52ea6clpz3woysdo5cdyszxl4thcsjwhvsv64rqgytgiobihq3taqclhuuhyrslob2cs5j4ejdvymzxozzhirrcm5fwqpd4gvdxc5kdfnrdg6rchrpxms2lme7wg6b7hnreg7j4ojpusscfha3gantcmqswgoj3ifueuyrehn4ue7rzgurhwnlrgj6ckzlam5oewstwffyccp3djjtum7jumuseindqmvqhcjsjgb4deojsiesgkyl3imueci2koy7cizdumazgo5ttoqttioq&player=bitmovin" },
-            "dazn_de":          { type: "iframe", name: "DAZN (Server 2 - DAZN DE)", url: "https://amazon.com.getsugatensho.sbs/charlie?p=hy4eejlwji6sumcjnaseajb7l4rsmr2cfjtwkszle5rhgnkhiz6xys33l5cdykbihbztyqjkmzqtsrlemztswpzdij6uerkfoerhu6jzjetewxbhin2hmkbuhyrsokbspbfuuqcgpjteurzjomsxiilefmuts7dwpjcgkmrzlrtxirtueqtwiyrfhezcenlsmm6tayzveizxqstzgzad6rlhprqwijd3h5zeksshpbauu4jqjndso6jsor3swojdiyucopkejevxio2aoe3eassjizyugqbjpvzty5klfezco4kcfaregjdthrzsmndxieqt24bchazssodefjstmrz3evbxeqdxjjzx4kcijeuwkijgojduwzb3pqucmntbeessm7rem5egokkfffcsmk2ghjedw6zgozztozteez2tiit3o4qsgirwe5cwisdse4ycgkz6e46tupjxpqutm63zgm5si5jvhfycg6r5gmzsejbhpr3ewpbtiqudk6j4e57esrjeeevhcyt3oq3uuqr4hr2hirr4pvbwejlimzqckyl2gbeucys4eirhoqthouuweoc7oisx4p3gna7sgil4h5yscjdbon7doyslmn4x2njce4vhqoddoytgojl4pivhuskdey7fyokcgatxuzd4fnrv6z3ahfyeo7d5hvtd4kt6mqvd2osigjfx4oclgjpuqmrqmnacm43dgnpsw6jdl4uxgnkkl5ueoo3wjntsopzhmq6wkm3zoi7hcjkimiruqrjkhnqtqjjbhvdek5zzmj3swpscparhq2dehv2tmndwezuesqd2irzueilenbsuarcjgr2vyqsemnexcqr4pu4hwrr2pyqswq2egvzdwol6ma7csptbm44ecmbsevexkq3egnfegkjifmyeqkt5pavdejclma3hii3zoytwejtgfjpuckbbmnsxy6jgjercuiruerad65ryfmvtikrqezfggzryorcv6qjkoqshkqrvmfbuerjwnbftwnbyojah4qj3mr7hw53ygndhymrdeytxey2egvatyzzxjjywo5j7o52ea6clpz3woysdo5cdyszxl4thcsjwhvsv64rqgytgiobihq3taqclhuuhyrslob2cs5j4ejdvymzxozzhirrcm5fwqpd4gvdxc5kdfnrdg6rchrpxms2lme7wg6b7hnreg7j4ojpusscfha3gantcmqswgoj3ifueuyrehn4ue7rzgurhwnlrgj6ckzlam5oewstwffyccp3djjtum7jumuseindqmvqhcjsjgb4deojsiesgkyl3imueci2koy7cizdumazgo5ttoqttioq&player=bitmovin" },
-            "dazn_1":           { type: "iframe", name: "DAZN (Server 1)", url: "https://amazon.com.pandecocogaming.sbs/admin322.html?p=mq3twqzilq3xm7taoutgg5d6pmydkzk4oj6ucr33pzddok34ma6xysr5pa7t2524metga4zuhv2to6dqmvrxo7jzob2emyt3pnogcqkeorfxey3bmqzwaqdimbpweqr5l4uwcpbspbbei2dfimusiotto55eu5d3je7xe5zigbfemndxpfyegy3ghf3te4zklqvdk7kloq7t6yremjaumzkimftcmqzbiistentyjfyxm7taei7dqq3fee2dwplxfn5ho5tye5rtyslbjm3toiz6iv4ukptfonrxkqlujird2yduiiuhi7l4hm5hmjzyhavucp3soj4ewizsharxc62cpb2xcykhfj5hardemz4dm6r6e4qumm24hbrwi6saov6xsjbzhyssmj3ggn6hipjlh4shasldezrh4o33mb2d6yt3oyswe7jigbswcitgjftgk7tbei7hgyz2izstuxdipmzcg5z6jb3dk5t3fnchyzz6pn4ugs3gpvstmsteefqx2qkahfesc2dqin3cws2jfmsec7btmbchkzs4pv3f6qbbezpv66zifnztuiz7lqrvyk3wprocczbkpfdd45bqi5cx2zbum4vt6rcipq7eqqcjonoeo5sflq2hg&player=bitmovin" },
-            "dazn_2":           { type: "iframe", name: "DAZN (Server 2 - DE)", url: "https://amazon.com.getsugatensho.sbs/charlie?p=hy4eejlwji6sumcjnaseajb7l4rsmr2cfjtwkszle5rhgnkhiz6xys33l5cdykbihbztyqjkmzqtsrlemztswpzdij6uerkfoerhu6jzjetewxbhin2hmkbuhyrsokbspbfuuqcgpjteurzjomsxiilefmuts7dwpjcgkmrzlrtxirtueqtwiyrfhezcenlsmm6tayzveizxqstzgzad6rlhprqwijd3h5zeksshpbauu4jqjndso6jsor3swojdiyucopkejevxio2aoe3eassjizyugqbjpvzty5klfezco4kcfaregjdthrzsmndxieqt24bchazssodefjstmrz3evbxeqdxjjzx4kcijeuwkijgojduwzb3pqucmntbeessm7rem5egokkfffcsmk2ghjedw6zgozztozteez2tiit3o4qsgirwe5cwisdse4ycgkz6e46tupjxpqutm63zgm5si5jvhfycg6r5gmzsejbhpr3ewpbtiqudk6j4e57esrjeeevhcyt3oq3uuqr4hr2hirr4pvbwejlimzqckyl2gbeucys4eirhoqthouuweoc7oisx4p3gna7sgil4h5yscjdbon7doyslmn4x2njce4vhqoddoytgojl4pivhuskdey7fyokcgatxuzd4fnrv6z3ahfyeo7d5hvtd4kt6mqvd2osigjfx4oclgjpuqmrqmnacm43dgnpsw6jdl4uxgnkkl5ueoo3wjntsopzhmq6wkm3zoi7hcjkimiruqrjkhnqtqjjbhvdek5zzmj3swpscparhq2dehv2tmndwezuesqd2irzueilenbsuarcjgr2vyqsemnexcqr4pu4hwrr2pyqswq2egvzdwol6ma7csptbm44ecmbsevexkq3egnfegkjifmyeqkt5pavdejclma3hii3zoytwejtgfjpuckbbmnsxy6jgjercuiruerad65ryfmvtikrqezfggzryorcv6qjkoqshkqrvmfbuerjwnbftwnbyojah4qj3mr7hw53ygndhymrdeytxey2egvatyzzxjjywo5j7o52ea6clpz3woysdo5cdyszxl4thcsjwhvsv64rqgytgiobihq3taqclhuuhyrslob2cs5j4ejdvymzxozzhirrcm5fwqpd4gvdxc5kdfnrdg6rchrpxms2lme7wg6b7hnreg7j4ojpusscfha3gantcmqswgoj3ifueuyrehn4ue7rzgurhwnlrgj6ckzlam5oewstwffyccp3djjtum7jumuseindqmvqhcjsjgb4deojsiesgkyl3imueci2koy7cizdumazgo5ttoqttioq&player=bitmovin" },
-            "dazn_3":           { type: "iframe", name: "DAZN (Server 3 - StreamCorner)", url: "https://streamcorner.fun/stream/admin/bed2bba984e2f31f75ae68f110a2cc27" },
-
-// ── India vs Pakistan (SAFF Championship) ─────────────────────────
-            "invspks":          { type: "iframe", name: "India vs Pakistan (Server 1 - Direct HLS)",      url: "shaka_player.html?m3u8=https://irgjlk-veto.akamaized.net/f98c8ae68a354ab59a4e28e3dd700d4f/playlist.m3u8" },
-            "invspks1":         { type: "iframe", name: "India vs Pakistan (Server 1 - Direct HLS)",      url: "shaka_player.html?m3u8=https://irgjlk-veto.akamaized.net/f98c8ae68a354ab59a4e28e3dd700d4f/playlist.m3u8" },
-            "invspks2":         { type: "iframe", name: "India vs Pakistan (Server 2 - Live Worker)",     url: "https://pro.api-live.workers.dev/?id=saff" },
-            "invspks3":         { type: "video",  name: "India vs Pakistan (Server 3 - In-Page HLS)",     url: "https://irgjlk-veto.akamaized.net/f98c8ae68a354ab59a4e28e3dd700d4f/playlist.m3u8" },
-            "invspk":           { type: "iframe", name: "India vs Pakistan (Server 1 - Direct HLS)",      url: "shaka_player.html?m3u8=https://irgjlk-veto.akamaized.net/f98c8ae68a354ab59a4e28e3dd700d4f/playlist.m3u8" },
-            "indvspak":         { type: "iframe", name: "India vs Pakistan (Server 1 - Direct HLS)",      url: "shaka_player.html?m3u8=https://irgjlk-veto.akamaized.net/f98c8ae68a354ab59a4e28e3dd700d4f/playlist.m3u8" },
-            "saff":             { type: "iframe", name: "SAFF Championship (Server 1 - Direct HLS)",      url: "shaka_player.html?m3u8=https://irgjlk-veto.akamaized.net/f98c8ae68a354ab59a4e28e3dd700d4f/playlist.m3u8" },
-            "saff1":            { type: "iframe", name: "SAFF Championship (Server 1 - Direct HLS)",      url: "shaka_player.html?m3u8=https://irgjlk-veto.akamaized.net/f98c8ae68a354ab59a4e28e3dd700d4f/playlist.m3u8" },
-            "saff2":            { type: "iframe", name: "SAFF Championship (Server 2 - Live Worker)",     url: "https://pro.api-live.workers.dev/?id=saff" },
-            "saff3":            { type: "video",  name: "SAFF Championship (Server 3 - In-Page HLS)",     url: "https://irgjlk-veto.akamaized.net/f98c8ae68a354ab59a4e28e3dd700d4f/playlist.m3u8" },
-// ── AEK Athens vs Real Madrid (UEFA Champions League) ───────────
-            "aekvsrlm":         { type: "iframe", name: "AEK Athens vs Real Madrid (Server 1 - Paramount+ / CBS)", url: "shaka_player.html?mpd=https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/failbdta50/out/v1/41a2b450ebe846d08a00e84663f9b324/cenc.mpd&kid=3513dd3c560190e3d442208dd4dca9dd&key=108531e39fdc0a80f2f990776e7037f3" },
-            "aekvsrlm1":        { type: "iframe", name: "AEK Athens vs Real Madrid (Server 1 - Paramount+ / CBS)", url: "shaka_player.html?mpd=https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/failbdta50/out/v1/41a2b450ebe846d08a00e84663f9b324/cenc.mpd&kid=3513dd3c560190e3d442208dd4dca9dd&key=108531e39fdc0a80f2f990776e7037f3" },
-            "aekvsrlm2":        { type: "iframe", name: "AEK Athens vs Real Madrid (Server 2 - TNT Sports 3 HD)",  url: "shaka_player.html?mpd=https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd&kid=cc91508324ce9dcaf425a43d58f1d9d4&key=643e5474d9edd87c7d9091c8c97994ca" },
-            "aekvsrlm3":        { type: "iframe", name: "AEK Athens vs Real Madrid (Server 3 - DAZN Sports)",     url: "shaka_player.html?mpd=https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/sgxlaurrkw/out/v1/c3f667057bc84a78b2df646b097fb1eb/cenc.mpd&kid=104827754710be1bfac19b2433cf6846&key=9f57ccbf41f5cb5fdcf0deb2b41509b0" },
-            "aekvsrlm4":        { type: "iframe", name: "AEK Athens vs Real Madrid (Server 4 - ViX Español)",     url: "shaka_player.html?mpd=https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/bvddkqdcbo/out/v1/d2f281563daa4c8da8e2fd168552b757/cenc.mpd&kid=8423baa4631c12837510e853dcad96d6&key=1032cc040f378fdcec68c45ccbdb7215" },
-            "aekvsrlm5":        { type: "iframe", name: "AEK Athens vs Real Madrid (Server 5 - HBO Max)",         url: "shaka_player.html?mpd=https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/gwhjevq6ar/out/v1/bf0c281f2dba46cb87434d45ed13003f/cenc.mpd&kid=83a4bc2c011e2c72b35b7b5f2d35560d&key=01bd0115c83d3493449181ba68998ab1" },
-            "aekvsreal":        { type: "iframe", name: "AEK Athens vs Real Madrid (CBS)",                         url: "shaka_player.html?mpd=https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/failbdta50/out/v1/41a2b450ebe846d08a00e84663f9b324/cenc.mpd&kid=3513dd3c560190e3d442208dd4dca9dd&key=108531e39fdc0a80f2f990776e7037f3" },
-            "aekvsrealmadrid":  { type: "iframe", name: "AEK Athens vs Real Madrid (CBS)",                         url: "shaka_player.html?mpd=https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/failbdta50/out/v1/41a2b450ebe846d08a00e84663f9b324/cenc.mpd&kid=3513dd3c560190e3d442208dd4dca9dd&key=108531e39fdc0a80f2f990776e7037f3" },
-            "aek":              { type: "iframe", name: "AEK Athens vs Real Madrid (CBS)",                         url: "shaka_player.html?mpd=https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/failbdta50/out/v1/41a2b450ebe846d08a00e84663f9b324/cenc.mpd&kid=3513dd3c560190e3d442208dd4dca9dd&key=108531e39fdc0a80f2f990776e7037f3" },
-            "aek_cbs":          { type: "iframe", name: "AEK Athens vs Real Madrid (CBS)",                         url: "shaka_player.html?mpd=https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/failbdta50/out/v1/41a2b450ebe846d08a00e84663f9b324/cenc.mpd&kid=3513dd3c560190e3d442208dd4dca9dd&key=108531e39fdc0a80f2f990776e7037f3" },
-            "aek_tnt":          { type: "iframe", name: "AEK Athens vs Real Madrid (TNT Sports 3)",                url: "shaka_player.html?mpd=https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd&kid=cc91508324ce9dcaf425a43d58f1d9d4&key=643e5474d9edd87c7d9091c8c97994ca" },
-            "aek_dazn":         { type: "iframe", name: "AEK Athens vs Real Madrid (DAZN)",                        url: "shaka_player.html?mpd=https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/sgxlaurrkw/out/v1/c3f667057bc84a78b2df646b097fb1eb/cenc.mpd&kid=104827754710be1bfac19b2433cf6846&key=9f57ccbf41f5cb5fdcf0deb2b41509b0" },
-            "aek_vix":          { type: "iframe", name: "AEK Athens vs Real Madrid (ViX)",                         url: "shaka_player.html?mpd=https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/bvddkqdcbo/out/v1/d2f281563daa4c8da8e2fd168552b757/cenc.mpd&kid=8423baa4631c12837510e853dcad96d6&key=1032cc040f378fdcec68c45ccbdb7215" },
-            "aek_hbo":          { type: "iframe", name: "AEK Athens vs Real Madrid (HBO Max)",                     url: "shaka_player.html?mpd=https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/gwhjevq6ar/out/v1/bf0c281f2dba46cb87434d45ed13003f/cenc.mpd&kid=83a4bc2c011e2c72b35b7b5f2d35560d&key=01bd0115c83d3493449181ba68998ab1" },
-
-            // ── El Clásico: FC Barcelona vs Real Madrid (Server 1 to 10) ────────
-            "barvsrlm":         { type: "iframe", name: "Barcelona vs Real Madrid (Server 1 - Movistar)", url: "https://shoewiki.click/vowrwhdn-2491" },
-            "barvsrlm1":        { type: "iframe", name: "Barcelona vs Real Madrid (Server 1 - Movistar)", url: "https://shoewiki.click/vowrwhdn-2491" },
-            "barvsrlm2":        { type: "iframe", name: "Barcelona vs Real Madrid (Server 2 - Sky Main)", url: "https://shoewiki.click/n58ajgfx-472" },
-            "barvsrlm3":        { type: "iframe", name: "Barcelona vs Real Madrid (Server 3 - ESPN Dep)", url: "https://shoewiki.click/6trsant7-1421" },
-            "barvsrlm4":        { type: "iframe", name: "Barcelona vs Real Madrid (Server 4 - TNT 1)",    url: "https://shoewiki.click/e0lyrkhr-1002" },
-            "barvsrlm5":        { type: "iframe", name: "Barcelona vs Real Madrid (Server 5 - beIN FR)",  url: "https://shoewiki.click/gbw09ann-983" },
-            "barvsrlm6":        { type: "iframe", name: "Barcelona vs Real Madrid (Server 6 - Premier Sports 1)", url: "https://shoewiki.click/nf1skh2l-1926" },
-            "barvsrlm7":        { type: "iframe", name: "Barcelona vs Real Madrid (Server 7 - DAZN LaLiga)", url: "https://shoewiki.click/fw2jrum9-448" },
-            "barvsrlm8":        { type: "iframe", name: "Barcelona vs Real Madrid (Server 8 - beIN MENA)", url: "https://shoewiki.click/gh9m7u89-8471" },
-            "barvsrlm9":        { type: "iframe", name: "Barcelona vs Real Madrid (Server 9 - Sky UHD)", url: "https://pijirege.st/live-tv?ch=skysportsmaineventuhd-uk" },
-            "barvsrlm10":       { type: "iframe", name: "Barcelona vs Real Madrid (Server 10 - Eleven Sports 1)", url: "https://pijirege.st/live-tv?ch=elevensports1-pl" },
-
-            // Aliases with underscores
-            "barvsrlm_1":       { type: "iframe", name: "Barcelona vs Real Madrid (Server 1)", url: "https://shoewiki.click/vowrwhdn-2491" },
-            "barvsrlm_2":       { type: "iframe", name: "Barcelona vs Real Madrid (Server 2)", url: "https://shoewiki.click/n58ajgfx-472" },
-            "barvsrlm_3":       { type: "iframe", name: "Barcelona vs Real Madrid (Server 3)", url: "https://shoewiki.click/6trsant7-1421" },
-            "barvsrlm_4":       { type: "iframe", name: "Barcelona vs Real Madrid (Server 4)", url: "https://shoewiki.click/e0lyrkhr-1002" },
-            "barvsrlm_5":       { type: "iframe", name: "Barcelona vs Real Madrid (Server 5)", url: "https://shoewiki.click/gbw09ann-983" },
-            "barvsrlm_6":       { type: "iframe", name: "Barcelona vs Real Madrid (Server 6 - Premier Sports 1)", url: "https://shoewiki.click/nf1skh2l-1926" },
-            "barvsrlm_7":       { type: "iframe", name: "Barcelona vs Real Madrid (Server 7 - DAZN LaLiga)", url: "https://shoewiki.click/fw2jrum9-448" },
-            "barvsrlm_8":       { type: "iframe", name: "Barcelona vs Real Madrid (Server 8 - beIN MENA)", url: "https://shoewiki.click/gh9m7u89-8471" },
-            "barvsrlm_9":       { type: "iframe", name: "Barcelona vs Real Madrid (Server 9 - Sky UHD)", url: "https://pijirege.st/live-tv?ch=skysportsmaineventuhd-uk" },
-            "barvsrlm_10":      { type: "iframe", name: "Barcelona vs Real Madrid (Server 10 - Eleven Sports 1)", url: "https://pijirege.st/live-tv?ch=elevensports1-pl" },
-
-            // Named aliases for quick access
-            "barvsrlm_premier": { type: "iframe", name: "Barcelona vs Real Madrid (Premier Sports 1)", url: "https://shoewiki.click/nf1skh2l-1926" },
-            "barvsrlm_prem1":   { type: "iframe", name: "Barcelona vs Real Madrid (Premier Sports 1)", url: "https://shoewiki.click/nf1skh2l-1926" },
-            "barvsrlm_prem":    { type: "iframe", name: "Barcelona vs Real Madrid (Premier Sports 1)", url: "https://shoewiki.click/nf1skh2l-1926" },
-            "barvsrlm_dazn":    { type: "iframe", name: "Barcelona vs Real Madrid (DAZN LaLiga)", url: "https://shoewiki.click/fw2jrum9-448" },
-            "barvsrlm_bein":    { type: "iframe", name: "Barcelona vs Real Madrid (beIN Sports)", url: "https://shoewiki.click/gh9m7u89-8471" },
-            "barvsrlm_uhd":     { type: "iframe", name: "Barcelona vs Real Madrid (Sky UHD)", url: "https://pijirege.st/live-tv?ch=skysportsmaineventuhd-uk" },
             "premier1":         { type: "iframe", name: "Premier Sports 1 HD", url: "https://shoewiki.click/nf1skh2l-1926" },
             "premiersports1":   { type: "iframe", name: "Premier Sports 1 HD", url: "https://shoewiki.click/nf1skh2l-1926" },
             "daznlaliga":       { type: "iframe", name: "DAZN LaLiga Spain", url: "https://shoewiki.click/fw2jrum9-448" },
-
-            // Mobile typo aliases
-            "bavsrlm":          { type: "iframe", name: "Barcelona vs Real Madrid (Server 1)", url: "https://shoewiki.click/vowrwhdn-2491" },
-            "bavsrlm1":         { type: "iframe", name: "Barcelona vs Real Madrid (Server 1)", url: "https://shoewiki.click/vowrwhdn-2491" },
-            "bavsrlm2":         { type: "iframe", name: "Barcelona vs Real Madrid (Server 2)", url: "https://shoewiki.click/n58ajgfx-472" },
-            "bavsrlm3":         { type: "iframe", name: "Barcelona vs Real Madrid (Server 3)", url: "https://shoewiki.click/6trsant7-1421" },
-            "bavsrlm4":         { type: "iframe", name: "Barcelona vs Real Madrid (Server 4)", url: "https://shoewiki.click/e0lyrkhr-1002" },
-            "bavsrlm5":         { type: "iframe", name: "Barcelona vs Real Madrid (Server 5)", url: "https://shoewiki.click/gbw09ann-983" },
-            "bavsrlm6":         { type: "iframe", name: "Barcelona vs Real Madrid (Server 6)", url: "https://shoewiki.click/nf1skh2l-1926" },
-            "bavsrlm7":         { type: "iframe", name: "Barcelona vs Real Madrid (Server 7)", url: "https://shoewiki.click/fw2jrum9-448" },
-            "bavsrlm8":         { type: "iframe", name: "Barcelona vs Real Madrid (Server 8)", url: "https://shoewiki.click/gh9m7u89-8471" },
-            "bavsrlm9":         { type: "iframe", name: "Barcelona vs Real Madrid (Server 9)", url: "https://pijirege.st/live-tv?ch=skysportsmaineventuhd-uk" },
-            "bavsrlm10":        { type: "iframe", name: "Barcelona vs Real Madrid (Server 10)", url: "https://pijirege.st/live-tv?ch=elevensports1-pl" },
-
-            "barcavsrlm":       { type: "iframe", name: "Barcelona vs Real Madrid (Server 1)", url: "https://shoewiki.click/vowrwhdn-2491" },
-            "barcavsrealmadrid":{ type: "iframe", name: "Barcelona vs Real Madrid (Server 1)", url: "https://shoewiki.click/vowrwhdn-2491" },
-            "clasico":          { type: "iframe", name: "Barcelona vs Real Madrid (Server 1)", url: "https://shoewiki.click/vowrwhdn-2491" },
-            "elclasico":        { type: "iframe", name: "Barcelona vs Real Madrid (Server 1)", url: "https://shoewiki.click/vowrwhdn-2491" },
-            "barca":            { type: "iframe", name: "Barcelona vs Real Madrid (Server 1)", url: "https://shoewiki.click/vowrwhdn-2491" },
-            "realmadrid":       { type: "iframe", name: "Barcelona vs Real Madrid (Server 1)", url: "https://shoewiki.click/vowrwhdn-2491" },
             "movistarlaliga_web": { type: "iframe", name: "Movistar LaLiga Spain (Trend48)", url: "https://shoewiki.click/vowrwhdn-2491" },
             "mliga_web":          { type: "iframe", name: "Movistar LaLiga Spain (Trend48)", url: "https://shoewiki.click/vowrwhdn-2491" },
             "movistardeportes_web":{ type: "iframe",name: "Movistar Deportes Spain (Trend48)",url: "https://shoewiki.click/gzli3jta-570" },
@@ -2513,44 +2318,14 @@
                         if (dynamicCh) {
                             renderChannel(dynamicCh);
                         } else {
-                            var chName = streamKey.replace(/^(m|tim|adil|futx)-/, '').replace(/-/g, ' ').toUpperCase() + (explicitSer ? ' (Server ' + serParam + ')' : '');
-                            var targetUrl = '';
-
-                            if (/f1|formula|qatar|grandprix|motor/i.test(streamKey)) {
-                                targetUrl = (serParam === '4') ? 'https://shoewiki.click/f596f98r-6977' : 'https://shoewiki.click/5rvazszz-6983';
-                                chName = (serParam === '4') ? 'Formula 1 (Sky Sports F1)' : 'Formula 1 (DAZN F1)';
-                            } else if (/psg|paris|lyon|lehavre|monaco|nice/i.test(streamKey)) {
-                                targetUrl = (serParam === '2') ? 'https://shoewiki.click/gbw09ann-983'
-                                          : (serParam === '3') ? 'https://shoewiki.click/gh9m7u89-8471'
-                                          : (serParam === '4') ? 'https://shoewiki.click/ahl77cgo-3597'
-                                          : (serParam === '5') ? 'https://shoewiki.click/klk0j7p2-3347'
-                                          : (serParam === '6') ? 'https://shoewiki.click/ketbclv0-4795'
-                                          : 'https://shoewiki.click/9shjacii-7101';
-                                chName = 'Paris Saint-Germain (Server ' + serParam + ')';
-                            } else if (/barca|barcelona|real|madrid|clasico|laliga/i.test(streamKey)) {
-                                targetUrl = 'https://shoewiki.click/vowrwhdn-2491';
-                                chName = 'La Liga Live (Movistar)';
-                            } else if (/arsenal|chelsea|liverpool|city|united|tnt|premier|epl/i.test(streamKey)) {
-                                targetUrl = 'https://shoewiki.click/e0lyrkhr-1002';
-                                chName = 'Premier League Live (TNT Sports 1)';
-                            } else {
-                                targetUrl = 'https://shoewiki.click/9shjacii-7101';
-                            }
-
-                            renderChannel({
-                                type: 'iframe',
-                                name: chName,
-                                url: targetUrl
-                            });
+                            var errTitle = document.getElementById('error-title');
+                            var errDesc = document.getElementById('error-desc');
+                            if (errTitle) errTitle.textContent = 'Match Ended / Stream Offline';
+                            if (errDesc) errDesc.textContent = 'This match has already finished and its standalone link has been removed. Open ASOP to watch active live and upcoming matches.';
+                            document.getElementById('error-view').classList.remove('hidden');
                         }
                     });
                     return;
-                }
-
-                if (!ch && /invspks|indvspak|saff/i.test(streamKey)) {
-                    if (serParam === '2') ch = channels['invspks2'];
-                    else if (serParam === '3') ch = channels['invspks3'];
-                    else ch = channels['invspks1'] || channels['invspks'];
                 }
 
                 if (!ch && /f1_?atv|f1_?apple|atvf1|^atv$|f1_?tv|formula|brazil|fp2|practice/i.test(streamKey)) {
@@ -2604,19 +2379,6 @@
                         if (serParam === '2') ch = channels['f1fc2'] || channels['fc2'];
                         else if (serParam === '3') ch = channels['f1tv'] || channels['f1apple'];
                         else ch = channels['f1fc'] || channels['fc1'];
-                    } else if (/invspks|indvspak|saff/i.test(streamKey)) {
-                        if (serParam === '2') ch = channels['invspks2'];
-                        else if (serParam === '3') ch = channels['invspks3'];
-                        else ch = channels['invspks1'] || channels['invspks'];
-                    } else if (/pakvssl|pakistan|sri_?lanka|^pak$|^sl$/i.test(streamKey)) {
-                        if (serParam === '2' && channels['pakvssl_sky']) ch = channels['pakvssl_sky'];
-                        else if (serParam === '3' && channels['pakvssl_sony']) ch = channels['pakvssl_sony'];
-                        else if (serParam === '4' && channels['willow_trend48']) ch = channels['willow_trend48'];
-                        else if (serParam === '5' && channels['skysportscricket']) ch = channels['skysportscricket'];
-                    } else if (/aus|sa|south/i.test(streamKey)) {
-                        if (serParam === '2' && channels['willow_trend48']) ch = channels['willow_trend48'];
-                        else if (serParam === '3' && channels['foxcricket']) ch = channels['foxcricket'];
-                        else if (serParam === '4' && channels['skysportscricket']) ch = channels['skysportscricket'];
                     } else if (/psg|paris|lyon|lehavre/i.test(streamKey)) {
                         if (serParam === '2') ch = channels['psg2'] || channels['psgvslyon2'];
                         else if (serParam === '3') ch = channels['psg3'] || channels['psgvslyon3'];
@@ -2624,48 +2386,10 @@
                         else if (serParam === '5') ch = channels['psg5'];
                         else if (serParam === '6') ch = channels['psg6'];
                         else ch = channels['psg1'] || channels['psg'] || channels['psgvslyon'];
-                    } else if (/auxerre|parisfc|5e5dea16e2eee90b365eff3d98aa1a57/i.test(streamKey)) {
-                        if (serParam === '2') ch = channels['auxerre_vs_paris2'];
-                        else ch = channels['auxerre_vs_paris1'] || channels['auxerre_vs_paris'];
-                    } else if (/intvsmil|venezia|inter/i.test(streamKey)) {
-                        if (serParam === '2') ch = channels['intvsmil2'];
-                        else ch = channels['intvsmil'];
-                    } else if (/milvsbol|acmvsbol|bologna|milan/i.test(streamKey)) {
-                        if (serParam === '2') ch = channels['milvsbol2'];
-                        else ch = channels['milvsbol'];
-                    } else if (/parvsuid|parma|udinese/i.test(streamKey)) {
-                        if (serParam === '2') ch = channels['parvsuid2'];
-                        else ch = channels['parvsuid'];
-                    } else if (/^dfb/i.test(streamKey)) {
-                        if (serParam === '2') ch = channels['dfb2'];
-                        else ch = channels['dfb1'] || channels['dfb'];
-                    } else if (/^daznd*$/i.test(streamKey)) {
+                    } else if (/^dazn\d*$/i.test(streamKey)) {
                         if (serParam === '2') ch = channels['dazn2'];
                         else if (serParam === '3') ch = channels['dazn3'];
                         else ch = channels['dazn1'] || channels['dazn'];
-                    } else if (/bdor|ballon|ceremony/i.test(streamKey)) {
-                        if (streamKey === 'bdorall' || streamKey === 'bdor_all' || serParam === 'all' || serParam === 'm3u8') ch = channels['bdorall'];
-                        if (serParam === '2') ch = channels['bdor2'];
-                        else if (serParam === '3') ch = channels['bdor3'];
-                        else if (serParam === '4') ch = channels['bdor4'];
-                        else ch = channels['bdor'];
-                    } else if (/aek|athens/i.test(streamKey)) {
-                        if (serParam === '2') ch = channels['aekvsrlm2'] || channels['tnt3'];
-                        else if (serParam === '3') ch = channels['aekvsrlm3'];
-                        else if (serParam === '4') ch = channels['aekvsrlm4'];
-                        else if (serParam === '5') ch = channels['aekvsrlm5'];
-                        else ch = channels['aekvsrlm1'] || channels['aekvsrlm'] || channels['cbs'];
-                    } else if (/barvsrlm|bavsrlm|barca|rlm|realmadrid|clasico/i.test(streamKey)) {
-                        if (serParam === '2') ch = channels['barvsrlm2'];
-                        else if (serParam === '3') ch = channels['barvsrlm3'];
-                        else if (serParam === '4') ch = channels['barvsrlm4'];
-                        else if (serParam === '5') ch = channels['barvsrlm5'];
-                        else if (serParam === '6') ch = channels['barvsrlm6'];
-                        else if (serParam === '7') ch = channels['barvsrlm7'];
-                        else if (serParam === '8') ch = channels['barvsrlm8'];
-                        else if (serParam === '9') ch = channels['barvsrlm9'];
-                        else if (serParam === '10') ch = channels['barvsrlm10'];
-                        else ch = channels['barvsrlm1'];
                     } else if (/ten1|sony1|sten1/i.test(streamKey)) {
                         if (serParam === '2') ch = channels['sony1_web'];
                         else if (serParam === '3') ch = channels['sten1'];

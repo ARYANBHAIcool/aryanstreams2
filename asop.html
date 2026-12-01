@@ -286,15 +286,7 @@
             'tennis': '🎾'
         };
 
-        // Known direct embed servers for popular matches
-        var knownDirectEmbeds = {
-            'm-paris-saint-germain-vs-lyon-1025': { name: 'beIN Sports USA HD', url: 'https://pijirege.st/live-tv?ch=9shjacii' },
-            'm-le-havre-ac-vs-paris-saint-germain-1030': { name: 'beIN Sports USA HD', url: 'https://pijirege.st/live-tv?ch=9shjacii' },
-            'm-nice-vs-stade-rennais-1031': { name: 'Arena 8 Croatia', url: 'https://pijirege.st/live-tv?ch=skysportarena-it' },
-            'm-konyaspor-vs-galatasaray-1030': { name: 'Server 2 (HD)', url: 'https://gistero.st/embed/OUIgV_cAKI4c8GR24YzRDRibkQd8yHACu4ukCo2fcNrpmYhQnA' },
-            'm-venezia-vs-inter-milan-1028': { name: 'Arena 4 Premium', url: 'https://pijirege.st/live-tv?ch=skysportarena-it' },
-            'm-ac-milan-vs-bologna-1028': { name: 'TNT Sports 1 UK', url: 'https://shoewiki.click/e0lyrkhr-1002' }
-        };
+        // Old static direct embeds removed automatically — all feeds resolve dynamically
 
         function cleanTeam(name) { return UnifiedStreams.cleanTeam(name); }
         function extractTeams(title) { return UnifiedStreams.extractTeams(title); }
@@ -313,16 +305,16 @@
             });
         }
 
-        // Determine if match is live
+        // Determine if match is live (returns false once match is over/expired)
         function isMatchLive(match) {
-            if (match.isLive === true) return true;
-            if (liveMatchesMap[match.id]) return true;
-            if (match.status === 'live') return true;
-            if (match.status === 'ended') return false;
+            if (!match || match.status === 'ended') return false;
+            if (window.UnifiedStreams && UnifiedStreams.isMatchExpired(match)) return false;
+            if (match.isLive === true || liveMatchesMap[match.id] || match.status === 'live') return true;
             if (match.date) {
                 var now = Date.now();
-                var diff = now - match.date;
-                if (diff >= 0 && diff <= 150 * 60 * 1000) {
+                var dur = (window.UnifiedStreams && UnifiedStreams.getMatchDurationMs) ? UnifiedStreams.getMatchDurationMs(match.category) : (195 * 60 * 1000);
+                var end = match.endDate || (match.date + dur);
+                if (now >= match.date && now <= end) {
                     return true;
                 }
             }
@@ -364,7 +356,7 @@
             var diffMs = d - now;
             var diffMins = Math.round(diffMs / 60000);
 
-            if (diffMins <= 0) return 'Live Now!';
+            if (diffMins <= 0) return 'In Progress';
             if (diffMins < 60) return 'In ' + diffMins + 'm';
             
             // Format time HH:MM
@@ -373,9 +365,19 @@
             return hours + ':' + mins + ' (' + Math.round(diffMins / 60) + 'h)';
         }
 
-        // Render match cards
+        // Render match cards (auto-removes finished matches on every render pass)
         function render() {
-            var filtered = allMatches.filter(function(m) {
+            var now = Date.now();
+            var activeMatches = allMatches.filter(function(m) {
+                if (!m) return false;
+                if (window.UnifiedStreams && UnifiedStreams.isMatchExpired(m, 0, false, m.category, now)) return false;
+                return true;
+            });
+            allMatches = activeMatches;
+
+            var totalLiveActive = activeMatches.filter(function(m) { return isMatchLive(m); }).length;
+
+            var filtered = activeMatches.filter(function(m) {
                 // Sport filter
                 if (currentSport !== 'all') {
                     var cat = (m.category || '').toLowerCase();
@@ -406,10 +408,10 @@
                 return (a.date || 0) - (b.date || 0);
             });
 
-            // Update counters
-            document.getElementById('totalCount').textContent = allMatches.length;
-            document.getElementById('liveCount').textContent = Object.keys(liveMatchesMap).length;
-            document.getElementById('upcomingCount').textContent = Math.max(0, allMatches.length - Object.keys(liveMatchesMap).length);
+            // Update counters strictly from active non-expired matches
+            document.getElementById('totalCount').textContent = activeMatches.length;
+            document.getElementById('liveCount').textContent = totalLiveActive;
+            document.getElementById('upcomingCount').textContent = Math.max(0, activeMatches.length - totalLiveActive);
             document.getElementById('liveBadgeNumber').textContent = liveList.length;
             document.getElementById('upcomingBadgeNumber').textContent = upcomingList.length;
 
