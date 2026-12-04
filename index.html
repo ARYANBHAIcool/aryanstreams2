@@ -2215,22 +2215,28 @@
             }
         }
 
-        window.onload = async function () {
+        document.addEventListener('DOMContentLoaded', async function () {
             try {
                 if (sessionStorage.getItem('overlay_closed') === 'true') {
                     closeOverlay();
                 }
             } catch (e) {}
 
-            try {
-                await fetchLatestSonyStreams();
-            } catch(e) {}
-
             var searchStr = window.location.search;
             if (!searchStr && window.location.hash) {
                 searchStr = '?' + window.location.hash.replace(/^#/, '');
             }
             var urlParams = new URLSearchParams(searchStr);
+            var rawIdHint = (urlParams.get('id') || urlParams.get('play') || urlParams.get('match') || urlParams.get('channel') || urlParams.get('ch') || urlParams.get('stream') || '').toLowerCase();
+            // Only await Sony playlist refresh when the requested ID is a Sony/generic M3U key; never stall matches or web embeds
+            if (!rawIdHint || /^(?:ten[1-5]|sony[1-5]|sten[1-5]|s[1-5]|setm3u|sabm3u|maxm3u|pixm3u|ios|m3u|m3u8|all)/i.test(rawIdHint)) {
+                try {
+                    await Promise.race([
+                        fetchLatestSonyStreams(),
+                        new Promise(function(resolve) { setTimeout(resolve, 2500); })
+                    ]);
+                } catch(e) {}
+            }
             var streamKey = urlParams.get('id') || urlParams.get('play') || urlParams.get('match') || urlParams.get('channel') || urlParams.get('ch');
             if (!streamKey || streamKey === '0' || streamKey === '1') {
                 var streamParam = urlParams.get('stream');
@@ -2470,7 +2476,7 @@
                 }
             }
             document.getElementById('error-view').classList.remove('hidden');
-        };
+        });
 
         function renderChannel(ch) {
             if (!ch) return;

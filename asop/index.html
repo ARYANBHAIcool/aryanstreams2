@@ -94,7 +94,9 @@
                     <button onclick="setSportFilter('all')" class="sport-nav-btn px-3 py-1.5 rounded-lg text-sm font-semibold text-orange-400 bg-orange-500/10 hover:bg-orange-500/20 transition-colors" data-sport="all">ALL</button>
                     <button onclick="setSportFilter('football')" class="sport-nav-btn px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-white hover:bg-neutral-800 transition-colors" data-sport="football">SOCCER</button>
                     <button onclick="setSportFilter('cricket')" class="sport-nav-btn px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-white hover:bg-neutral-800 transition-colors" data-sport="cricket">CRICKET</button>
+                    <button onclick="setSportFilter('f1')" class="sport-nav-btn px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-white hover:bg-neutral-800 transition-colors" data-sport="f1">F1</button>
                     <button onclick="setSportFilter('basketball')" class="sport-nav-btn px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-white hover:bg-neutral-800 transition-colors" data-sport="basketball">BASKETBALL</button>
+                    <button onclick="setSportFilter('fights')" class="sport-nav-btn px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-white hover:bg-neutral-800 transition-colors" data-sport="fights">FIGHTS</button>
                     <button onclick="setSportFilter('american-football')" class="sport-nav-btn px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-white hover:bg-neutral-800 transition-colors" data-sport="american-football">NFL</button>
                     <button onclick="setSportFilter('hockey')" class="sport-nav-btn px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-white hover:bg-neutral-800 transition-colors" data-sport="hockey">HOCKEY</button>
                 </nav>
@@ -149,13 +151,15 @@
 
             <!-- Sport Category Pills -->
             <div class="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none text-xs">
-                <button onclick="setSportFilter('all')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-orange-500 text-black" data-sport="all">⭐ All</button>
-                <button onclick="setSportFilter('football')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-neutral-800 text-neutral-300 hover:bg-neutral-700 hover:text-white" data-sport="football">⚽ Football</button>
-                <button onclick="setSportFilter('cricket')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-neutral-800 text-neutral-300 hover:bg-neutral-700 hover:text-white" data-sport="cricket">🏏 Cricket</button>
-                <button onclick="setSportFilter('basketball')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-neutral-800 text-neutral-300 hover:bg-neutral-700 hover:text-white" data-sport="basketball">🏀 Basketball</button>
-                <button onclick="setSportFilter('american-football')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-neutral-800 text-neutral-300 hover:bg-neutral-700 hover:text-white" data-sport="american-football">🏈 NFL</button>
-                <button onclick="setSportFilter('hockey')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-neutral-800 text-neutral-300 hover:bg-neutral-700 hover:text-white" data-sport="hockey">🏒 Hockey</button>
-                <button onclick="setSportFilter('darts')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-neutral-800 text-neutral-300 hover:bg-neutral-700 hover:text-white" data-sport="darts">🎯 Darts</button>
+                <button onclick="setSportFilter('all')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-orange-500 text-black whitespace-nowrap" data-sport="all">⭐ All</button>
+                <button onclick="setSportFilter('football')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-neutral-800 text-neutral-300 hover:bg-neutral-700 hover:text-white whitespace-nowrap" data-sport="football">⚽ Football</button>
+                <button onclick="setSportFilter('cricket')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-neutral-800 text-neutral-300 hover:bg-neutral-700 hover:text-white whitespace-nowrap" data-sport="cricket">🏏 Cricket</button>
+                <button onclick="setSportFilter('f1')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-neutral-800 text-neutral-300 hover:bg-neutral-700 hover:text-white whitespace-nowrap" data-sport="f1">🏎️ F1 / Motor</button>
+                <button onclick="setSportFilter('basketball')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-neutral-800 text-neutral-300 hover:bg-neutral-700 hover:text-white whitespace-nowrap" data-sport="basketball">🏀 Basketball</button>
+                <button onclick="setSportFilter('fights')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-neutral-800 text-neutral-300 hover:bg-neutral-700 hover:text-white whitespace-nowrap" data-sport="fights">🥊 Fights / WWE</button>
+                <button onclick="setSportFilter('american-football')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-neutral-800 text-neutral-300 hover:bg-neutral-700 hover:text-white whitespace-nowrap" data-sport="american-football">🏈 NFL</button>
+                <button onclick="setSportFilter('hockey')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-neutral-800 text-neutral-300 hover:bg-neutral-700 hover:text-white whitespace-nowrap" data-sport="hockey">🏒 Hockey</button>
+                <button onclick="setSportFilter('darts')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-neutral-800 text-neutral-300 hover:bg-neutral-700 hover:text-white whitespace-nowrap" data-sport="darts">🎯 Darts</button>
             </div>
         </div>
     </div>
@@ -283,6 +287,14 @@
             'baseball': '⚾',
             'darts': '🎯',
             'f1': '🏎️',
+            'motor-sports': '🏎️',
+            'motorsports': '🏎️',
+            'boxing': '🥊',
+            'fight': '🥊',
+            'fights': '🥊',
+            'ufc': '🥊',
+            'mma': '🥊',
+            'wwe': '🤼',
             'tennis': '🎾'
         };
 
@@ -347,22 +359,43 @@
             return { t1: title, t2: '' };
         }
 
-        // Format countdown or start time
-        function formatMatchTime(timestamp, isLive) {
-            if (isLive) return 'Live Now!';
-            if (!timestamp) return 'Scheduled';
+        // Format local clock time and relative countdown clearly
+        function formatClockTime(timestamp) {
+            if (!timestamp) return '';
             var d = new Date(timestamp);
             var now = new Date();
-            var diffMs = d - now;
+            var timeStr = d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+            if (d.toDateString() !== now.toDateString()) {
+                var dayStr = d.toLocaleDateString([], { month: 'short', day: 'numeric' });
+                return dayStr + ' · ' + timeStr;
+            }
+            return timeStr;
+        }
+
+        function formatMatchTime(timestamp, isLive) {
+            var clock = formatClockTime(timestamp);
+            if (isLive) return clock ? ('Live · ' + clock) : 'Live Now!';
+            if (!timestamp) return 'Scheduled';
+            var diffMs = timestamp - Date.now();
             var diffMins = Math.round(diffMs / 60000);
 
-            if (diffMins <= 0) return 'In Progress';
-            if (diffMins < 60) return 'In ' + diffMins + 'm';
-            
-            // Format time HH:MM
-            var hours = d.getHours().toString().padStart(2, '0');
-            var mins = d.getMinutes().toString().padStart(2, '0');
-            return hours + ':' + mins + ' (' + Math.round(diffMins / 60) + 'h)';
+            if (diffMins <= 0) return clock ? ('Live · ' + clock) : 'In Progress';
+            if (diffMins < 60) return clock + ' (In ' + diffMins + 'm)';
+            var hrs = Math.floor(diffMins / 60);
+            var rem = diffMins % 60;
+            return clock + ' (In ' + hrs + 'h' + (rem >= 5 ? ' ' + rem + 'm' : '') + ')';
+        }
+
+        function matchesSportFilter(cat, selected) {
+            if (selected === 'all') return true;
+            var c = (cat || 'football').toLowerCase();
+            if (selected === 'fights') {
+                return c === 'fights' || c === 'fight' || c === 'boxing' || c === 'wwe' || c === 'ufc' || c === 'mma';
+            }
+            if (selected === 'f1') {
+                return c === 'f1' || c === 'motor-sports' || c === 'motorsports';
+            }
+            return c === selected;
         }
 
         // Render match cards (auto-removes finished matches on every render pass)
@@ -378,12 +411,7 @@
             var totalLiveActive = activeMatches.filter(function(m) { return isMatchLive(m); }).length;
 
             var filtered = activeMatches.filter(function(m) {
-                // Sport filter
-                if (currentSport !== 'all') {
-                    var cat = (m.category || '').toLowerCase();
-                    if (cat !== currentSport) return false;
-                }
-                // Search filter
+                if (!matchesSportFilter(m.category, currentSport)) return false;
                 if (searchQuery) {
                     var q = searchQuery.toLowerCase();
                     var matchText = ((m.title || '') + ' ' + (m.id || '') + ' ' + (m.category || '')).toLowerCase();
@@ -401,6 +429,11 @@
                 } else {
                     upcomingList.push(m);
                 }
+            });
+
+            liveList.sort(function(a, b) {
+                if (!!a.isLiveExplicit !== !!b.isLiveExplicit) return a.isLiveExplicit ? -1 : 1;
+                return (b.date || 0) - (a.date || 0);
             });
 
             // Sort upcoming by start date
@@ -453,8 +486,10 @@
             var teams = parseTeams(m.title);
             var sport = (m.category || 'football').toLowerCase();
             var icon = sportIcons[sport] || '⚽';
+            var clockStr = formatClockTime(m.date);
             var timeText = formatMatchTime(m.date, isLive);
             var sources = getMatchSources(m);
+            var safeId = escapeHtml(m.id);
 
             // Server buttons HTML (if 1 then Server 1, if multiple then Server 1, Server 2...)
             var serverBtnsHtml = sources.map(function(s, idx) {
@@ -462,20 +497,21 @@
                     ? 'bg-orange-500 hover:bg-orange-600 text-black font-extrabold shadow-sm'
                     : 'bg-neutral-800 hover:bg-neutral-700 text-neutral-200 border border-neutral-700/80 font-bold';
 
-                return '<button onclick="openPlayerWithSource(\'' + m.id + '\', ' + idx + ', event)" title="' + (s.detail || s.name) + '" class="server-btn ' + btnClass + ' text-[11px] px-2.5 py-1 rounded-md whitespace-nowrap transition cursor-pointer">' +
+                return '<button onclick="openPlayerWithSource(\'' + safeId + '\', ' + idx + ', event)" title="' + escapeHtml(s.detail || s.name) + '" class="server-btn ' + btnClass + ' text-[11px] px-2.5 py-1 rounded-md whitespace-nowrap transition cursor-pointer">' +
                        s.name +
                        '</button>';
             }).join('');
 
-            return '<div onclick="openPlayerWithSource(\'' + m.id + '\', 0, event)" class="match-card text-white/90 w-full min-h-16 rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-3 text-sm p-3.5 border border-neutral-800/80 cursor-pointer">' +
+            return '<div onclick="openPlayerWithSource(\'' + safeId + '\', 0, event)" class="match-card text-white/90 w-full min-h-16 rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-3 text-sm p-3.5 border border-neutral-800/80 cursor-pointer">' +
                 // Left: Status, Category, Teams
                 '<div class="flex items-center gap-3 sm:gap-4 min-w-0 flex-1">' +
                     // Status Indicator
-                    '<div class="flex items-center gap-2.5 shrink-0 min-w-[95px]">' +
+                    '<div class="flex items-center gap-2.5 shrink-0 min-w-[125px]">' +
                         '<div class="' + (isLive ? 'bg-orange-500 shadow-[0_0_10px_rgba(249,115,22,0.8)]' : 'bg-neutral-600') + ' min-h-11 w-1.5 rounded-e-xl shrink-0"></div>' +
                         '<div class="flex flex-col">' +
                             (isLive 
-                                ? '<div class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-orange-500 pulse-live"></span><span class="text-xs font-black text-orange-400 tracking-wide uppercase">Live Now!</span></div>' 
+                                ? '<div class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-orange-500 pulse-live"></span><span class="text-xs font-black text-orange-400 tracking-wide uppercase">Live Now!</span></div>' +
+                                  (clockStr ? '<span class="text-[11px] font-semibold text-neutral-300">' + clockStr + '</span>' : '')
                                 : '<div class="text-xs font-bold text-neutral-200">' + timeText + '</div>'
                             ) +
                             '<span class="text-[11px] text-neutral-400 capitalize">' + (m.category || 'Sports') + '</span>' +
@@ -667,8 +703,16 @@
             if (e.target === this) closePlayerModal();
         });
 
-        // Initialize on load
+        // Initialize on load: instant cached paint if fresh, then live background sync
         window.addEventListener('DOMContentLoaded', function() {
+            if (window.UnifiedStreams && typeof UnifiedStreams.readCachedUnifiedMatches === 'function') {
+                var cached = UnifiedStreams.readCachedUnifiedMatches(5 * 60 * 1000);
+                if (cached && cached.unified && cached.unified.length > 0) {
+                    liveMatchesMap = cached.liveMatchesMap || {};
+                    allMatches = cached.unified;
+                    render();
+                }
+            }
             fetchMatches();
             // Auto refresh every 45 seconds
             autoRefreshTimer = setInterval(fetchMatches, 45000);
