@@ -1,447 +1,15 @@
 {
-  "last_updated": "12/3/2026, 6:45:24 PM IST",
+  "last_updated": "12/4/2026, 1:49:23 PM IST",
   "source": "AryanStreams Official Feed",
-  "football_count": 19,
-  "cricket_count": 5,
+  "football_count": 0,
+  "cricket_count": 6,
   "events": [
-    {
-      "id": 14333,
-      "title": "Kitchee SC vs Kuching City",
-      "slug": "Kitchee-SC-vs-Kuching-City",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "AFC Champions League Two",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
-        "teamA": "Kitchee SC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/42199/image",
-        "teamB": "Kuching City",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/338334/image",
-        "startTimeIST": "2026-12-03 17:45:00 IST",
-        "endTimeIST": "2026-12-03 20:05:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "TAPMAD - AQ",
-          "type": "m3u8",
-          "link": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
-          "api": ""
-        },
-        {
-          "id": 2,
-          "title": "FANCODE [IND]",
-          "type": "m3u8",
-          "link": "https://in-mc-vod.fancode.com/mumbai/4249047_english_hls_17242df7cd54066_1ta-di_h264/index.m3u8",
-          "api": ""
-        }
-      ]
-    },
-    {
-      "id": 14334,
-      "title": "Phnom Penh Crown vs Gangwon FC",
-      "slug": "Phnom-Penh-Crown-vs-Gangwon-FC",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "AFC Champions League Two",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
-        "teamA": "Phnom Penh Crown",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/35605/image",
-        "teamB": "Gangwon FC",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34220/image",
-        "startTimeIST": "2026-12-03 17:45:00 IST",
-        "endTimeIST": "2026-12-03 20:05:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "TAPMAD - AQ",
-          "type": "m3u8",
-          "link": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
-          "api": ""
-        },
-        {
-          "id": 2,
-          "title": "FANCODE [IND]",
-          "type": "m3u8",
-          "link": "https://in-mc-vod.fancode.com/mumbai/4249048_english_hls_2a6370b75075381_1ta-di_h264/index.m3u8",
-          "api": ""
-        }
-      ]
-    },
-    {
-      "id": 13651,
-      "title": "Italy U17 vs Belgium U17",
-      "slug": "Italy-U17-vs-Belgium-U17",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "U17 World Championship",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "teamA": "Italy U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22616/image",
-        "teamB": "Belgium U17",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/22583/image",
-        "startTimeIST": "2026-12-03 18:30:00 IST",
-        "endTimeIST": "2026-12-03 20:50:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "FOX - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-          "api": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
-        },
-        {
-          "id": 2,
-          "title": "D Sports ES - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-          "api": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-        },
-        {
-          "id": 3,
-          "title": "AUVIO SPORTS FR AQ",
-          "type": "mpd",
-          "link": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L3/fc35c395/da226e04.isml/.mpd?t=2026-12-03T12:45:00.000",
-          "api": "e67f11abcff44cce85cd6eb8acf6afc1:2dfa7bd44fa93307bf54cdc92640f06f"
-        }
-      ]
-    },
-    {
-      "id": 13652,
-      "title": "Croatia U17 vs Argentina U17",
-      "slug": "Croatia-U17-vs-Argentina-U17",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "U17 World Championship",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "teamA": "Croatia U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22594/image",
-        "teamB": "Argentina U17",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/22576/image",
-        "startTimeIST": "2026-12-03 19:30:00 IST",
-        "endTimeIST": "2026-12-03 21:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14335,
-      "title": "Al-Shabab vs Al-Ettifaq",
-      "slug": "Al-Shabab-vs-Al-Ettifaq",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Saudi Pro League",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "teamA": "Al-Shabab",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34313/image",
-        "teamB": "Al-Ettifaq",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34318/image",
-        "startTimeIST": "2026-12-03 20:10:00 IST",
-        "endTimeIST": "2026-12-03 22:30:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14336,
-      "title": "Al-Taawoun vs Abha",
-      "slug": "Al-Taawoun-vs-Abha",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Saudi Pro League",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "teamA": "Al-Taawoun",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/56021/image",
-        "teamB": "Abha",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/168090/image",
-        "startTimeIST": "2026-12-03 20:15:00 IST",
-        "endTimeIST": "2026-12-03 22:35:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 13653,
-      "title": "Brazil U17 vs Morocco U17",
-      "slug": "Brazil-U17-vs-Morocco-U17",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "U17 World Championship",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "teamA": "Brazil U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22586/image",
-        "teamB": "Morocco U17",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/48862/image",
-        "startTimeIST": "2026-12-03 20:30:00 IST",
-        "endTimeIST": "2026-12-03 22:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 13654,
-      "title": "Spain U17 vs Ireland U17",
-      "slug": "Spain-U17-vs-Ireland-U17",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "U17 World Championship",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "teamA": "Spain U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22479/image",
-        "teamB": "Ireland U17",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/22476/image",
-        "startTimeIST": "2026-12-03 21:30:00 IST",
-        "endTimeIST": "2026-12-03 23:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 13660,
-      "title": "HNK Rijeka vs GNK Dinamo Zagreb",
-      "slug": "HNK-Rijeka-vs-GNK-Dinamo-Zagreb",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "HNL",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/170/image/dark",
-        "teamA": "HNK Rijeka",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2039/image",
-        "teamB": "GNK Dinamo Zagreb",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2032/image",
-        "startTimeIST": "2026-12-03 22:30:00 IST",
-        "endTimeIST": "2026-12-04 00:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14337,
-      "title": "Al-Hilal vs Diriyah",
-      "slug": "Al-Hilal-vs-Diriyah",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Saudi Pro League",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "teamA": "Al-Hilal",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/21895/image",
-        "teamB": "Diriyah",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/853574/image",
-        "startTimeIST": "2026-12-03 23:00:00 IST",
-        "endTimeIST": "2026-12-04 01:20:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14323,
-      "title": "CD Atlético Paso vs Sevilla",
-      "slug": "CD-Atlético-Paso-vs-Sevilla",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Copa del Rey",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "teamA": "CD Atlético Paso",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/327180/image",
-        "teamB": "Sevilla",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2833/image",
-        "startTimeIST": "2026-12-03 23:30:00 IST",
-        "endTimeIST": "2026-12-04 01:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14324,
-      "title": "Real Ávila CF vs Getafe",
-      "slug": "Real-Ávila-CF-vs-Getafe",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Copa del Rey",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "teamA": "Real Ávila CF",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/77859/image",
-        "teamB": "Getafe",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2859/image",
-        "startTimeIST": "2026-12-03 23:30:00 IST",
-        "endTimeIST": "2026-12-04 01:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 13662,
-      "title": "AFC Ajax vs FC Den Bosch",
-      "slug": "AFC-Ajax-vs-FC-Den-Bosch",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Eurojackpot KNVB Beker",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/330/image/dark",
-        "teamA": "AFC Ajax",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2953/image",
-        "teamB": "FC Den Bosch",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2963/image",
-        "startTimeIST": "2026-12-04 01:30:00 IST",
-        "endTimeIST": "2026-12-04 03:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14325,
-      "title": "CD Coria vs Málaga CF",
-      "slug": "CD-Coria-vs-Málaga-CF",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Copa del Rey",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "teamA": "CD Coria",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/263806/image",
-        "teamB": "Málaga CF",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2830/image",
-        "startTimeIST": "2026-12-04 01:30:00 IST",
-        "endTimeIST": "2026-12-04 03:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14338,
-      "title": "Juventus vs Sassuolo",
-      "slug": "Juventus-vs-Sassuolo",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Coppa Italia",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
-        "teamA": "Juventus",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2687/image",
-        "teamB": "Sassuolo",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2793/image",
-        "startTimeIST": "2026-12-04 01:30:00 IST",
-        "endTimeIST": "2026-12-04 03:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14326,
-      "title": "Real Jaén vs Valencia",
-      "slug": "Real-Jaén-vs-Valencia",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Copa del Rey",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "teamA": "Real Jaén",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2841/image",
-        "teamB": "Valencia",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2828/image",
-        "startTimeIST": "2026-12-04 01:30:00 IST",
-        "endTimeIST": "2026-12-04 03:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14322,
-      "title": "Real Zaragoza vs Burgos Club de Fútbol",
-      "slug": "Real-Zaragoza-vs-Burgos-Club-de-Fútbol",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Copa del Rey",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "teamA": "Real Zaragoza",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2815/image",
-        "teamB": "Burgos Club de Fútbol",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2854/image",
-        "startTimeIST": "2026-12-04 01:30:00 IST",
-        "endTimeIST": "2026-12-04 03:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14327,
-      "title": "SD Amorebieta vs Osasuna",
-      "slug": "SD-Amorebieta-vs-Osasuna",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Copa del Rey",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "teamA": "SD Amorebieta",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/54103/image",
-        "teamB": "Osasuna",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2820/image",
-        "startTimeIST": "2026-12-04 01:30:00 IST",
-        "endTimeIST": "2026-12-04 03:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14328,
-      "title": "Tottenham Hotspur vs Fulham",
-      "slug": "Tottenham-Hotspur-vs-Fulham",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Premier League",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "teamA": "Tottenham Hotspur",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/33/image",
-        "teamB": "Fulham",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/43/image",
-        "startTimeIST": "2026-12-04 01:30:00 IST",
-        "endTimeIST": "2026-12-04 03:50:00 IST"
-      },
-      "streams": []
-    },
     {
       "id": 1884,
       "title": "International League T20",
       "slug": "ILT-T20-vs-ILT-T",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "International League T20",
         "category": "Cricket",
@@ -459,42 +27,49 @@
           "id": 1,
           "title": "WILLOW - AQ",
           "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnbxqhbwxy/out/v1/645c17084c7641e5be28111ba80d63c3/cenc.mpd",
-          "api": "8a3760700764c7ec2b666fe60d9e1afa:4a8304da04c679d8e7ce96d85c92fa8f"
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lcnbgry9or/out/v1/67867fd15e4c400db437613d14c39465/cenc.mpd",
+          "api": "1543886211c5b937ae3ab6d8b76d312f:9376e065f14fada72557838d5cbb7002"
         },
         {
           "id": 2,
           "title": "TNT SPORTS - AQ",
           "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "api": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
         },
         {
           "id": 3,
+          "title": "FANCODE - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "api": "1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835"
+        },
+        {
+          "id": 4,
           "title": "TAMASHA PRO AQ",
           "type": "m3u8",
           "link": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8",
           "api": ""
         },
         {
-          "id": 4,
+          "id": 5,
           "title": "ZEE ZEST IN",
           "type": "mpd",
           "link": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
           "api": "ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735"
         },
         {
-          "id": 5,
+          "id": 6,
           "title": "UNITE8 SPORTS IN",
           "type": "mpd",
           "link": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
           "api": "d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f"
         },
         {
-          "id": 6,
+          "id": 7,
           "title": "FANCODE [IND]",
           "type": "m3u8",
-          "link": "https://in-mc-vod.fancode.com/mumbai/4251059_english_hls_a22f13544c18835_1ta-di_h264/index.m3u8",
+          "link": "https://in-mc-vod.fancode.com/mumbai/4251065_english_hls_1f3e3def5629412_1ta-di_h264/index.m3u8",
           "api": ""
         }
       ]
@@ -605,6 +180,21 @@
       ]
     },
     {
+      "id": "B0HTP4WGML",
+      "title": "Womens Big Bash League 2026 - Final - Sydney Sixers Women vs Perth Scorchers Women",
+      "slug": "womens-big-bash-league-2026-final-sydney-sixers-women-vs-perth-scorchers-women",
+      "cat": "Live Events",
+      "status": "live",
+      "event": {
+        "name": "Womens Big Bash League 2026 - Final - Sydney Sixers Women vs Perth Scorchers Women",
+        "category": "Cricket",
+        "teamA": "Team A",
+        "teamB": "Team B",
+        "startTimeIST": ""
+      },
+      "dashStreams": []
+    },
+    {
       "id": "B0HLPZMRSV",
       "title": "New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand",
       "slug": "new-zealand-tour-of-australia-2026-27-1st-test-australia-vs-new-zealand",
@@ -635,13 +225,13 @@
       "dashStreams": []
     },
     {
-      "id": "B0HRY82NS2",
-      "title": "Big Bash League 2026-27 - 1st Match - Melbourne Renegades vs Perth Scorchers",
-      "slug": "big-bash-league-2026-27-1st-match-melbourne-renegades-vs-perth-scorchers",
+      "id": "B0HTB7PT9G",
+      "title": "ACC Women's U19 Asia Cup 2026 - 1st Match - Pakistan Women U19 vs Thailand Women U19",
+      "slug": "acc-women-s-u19-asia-cup-2026-1st-match-pakistan-women-u19-vs-thailand-women-u19",
       "cat": "Live Events",
       "status": "live",
       "event": {
-        "name": "Big Bash League 2026-27 - 1st Match - Melbourne Renegades vs Perth Scorchers",
+        "name": "ACC Women's U19 Asia Cup 2026 - 1st Match - Pakistan Women U19 vs Thailand Women U19",
         "category": "Cricket",
         "teamA": "Team A",
         "teamB": "Team B",
