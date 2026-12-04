@@ -783,15 +783,19 @@
                                 if (!st || !st.url || !st.url.trim()) return;
                                 hasValidStream = true;
                                 var cleanUrl = st.url.trim();
+                                var isDash = /\.mpd(?:$|[?#])/i.test(cleanUrl);
+                                var isHls = /\.m3u8(?:$|[?#])/i.test(cleanUrl);
+                                var isTs = /\.ts(?:$|[?#])/i.test(cleanUrl);
+                                var srcType = isDash ? 'dash' : (isHls ? 'hls' : (isTs ? 'video' : 'iframe'));
                                 target.sources.push({
                                     index: target.sources.length + 1,
                                     name: 'Server ' + (target.sources.length + 1),
                                     detail: st.title ? ('Futbol-X ' + st.title) : 'Futbol-X HD',
-                                    type: 'hls',
+                                    type: srcType,
                                     isFutx: true,
                                     livePage: livePage,
                                     url: cleanUrl,
-                                    playerUrl: shakaBase + '?mpd=' + encodeURIComponent(cleanUrl)
+                                    playerUrl: (srcType === 'iframe') ? cleanUrl : (shakaBase + '?mpd=' + encodeURIComponent(cleanUrl))
                                 });
                             });
                         }
@@ -885,23 +889,17 @@
 
                 var titleName = matched.title + (serParam ? ' (Server ' + serParam + (src.detail ? ' · ' + src.detail : '') + ')' : '');
 
-                if (src.isFutx && src.url && src.url.indexOf('futx.nx.kg') !== -1 && src.url.indexOf('token=') === -1) {
-                    try {
-                        var fu = new URL(src.url);
-                        var ftokUrl = 'https://www.futbol-x.xyz/api/token.js?path=' + encodeURIComponent(fu.pathname) + '&sourceHost=' + encodeURIComponent(fu.hostname) + '&expires=900';
-                        fetch(ftokUrl).then(function (r) { return r.json(); }).then(function (ftData) {
-                            if (ftData && ftData.url) {
-                                cb({ type: 'video', name: titleName, url: ftData.url });
-                            } else if (src.livePage) {
-                                cb({ type: 'iframe', name: titleName, url: src.livePage });
-                            } else {
-                                cb({ type: 'video', name: titleName, url: src.url });
-                            }
-                        }).catch(function () {
-                            cb(src.livePage ? { type: 'iframe', name: titleName, url: src.livePage } : { type: 'video', name: titleName, url: src.url });
-                        });
-                        return;
-                    } catch (e) {}
+                if (src.isFutx) {
+                    resolveFutxStreamUrl(src.url, src.livePage).then(function (resolved) {
+                        if (!resolved) {
+                            cb(null);
+                        } else if (resolved.type === 'dash') {
+                            cb({ type: 'iframe', name: titleName, url: 'shaka_player.html?mpd=' + encodeURIComponent(resolved.url) });
+                        } else {
+                            cb({ type: resolved.type, name: titleName, url: resolved.url });
+                        }
+                    });
+                    return;
                 }
 
                 if (src.type === 'dash' || (src.url && src.url.indexOf('.mpd') !== -1)) {
@@ -924,6 +922,52 @@
         });
     }
 
+    /**
+     * Resolves a Futbol-X stream URL across any host by fetching a fresh Flussonic token when needed.
+     */
+    function resolveFutxStreamUrl(streamUrl, livePage) {
+        var cleanUrl = streamUrl ? String(streamUrl).trim() : '';
+        if (!cleanUrl) {
+            return Promise.resolve(livePage ? { type: 'iframe', url: livePage } : null);
+        }
+        if (/\.mpd(?:$|[?#])/i.test(cleanUrl)) {
+            return Promise.resolve({ type: 'dash', url: cleanUrl });
+        }
+        if (/\.ts(?:$|[?#])/i.test(cleanUrl)) {
+            return Promise.resolve({ type: 'video', url: cleanUrl });
+        }
+        if (!/\.m3u8(?:$|[?#])/i.test(cleanUrl)) {
+            return Promise.resolve({ type: 'iframe', url: cleanUrl });
+        }
+        if (cleanUrl.indexOf('token=') !== -1) {
+            return Promise.resolve({ type: 'video', url: cleanUrl });
+        }
+        try {
+            var fu = new URL(cleanUrl);
+            var ftokUrl = 'https://www.futbol-x.xyz/api/token.js?path=' + encodeURIComponent(fu.pathname) + '&sourceHost=' + encodeURIComponent(fu.hostname) + '&expires=900';
+            return fetch(ftokUrl, { cache: 'no-store' }).then(function (r) {
+                if (!r.ok) throw new Error('Token HTTP ' + r.status);
+                return r.json();
+            }).then(function (ftData) {
+                if (ftData && ftData.success) {
+                    if (ftData.tokenRequired === false) {
+                        return { type: 'video', url: cleanUrl };
+                    }
+                    if (ftData.url) {
+                        return { type: 'video', url: ftData.url };
+                    }
+                } else if (ftData && ftData.url) {
+                    return { type: 'video', url: ftData.url };
+                }
+                return livePage ? { type: 'iframe', url: livePage } : { type: 'video', url: cleanUrl };
+            }).catch(function () {
+                return livePage ? { type: 'iframe', url: livePage } : { type: 'video', url: cleanUrl };
+            });
+        } catch (e) {
+            return Promise.resolve(livePage ? { type: 'iframe', url: livePage } : { type: 'video', url: cleanUrl });
+        }
+    }
+
     global.UnifiedStreams = {
         cleanTeam: cleanTeam,
         extractTeams: extractTeams,
@@ -939,6 +983,7 @@
         fetchTimChannelMap: fetchTimChannelMap,
         getTrendyMasterServers: getTrendyMasterServers,
         fetchUnifiedMatches: fetchUnifiedMatches,
+        resolveFutxStreamUrl: resolveFutxStreamUrl,
         resolveUnifiedMatch: resolveUnifiedMatch
     };
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -504,6 +504,7 @@
         }
 
         // Open Modal Player
+        var modalLoadSeq = 0;
         function openPlayerWithSource(matchId, serverIdx, ev) {
             if (ev) ev.stopPropagation();
             var match = allMatches.find(function(m) { return m.id === matchId; });
@@ -511,6 +512,7 @@
 
             activeModalMatch = match;
             activeModalServerIndex = serverIdx || 0;
+            var reqSeq = ++modalLoadSeq;
 
             var sources = getMatchSources(match);
             var activeSource = sources[activeModalServerIndex] || sources[0];
@@ -522,8 +524,7 @@
 
             // Standalone link to index.html
             var isSub = window.location.pathname.indexOf('/asop') !== -1 && !window.location.pathname.endsWith('asop.html');
-            var extId = (/psg|paris|lyon/i.test(match.title || match.id)) ? 'psg' : match.id;
-            document.getElementById('modalExternalBtn').href = (isSub ? '../' : './') + '?id=' + encodeURIComponent(extId) + '&ser=' + (activeModalServerIndex + 1);
+            document.getElementById('modalExternalBtn').href = (isSub ? '../' : './') + '?id=' + encodeURIComponent(match.id) + '&ser=' + (activeModalServerIndex + 1);
 
             // Render Server Tabs inside modal
             var serverTabsHtml = sources.map(function(s, idx) {
@@ -542,37 +543,22 @@
             // Load iframe
             var frame = document.getElementById('modalIframe');
 
-            // Handle Futbol-X token resolution or live page fallback
-            if (activeSource && activeSource.isFutx) {
-                var streamUrl = activeSource.url;
-                if (streamUrl && streamUrl.indexOf('futx.nx.kg') !== -1 && streamUrl.indexOf('token=') === -1) {
-                    var shakaBase = isSub ? '../shaka_player.html' : './shaka_player.html';
-                    try {
-                        var fu = new URL(streamUrl);
-                        var tokUrl = 'https://www.futbol-x.xyz/api/token.js?path=' + encodeURIComponent(fu.pathname) + '&sourceHost=' + encodeURIComponent(fu.hostname) + '&expires=900';
-                        fetch(tokUrl).then(function(r) { return r.json(); }).then(function(tData) {
-                            if (tData && tData.url) {
-                                frame.src = shakaBase + '?mpd=' + encodeURIComponent(tData.url);
-                            } else if (activeSource.livePage) {
-                                frame.src = activeSource.livePage;
-                            } else {
-                                frame.src = shakaBase + '?mpd=' + encodeURIComponent(streamUrl);
-                            }
-                        }).catch(function() {
-                            if (activeSource.livePage) {
-                                frame.src = activeSource.livePage;
-                            } else {
-                                frame.src = shakaBase + '?mpd=' + encodeURIComponent(streamUrl);
-                            }
-                        });
-                        document.getElementById('playerModal').classList.remove('hidden');
-                        return;
-                    } catch(e) {}
-                } else if (activeSource.livePage && (!streamUrl || streamUrl.trim() === '')) {
-                    frame.src = activeSource.livePage;
-                    document.getElementById('playerModal').classList.remove('hidden');
-                    return;
-                }
+            // Handle Futbol-X token resolution or live page fallback via shared resolver helper
+            if (activeSource && activeSource.isFutx && typeof UnifiedStreams !== 'undefined' && typeof UnifiedStreams.resolveFutxStreamUrl === 'function') {
+                var shakaBase = isSub ? '../shaka_player.html' : './shaka_player.html';
+                frame.src = 'about:blank';
+                document.getElementById('playerModal').classList.remove('hidden');
+                UnifiedStreams.resolveFutxStreamUrl(activeSource.url, activeSource.livePage).then(function(resolved) {
+                    if (reqSeq !== modalLoadSeq) return;
+                    if (!resolved) {
+                        frame.src = activeSource.playerUrl || activeSource.url || '';
+                    } else if (resolved.type === 'iframe') {
+                        frame.src = resolved.url;
+                    } else {
+                        frame.src = shakaBase + '?mpd=' + encodeURIComponent(resolved.url);
+                    }
+                });
+                return;
             }
 
             frame.src = activeSource.playerUrl || activeSource.url;
@@ -586,6 +572,7 @@
         }
 
         function closePlayerModal() {
+            modalLoadSeq++;
             var frame = document.getElementById('modalIframe');
             frame.src = '';
             document.getElementById('playerModal').classList.add('hidden');
