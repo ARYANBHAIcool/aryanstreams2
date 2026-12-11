@@ -1,188 +1,13 @@
 {
-  "last_updated": "12/11/2026, 2:04:45 PM IST",
+  "last_updated": "12/12/2026, 2:07:02 AM IST",
   "source": "AryanStreams Official Feed",
   "events": [
-    {
-      "id": 15552,
-      "title": "Bangladesh Police FC vs Brothers Union",
-      "slug": "Bangladesh-Police-FC-vs-Brothers-Union",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "Bangladesh Football League",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
-        "teamA": "Bangladesh Police FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/241598/image",
-        "teamB": "Brothers Union",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/254080/image",
-        "startTimeIST": "2026-12-11 14:00:00 IST",
-        "endTimeIST": "2026-12-11 16:20:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 15548,
-      "title": "Adelaide United vs Macarthur FC",
-      "slug": "Adelaide-United-vs-Macarthur-FC",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "A-League Men",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "teamA": "Adelaide United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2946/image",
-        "teamB": "Macarthur FC",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/371682/image",
-        "startTimeIST": "2026-12-11 14:10:00 IST",
-        "endTimeIST": "2026-12-11 16:30:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "TNT SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd?",
-          "api": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
-        },
-        {
-          "id": 2,
-          "title": "SPORTDIGITAL FUSSBALL - AQ",
-          "type": "mpd",
-          "link": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        }
-      ]
-    },
-    {
-      "id": 15549,
-      "title": "Perth Glory vs Melbourne City",
-      "slug": "Perth-Glory-vs-Melbourne-City",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "A-League Men",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "teamA": "Perth Glory",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2945/image",
-        "teamB": "Melbourne City",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/42210/image",
-        "startTimeIST": "2026-12-11 16:15:00 IST",
-        "endTimeIST": "2026-12-11 18:35:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 15556,
-      "title": "Al-Qadsiah vs Al-Fateh",
-      "slug": "Al-Qadsiah-vs-Al-Fateh",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Saudi Pro League",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "teamA": "Al-Qadsiah",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/56027/image",
-        "teamB": "Al-Fateh",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/56023/image",
-        "startTimeIST": "2026-12-11 17:10:00 IST",
-        "endTimeIST": "2026-12-11 19:30:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 15557,
-      "title": "Al-Kholood vs Al-Hilal",
-      "slug": "Al-Kholood-vs-Al-Hilal",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Saudi Pro League",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "teamA": "Al-Kholood",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/269199/image",
-        "teamB": "Al-Hilal",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/21895/image",
-        "startTimeIST": "2026-12-11 20:20:00 IST",
-        "endTimeIST": "2026-12-11 22:40:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 15558,
-      "title": "1. FC Magdeburg vs 1. FC Nürnberg",
-      "slug": "1.-FC-Magdeburg-vs-1.-FC-Nürnberg",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "2. Bundesliga",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "teamA": "1. FC Magdeburg",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2591/image",
-        "teamB": "1. FC Nürnberg",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2523/image",
-        "startTimeIST": "2026-12-11 23:00:00 IST",
-        "endTimeIST": "2026-12-12 01:20:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 15559,
-      "title": "Al-Ittihad vs Al-Ahli",
-      "slug": "Al-Ittihad-vs-Al-Ahli",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Saudi Pro League",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "teamA": "Al-Ittihad",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34315/image",
-        "teamB": "Al-Ahli",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-        "startTimeIST": "2026-12-11 23:00:00 IST",
-        "endTimeIST": "2026-12-12 01:20:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 15560,
-      "title": "Arminia Bielefeld vs 1. FC Kaiserslautern",
-      "slug": "Arminia-Bielefeld-vs-1.-FC-Kaiserslautern",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "2. Bundesliga",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "teamA": "Arminia Bielefeld",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2540/image",
-        "teamB": "1. FC Kaiserslautern",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2675/image",
-        "startTimeIST": "2026-12-11 23:00:00 IST",
-        "endTimeIST": "2026-12-12 01:20:00 IST"
-      },
-      "streams": []
-    },
     {
       "id": 15561,
       "title": "Everton vs Arsenal",
       "slug": "Everton-vs-Arsenal",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Women's Super League",
         "category": "Football",
@@ -195,14 +20,29 @@
         "startTimeIST": "2026-12-12 00:30:00 IST",
         "endTimeIST": "2026-12-12 02:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "CBS SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
+          "api": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+        },
+        {
+          "id": 2,
+          "title": "SKY SPORTS PL - AQ",
+          "type": "m3u8",
+          "link": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 15961,
       "title": "Jong Ajax vs MVV Maastricht",
       "slug": "Jong-Ajax-vs-MVV-Maastricht",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Eerste Divisie",
         "category": "Football",
@@ -222,7 +62,7 @@
       "title": "Jong AZ Alkmaar vs NAC Breda",
       "slug": "Jong-AZ-Alkmaar-vs-NAC-Breda",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Eerste Divisie",
         "category": "Football",
@@ -238,11 +78,11 @@
       "streams": []
     },
     {
-      "id": 16082,
+      "id": 16419,
       "title": "Tottenham FC vs Charlton Athletic WFC",
       "slug": "Tottenham-FC-vs-Charlton-Athletic-WFC",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Women's Super League",
         "category": "Football",
@@ -255,34 +95,22 @@
         "startTimeIST": "2026-12-12 00:30:00 IST",
         "endTimeIST": "2026-12-12 02:50:00 IST"
       },
-      "streams": []
-    },
-    {
-      "id": 16084,
-      "title": "Tottenham FC vs Charlton Athletic WFC",
-      "slug": "Tottenham-FC-vs-Charlton-Athletic-WFC",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Women's Super League",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "teamA": "Tottenham FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/273547/image",
-        "teamB": "Charlton Athletic WFC",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/234203/image",
-        "startTimeIST": "2026-12-12 00:30:00 IST",
-        "endTimeIST": "2026-12-12 02:50:00 IST"
-      },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "CBS SPORTS AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+          "api": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+        }
+      ]
     },
     {
       "id": 15601,
       "title": "Almería vs Albacete Balompié",
       "slug": "Almería-vs-Albacete-Balompié",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "LaLiga 2",
         "category": "Football",
@@ -295,14 +123,22 @@
         "startTimeIST": "2026-12-12 01:00:00 IST",
         "endTimeIST": "2026-12-12 03:20:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "LaLiga Hypermotion",
+          "type": "mpd",
+          "link": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "api": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+        }
+      ]
     },
     {
       "id": 15602,
       "title": "Hamburger SV vs FC Schalke 04",
       "slug": "Hamburger-SV-vs-FC-Schalke-04",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Bundesliga",
         "category": "Football",
@@ -315,14 +151,36 @@
         "startTimeIST": "2026-12-12 01:00:00 IST",
         "endTimeIST": "2026-12-12 03:20:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "SKY BUNDESLIGA - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd",
+          "api": "28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8"
+        },
+        {
+          "id": 2,
+          "title": "SPORTV BR - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd",
+          "api": "902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3"
+        },
+        {
+          "id": 3,
+          "title": "SKY TOP EVENT - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "api": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        }
+      ]
     },
     {
       "id": 15572,
       "title": "AJ Auxerre vs Toulouse",
       "slug": "AJ-Auxerre-vs-Toulouse",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Ligue 1",
         "category": "Football",
@@ -335,14 +193,43 @@
         "startTimeIST": "2026-12-12 01:15:00 IST",
         "endTimeIST": "2026-12-12 03:35:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "LIGUE 1+ AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
+          "api": "7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2"
+        },
+        {
+          "id": 2,
+          "title": "beIN SPORTS FHD",
+          "type": "mpd",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+          "api": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+        },
+        {
+          "id": 3,
+          "title": "beIN ES FHD",
+          "type": "mpd",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+          "api": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+        },
+        {
+          "id": 4,
+          "title": "TAPMAD - AQ",
+          "type": "m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 15573,
       "title": "Udinese vs Frosinone",
       "slug": "Udinese-vs-Frosinone",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Serie A",
         "category": "Football",
@@ -355,14 +242,29 @@
         "startTimeIST": "2026-12-12 01:15:00 IST",
         "endTimeIST": "2026-12-12 03:35:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "beIN SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "id": 2,
+          "title": "Sport CZ - AQ",
+          "type": "mpd",
+          "link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        }
+      ]
     },
     {
       "id": 15603,
       "title": "Bolton Wanderers vs Wrexham",
       "slug": "Bolton-Wanderers-vs-Wrexham",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Championship",
         "category": "Football",
@@ -375,14 +277,22 @@
         "startTimeIST": "2026-12-12 01:30:00 IST",
         "endTimeIST": "2026-12-12 03:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "beIN SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+          "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
+        }
+      ]
     },
     {
       "id": 15604,
       "title": "Elche vs Sevilla",
       "slug": "Elche-vs-Sevilla",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "LaLiga",
         "category": "Football",
@@ -395,14 +305,50 @@
         "startTimeIST": "2026-12-12 01:30:00 IST",
         "endTimeIST": "2026-12-12 03:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "CANAL MX - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd",
+          "api": "d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4"
+        },
+        {
+          "id": 2,
+          "title": "ESPN DEPORTES - AQ",
+          "type": "mpd",
+          "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+        },
+        {
+          "id": 3,
+          "title": "FANCODE  AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "id": 4,
+          "title": "FANCODE S2 - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "id": 5,
+          "title": "TAPMAD - AQ",
+          "type": "m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 15964,
       "title": "Académico Viseu FC vs FC Arouca",
       "slug": "Académico-Viseu-FC-vs-FC-Arouca",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Liga Portugal Betclic",
         "category": "Football",
@@ -678,27 +624,7 @@
       "streams": []
     },
     {
-      "id": 16083,
-      "title": "Levante UD vs Deportivo Alavés",
-      "slug": "Levante-UD-vs-Deportivo-Alavés",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "LaLiga",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "teamA": "Levante UD",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2849/image",
-        "teamB": "Deportivo Alavés",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2885/image",
-        "startTimeIST": "2026-12-12 18:30:00 IST",
-        "endTimeIST": "2026-12-12 20:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 16085,
+      "id": 16309,
       "title": "Levante UD vs Deportivo Alavés",
       "slug": "Levante-UD-vs-Deportivo-Alavés",
       "cat": "Football",
