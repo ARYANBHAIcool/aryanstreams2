@@ -463,22 +463,11 @@
             background: var(--elevated);
             padding: 0.75rem 1rem;
         }
-        .stats-group {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            gap: 1.25rem;
-            font-family: monospace;
-            font-size: 11px;
-            text-transform: uppercase;
-            letter-spacing: 0.12em;
-        }
-        .stat-label { color: var(--dim); }
-        .stat-value { color: var(--ink); }
-        .stat-value-signal { color: var(--signal); }
         .action-buttons-group {
             display: flex;
             align-items: center;
+            justify-content: flex-end;
+            width: 100%;
             gap: 0.5rem;
             flex-wrap: wrap;
         }
@@ -704,7 +693,7 @@
     <!-- Header -->
     <header>
         <div class="header-inner">
-            <a href="asop/index.html" class="brand" aria-label="Heaven Streams Home">
+            <a href="#" class="brand" aria-label="Heaven Streams">
                 <span class="brand-logo-mark">
                     <span class="brand-logo-heaven">HEAVEN</span>
                     <span class="brand-logo-streams">STREAMS</span>
@@ -712,9 +701,6 @@
                 <span class="brand-winter-pill">❄️ Winter Edition</span>
             </a>
             <div class="header-actions">
-                <a href="asop/index.html" class="btn-terminal btn-terminal-highlight">
-                    <span>⚡ Live Matches</span>
-                </a>
                 <a href="https://t.me/aryanstreams" target="_blank" class="btn-terminal">
                     <svg viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
                     <span>Telegram</span>
@@ -775,13 +761,8 @@
                 </div>
             </section>
 
-            <!-- Broadcast Controls & Stats Bar (Matching Reference UI) -->
+            <!-- Broadcast Controls Bar -->
             <section class="rise rise-controls broadcast-stats-bar">
-                <div class="stats-group">
-                    <span class="stat-item"><span class="stat-label">Latency</span> <span class="stat-value">18ms</span></span>
-                    <span class="stat-item"><span class="stat-label">Buffer</span> <span class="stat-value-signal">Stable</span></span>
-                    <span class="stat-item"><span class="stat-label">Feed</span> <span class="stat-value">CDN Direct</span></span>
-                </div>
                 <div class="action-buttons-group">
                     <button class="btn-terminal" onclick="reloadStream()" title="Reload Broadcast">
                         <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 21v-5h5"/></svg>
@@ -819,10 +800,9 @@
         <div id="error-view" class="hidden">
             <div class="err-icon">📡</div>
             <h2 id="error-title">Stream Offline</h2>
-            <p id="error-desc">Please check the channel link or join our social channels for updates and fresh backup streams.</p>
+            <p id="error-desc">Please check the channel link or join our Telegram channel for updates and fresh backup streams.</p>
             <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
-                <a href="asop/index.html" class="btn-signal">Live Matches Hub</a>
-                <a href="https://t.me/aryanstreams" target="_blank" class="btn-terminal">Join Telegram</a>
+                <a href="https://t.me/aryanstreams" target="_blank" class="btn-signal">Join Telegram</a>
             </div>
         </div>
     </main>
@@ -2374,7 +2354,7 @@
                             var errTitle = document.getElementById('error-title');
                             var errDesc = document.getElementById('error-desc');
                             if (errTitle) errTitle.textContent = 'Match Ended / Stream Offline';
-                            if (errDesc) errDesc.textContent = 'This match has already finished and its standalone link has been removed. Open Heaven Streams Hub to watch active live and upcoming matches.';
+                            if (errDesc) errDesc.textContent = 'This match has already finished and its standalone link has been removed.';
                             document.getElementById('error-view').classList.remove('hidden');
                         }
                     });
