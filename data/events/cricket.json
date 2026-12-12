@@ -1,55 +1,13 @@
 {
-  "last_updated": "12/12/2026, 2:07:02 AM IST",
+  "last_updated": "12/12/2026, 4:14:57 PM IST",
   "source": "AryanStreams Official Feed",
   "events": [
-    {
-      "id": 15194,
-      "title": "New Zealand Women vs Bangladesh Women",
-      "slug": "New-Zealand-Women-vs-Bangladesh-Women",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Twenty20 International Women",
-        "category": "Cricket",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-        "teamA": "New Zealand Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
-        "teamB": "Bangladesh Women",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
-        "startTimeIST": "2026-12-12 05:30:00 IST",
-        "endTimeIST": ""
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "SONYLIV PPV AQ",
-          "type": "mpd",
-          "link": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hef0lrcqii/out/v1/d16b804b7af14b4da9b273d605f48acb/cenc.mpd",
-          "api": "0ebd4f5a0757a7ded99e63d77422f0ba:42de845bd6fe92cc10577b95dacb25d2"
-        },
-        {
-          "id": 2,
-          "title": "TNT SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "api": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-        },
-        {
-          "id": 3,
-          "title": "SONYLIV ENG - AQ",
-          "type": "m3u8",
-          "link": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796918384~acl=/*~id=63773014811600786925701511919050~hmac=4071eb0130e8b890f0155d5ba18c24f24bd4b5c781bc38423e6449e08ae39a43",
-          "api": ""
-        }
-      ]
-    },
     {
       "id": 15192,
       "title": "Australia vs New Zealand",
       "slug": "Australia-vs-New-Zealand",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Trans-Tasman Trophy",
         "category": "Cricket",
@@ -67,8 +25,8 @@
           "id": 1,
           "title": "WILLOW AQ",
           "type": "mpd",
-          "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hgubfaitth/out/v1/2b80cc5e1ae5441b93ac707c0f1e2e8b/cenc.mpd",
-          "api": "c3b159f13e02f418a94b826ab7c1777a:713b7e644cfc2cc25debf2d34363c0bb"
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd",
+          "api": "99feff61749af782f0a2e7a046520f16:672fe035fb77c964a088c33ca0cc9171"
         },
         {
           "id": 2,
@@ -97,35 +55,29 @@
           "type": "m3u8",
           "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
           "api": ""
+        },
+        {
+          "id": 6,
+          "title": "TEN SPORTS HD",
+          "type": "m3u8",
+          "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "api": ""
+        },
+        {
+          "id": 7,
+          "title": "PTV SPORTS HD",
+          "type": "m3u8",
+          "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "api": ""
         }
       ]
-    },
-    {
-      "id": 16298,
-      "title": "UAE vs Nepal",
-      "slug": "UAE-vs-Nepal",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "ACC Women's U19 Asia Cup 2026",
-        "category": "Cricket",
-        "type": "",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-        "teamA": "UAE",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-f8WXHBnZ_I--KDLmDvYm3nSTtxI9z9hepaQhpPg_RQ&s=10",
-        "teamB": "Nepal",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187772/image",
-        "startTimeIST": "2026-12-12 10:00:00 IST",
-        "endTimeIST": ""
-      },
-      "streams": []
     },
     {
       "id": 15195,
       "title": "South Africa Women vs India Women",
       "slug": "South-Africa-Women-vs-India-Women",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Test International, Women",
         "category": "Cricket",
@@ -174,7 +126,7 @@
       "title": "Bangladesh W vs Sri Lanka W",
       "slug": "Bangladesh-W-vs-Sri-Lanka-W",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "ACC Women's U19 Asia Cup 2026",
         "category": "Cricket",
@@ -187,14 +139,50 @@
         "startTimeIST": "2026-12-12 14:30:00 IST",
         "endTimeIST": ""
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "WILLOW - AQ",
+          "type": "mpd",
+          "link": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd",
+          "api": "caac544e858d2997b432c5e1d7c05bf6:d1b486cad7e1c6297d92efc26fd3be64"
+        },
+        {
+          "id": 2,
+          "title": "SONYLIV ENG - AQ",
+          "type": "m3u8",
+          "link": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797108794~acl=/*~id=24989807340118093951548478403095~hmac=53b3f8619bb54690ab4eb8d011d7ae801ecc1644f77d0e139bf933c2697a4e0d",
+          "api": ""
+        },
+        {
+          "id": 3,
+          "title": "STARZPLAY - AQ",
+          "type": "mpd",
+          "link": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
+          "api": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
+        },
+        {
+          "id": 4,
+          "title": "WILLOW- ALT",
+          "type": "mpd",
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd",
+          "api": "caac544e858d2997b432c5e1d7c05bf6:d1b486cad7e1c6297d92efc26fd3be64"
+        },
+        {
+          "id": 5,
+          "title": "TEN CRICKET HD",
+          "type": "m3u8",
+          "link": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 15205,
       "title": "Melbourne Renegades vs Perth Scorchers",
       "slug": "Melbourne-Renegades-vs-Perth-Scorchers",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Big Bash League",
         "category": "Cricket",
@@ -204,10 +192,46 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/187761/image",
         "teamB": "Perth Scorchers",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/187735/image",
-        "startTimeIST": "2026-12-12 14:40:00 IST",
+        "startTimeIST": "2026-12-12 15:30:00 IST",
         "endTimeIST": ""
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "WILLOW - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+        },
+        {
+          "id": 2,
+          "title": "SKY CRICKET - AQ",
+          "type": "m3u8",
+          "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "api": ""
+        },
+        {
+          "id": 3,
+          "title": "WILLOW S2 - AQ",
+          "type": "mpd",
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+        },
+        {
+          "id": 4,
+          "title": "EUROSPORTS - AQ",
+          "type": "mpd",
+          "link": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+          "api": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
+        },
+        {
+          "id": 5,
+          "title": "TAPMAD - AQ",
+          "type": "m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 15206,
@@ -327,6 +351,46 @@
       "streams": []
     },
     {
+      "id": 17297,
+      "title": "Indonesia vs Thailand",
+      "slug": "Indonesia-vs-Thailand",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "ACC Women's U19 Asia Cup 2026",
+        "category": "Cricket",
+        "type": "",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+        "teamA": "Indonesia",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz_Gdlrj089eDWgRFRdNlGr5VTc0fRByxnGPMDfE5akQ&s=10",
+        "teamB": "Thailand",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/446070/image",
+        "startTimeIST": "2026-12-13 10:30:00 IST",
+        "endTimeIST": ""
+      },
+      "streams": []
+    },
+    {
+      "id": 16431,
+      "title": "India vs Sri Lanka",
+      "slug": "India-vs-Sri-Lanka",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "One Day International",
+        "category": "Cricket",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+        "teamA": "India",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+        "teamB": "Sri Lanka",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
+        "startTimeIST": "2026-12-13 14:00:00 IST",
+        "endTimeIST": ""
+      },
+      "streams": []
+    },
+    {
       "id": 15208,
       "title": "South Africa vs Bangladesh",
       "slug": "South-Africa-vs-Bangladesh",
@@ -347,13 +411,13 @@
       "streams": []
     },
     {
-      "id": "B0HSMN5GVN",
-      "title": "ACC Women's U19 Asia Cup 2026 - 3rd Match - United Arab Emirates Women U19 vs Nepal Women U19",
-      "slug": "acc-women-s-u19-asia-cup-2026-3rd-match-united-arab-emirates-women-u19-vs-nepal-women-u19",
+      "id": "B0HTGMH24X",
+      "title": "ACC Women's U19 Asia Cup 2026 - 4th Match - Bangladesh Women U19 vs Sri Lanka Women U19",
+      "slug": "acc-women-s-u19-asia-cup-2026-4th-match-bangladesh-women-u19-vs-sri-lanka-women-u19",
       "cat": "Live Events",
       "status": "live",
       "event": {
-        "name": "ACC Women's U19 Asia Cup 2026 - 3rd Match - United Arab Emirates Women U19 vs Nepal Women U19",
+        "name": "ACC Women's U19 Asia Cup 2026 - 4th Match - Bangladesh Women U19 vs Sri Lanka Women U19",
         "category": "Cricket",
         "teamA": "Team A",
         "teamB": "Team B",
@@ -384,6 +448,21 @@
       "status": "live",
       "event": {
         "name": "India vs. Sri Lanka",
+        "category": "Cricket",
+        "teamA": "Team A",
+        "teamB": "Team B",
+        "startTimeIST": ""
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "B0HT8CPHTK",
+      "title": "IPL 2027 Player Auction - IPL 2027 Auction",
+      "slug": "ipl-2027-player-auction-ipl-2027-auction",
+      "cat": "Live Events",
+      "status": "live",
+      "event": {
+        "name": "IPL 2027 Player Auction - IPL 2027 Auction",
         "category": "Cricket",
         "teamA": "Team A",
         "teamB": "Team B",
