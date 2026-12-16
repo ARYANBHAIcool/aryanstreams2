@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/16/2026, 8:59:58 AM IST",
+  "last_updated": "12/16/2026, 8:20:21 PM IST",
   "source": "AryanStreams Official Feed",
   "events": [
     {
@@ -7,7 +7,7 @@
       "title": "Al-Fateh vs Al-Kholood",
       "slug": "Al-Fateh-vs-Al-Kholood",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -20,14 +20,22 @@
         "startTimeIST": "2026-12-16 20:00:00 IST",
         "endTimeIST": "2026-12-16 22:20:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "CRICFy LIVE",
+          "type": "m3u8",
+          "link": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 19923,
       "title": "Al-Shabab vs Neom SC",
       "slug": "Al-Shabab-vs-Neom-SC",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -40,7 +48,15 @@
         "startTimeIST": "2026-12-16 20:15:00 IST",
         "endTimeIST": "2026-12-16 22:35:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "CRICFy LIVE",
+          "type": "m3u8",
+          "link": "https://live3979.zundrixmediapipeline.com/live/channel16.m3u8?",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 19924,
@@ -313,7 +329,7 @@
         "category": "Football",
         "type": "Copa del Rey",
         "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "teamA": "Mirandés",
+        "teamA": "Mirand��s",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/35092/image",
         "teamB": "Deportivo de A Coruña",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2832/image",
