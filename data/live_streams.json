@@ -264,14 +264,6 @@
     "k2": "e3e3535e59d08a97b97bd2ca449583b4"
   },
   {
-    "id": "Ios",
-    "name": "Ios",
-    "Bearer": null,
-    "url": "https://cdn-vl-gcp-bornan-e-01.vos360.video/Content/LiveEvent/cdc606f3-5f51-4cd4-a881-2edbbbf868e5/HLS_ENC/index.m3u8",
-    "k1": null,
-    "k2": null
-  },
-  {
     "id": "willowsports",
     "name": "Willow Sports DRM",
     "Bearer": null,
@@ -846,5 +838,13 @@
     "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/enc/ph2lmfqirv/out/v1/cbe57a78295b4426b54dfc29cc56f728/cenc.mpd",
     "k1": "9aca61d1dfc0022931f4862a2f9f1447",
     "k2": "b46dd995bd7b5e84b39e252ab2282060"
+  },
+  {
+    "id": "ios",
+    "name": "iOS Link",
+    "Bearer": null,
+    "url": "https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8",
+    "k1": null,
+    "k2": null
   }
 ]
