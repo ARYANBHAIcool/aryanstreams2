@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/17/2026, 1:16:25 PM IST",
+  "last_updated": "12/17/2026, 8:28:03 PM IST",
   "source": "AryanStreams Official Feed",
   "events": [
     {
@@ -7,7 +7,7 @@
       "title": "Al-Riyadh vs Al-Ittihad",
       "slug": "Al-Riyadh-vs-Al-Ittihad",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -20,7 +20,15 @@
         "startTimeIST": "2026-12-17 20:15:00 IST",
         "endTimeIST": "2026-12-17 22:35:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "CRICFy LIVE",
+          "type": "m3u8",
+          "link": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3130,
