@@ -1,9 +1,309 @@
 {
-  "last_updated": "12/18/2026, 5:11:56 AM IST",
+  "last_updated": "12/18/2026, 9:40:52 AM IST",
   "source": "AryanStreams Official Feed",
-  "football_count": 0,
-  "cricket_count": 12,
+  "football_count": 15,
+  "cricket_count": 13,
   "events": [
+    {
+      "id": 3157,
+      "title": "Al-Khaleej vs Diriyah",
+      "slug": "Al-Khaleej-vs-Diriyah",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Saudi Pro League",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "teamA": "Al-Khaleej",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/167228/image",
+        "teamB": "Diriyah",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/853574/image",
+        "startTimeIST": "2026-12-18 18:30:00 IST",
+        "endTimeIST": "2026-12-18 20:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3158,
+      "title": "Al-Taawoun vs Al Faisaly",
+      "slug": "Al-Taawoun-vs-Al-Faisaly",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Saudi Pro League",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "teamA": "Al-Taawoun",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/56021/image",
+        "teamB": "Al Faisaly",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/56035/image",
+        "startTimeIST": "2026-12-18 20:15:00 IST",
+        "endTimeIST": "2026-12-18 22:35:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3159,
+      "title": "Amedspor vs Göztepe",
+      "slug": "Amedspor-vs-Göztepe",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Trendyol Süper Lig",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+        "teamA": "Amedspor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/207011/image",
+        "teamB": "Göztepe",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3054/image",
+        "startTimeIST": "2026-12-18 22:30:00 IST",
+        "endTimeIST": "2026-12-19 00:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3160,
+      "title": "Kasımpaşa vs Fenerbahçe",
+      "slug": "Kasımpaşa-vs-Fenerbahçe",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Trendyol Süper Lig",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+        "teamA": "Kasımpaşa",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6063/image",
+        "teamB": "Fenerbahçe",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3052/image",
+        "startTimeIST": "2026-12-18 22:30:00 IST",
+        "endTimeIST": "2026-12-19 00:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3161,
+      "title": "OGC Nice vs Toulouse",
+      "slug": "OGC-Nice-vs-Toulouse",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Coupe de France",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "teamA": "OGC Nice",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1661/image",
+        "teamB": "Toulouse",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1681/image",
+        "startTimeIST": "2026-12-18 22:30:00 IST",
+        "endTimeIST": "2026-12-19 00:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3162,
+      "title": "1. FC Nürnberg vs VfL Osnabrück",
+      "slug": "1.-FC-Nürnberg-vs-VfL-Osnabrück",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "2. Bundesliga",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+        "teamA": "1. FC Nürnberg",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2523/image",
+        "teamB": "VfL Osnabrück",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2581/image",
+        "startTimeIST": "2026-12-18 23:00:00 IST",
+        "endTimeIST": "2026-12-19 01:20:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3163,
+      "title": "Energie Cottbus vs Holstein Kiel",
+      "slug": "Energie-Cottbus-vs-Holstein-Kiel",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "2. Bundesliga",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+        "teamA": "Energie Cottbus",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2532/image",
+        "teamB": "Holstein Kiel",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2573/image",
+        "startTimeIST": "2026-12-18 23:00:00 IST",
+        "endTimeIST": "2026-12-19 01:20:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3164,
+      "title": "Frosinone vs Lazio",
+      "slug": "Frosinone-vs-Lazio",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Serie A",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "teamA": "Frosinone",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2801/image",
+        "teamB": "Lazio",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2699/image",
+        "startTimeIST": "2026-12-18 23:00:00 IST",
+        "endTimeIST": "2026-12-19 01:20:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3165,
+      "title": "SC Telstar vs Willem II Tilburg",
+      "slug": "SC-Telstar-vs-Willem-II-Tilburg",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "VriendenLoterij Eredivisie",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+        "teamA": "SC Telstar",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2972/image",
+        "teamB": "Willem II Tilburg",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2961/image",
+        "startTimeIST": "2026-12-19 00:30:00 IST",
+        "endTimeIST": "2026-12-19 02:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3166,
+      "title": "FC Bayern München vs SV Werder Bremen",
+      "slug": "FC-Bayern-München-vs-SV-Werder-Bremen",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Bundesliga",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "teamA": "FC Bayern München",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2672/image",
+        "teamB": "SV Werder Bremen",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2534/image",
+        "startTimeIST": "2026-12-19 01:00:00 IST",
+        "endTimeIST": "2026-12-19 03:20:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3167,
+      "title": "FC Versailles 78 vs Nantes",
+      "slug": "FC-Versailles-78-vs-Nantes",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Coupe de France",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "teamA": "FC Versailles 78",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/39126/image",
+        "teamB": "Nantes",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1647/image",
+        "startTimeIST": "2026-12-19 01:15:00 IST",
+        "endTimeIST": "2026-12-19 03:35:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3168,
+      "title": "Lecce vs Inter",
+      "slug": "Lecce-vs-Inter",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Serie A",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "teamA": "Lecce",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2689/image",
+        "teamB": "Inter",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2697/image",
+        "startTimeIST": "2026-12-19 01:15:00 IST",
+        "endTimeIST": "2026-12-19 03:35:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3169,
+      "title": "Stade Bordelais vs Lorient",
+      "slug": "Stade-Bordelais-vs-Lorient",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Coupe de France",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "teamA": "Stade Bordelais",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/59247/image",
+        "teamB": "Lorient",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1656/image",
+        "startTimeIST": "2026-12-19 01:15:00 IST",
+        "endTimeIST": "2026-12-19 03:35:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3170,
+      "title": "US Oberlauterbach Eberbach vs RC Strasbourg",
+      "slug": "US-Oberlauterbach-Eberbach-vs-RC-Strasbourg",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Coupe de France",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "teamA": "US Oberlauterbach Eberbach",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/237364/image",
+        "teamB": "RC Strasbourg",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1659/image",
+        "startTimeIST": "2026-12-19 01:15:00 IST",
+        "endTimeIST": "2026-12-19 03:35:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3171,
+      "title": "West Bromwich Albion vs Sheffield United",
+      "slug": "West-Bromwich-Albion-vs-Sheffield-United",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Championship",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "teamA": "West Bromwich Albion",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/8/image",
+        "teamB": "Sheffield United",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image",
+        "startTimeIST": "2026-12-19 01:30:00 IST",
+        "endTimeIST": "2026-12-19 03:50:00 IST"
+      },
+      "streams": []
+    },
     {
       "id": 3120,
       "title": "New Zealand Women vs Bangladesh Women",
@@ -25,16 +325,23 @@
       "streams": [
         {
           "id": 1,
-          "title": "TNT SPORTS - AQ",
+          "title": "PRIME VIDEO - AQ",
           "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dlacdoyvs3/out/v1/620bd7b7c08f48d3a257c23b46572d8c/cenc.mpd",
+          "api": "777ad30d13c686df928959d8ddb43bec:95a1dc7e7b3fac80d5a85b8078a58e41"
         },
         {
           "id": 2,
+          "title": "TNT SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "api": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+        },
+        {
+          "id": 3,
           "title": "SonyLiv",
           "type": "m3u8",
-          "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/criclive1512/ENG/master.m3u8",
+          "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2037143/Criclive1712/ENG/master.m3u8",
           "api": ""
         }
       ]
@@ -44,7 +351,7 @@
       "title": "Australia vs New Zealand",
       "slug": "Australia-vs-New-Zealand",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Cricket",
         "category": "Cricket",
@@ -62,8 +369,8 @@
           "id": 1,
           "title": "WILLOW - AQ",
           "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zoxjp9a3dy/out/v1/36ae1c864a294b98a7a2be833f1fb7f0/cenc.mpd",
-          "api": "f7d9238af20705fcead5886c3ff817ca:b532be1d037318c83f4345f7fd977645"
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd",
+          "api": "3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158"
         },
         {
           "id": 2,
@@ -83,8 +390,8 @@
           "id": 4,
           "title": "WILLOW - ALT",
           "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zoxjp9a3dy/out/v1/36ae1c864a294b98a7a2be833f1fb7f0/cenc.mpd",
-          "api": "f7d9238af20705fcead5886c3ff817ca:b532be1d037318c83f4345f7fd977645"
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd",
+          "api": "3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158"
         },
         {
           "id": 5,
@@ -371,6 +678,21 @@
           "api": ""
         }
       ]
+    },
+    {
+      "id": "B0HW8WDJ7W",
+      "title": "ACC Women's U19 Asia Cup 2026 - Semi Final 1 - Sri Lanka Women U19 vs Pakistan Women U19",
+      "slug": "acc-women-s-u19-asia-cup-2026-semi-final-1-sri-lanka-women-u19-vs-pakistan-women-u19",
+      "cat": "Live Events",
+      "status": "live",
+      "event": {
+        "name": "ACC Women's U19 Asia Cup 2026 - Semi Final 1 - Sri Lanka Women U19 vs Pakistan Women U19",
+        "category": "Cricket",
+        "teamA": "Team A",
+        "teamB": "Team B",
+        "startTimeIST": ""
+      },
+      "dashStreams": []
     },
     {
       "id": "B0HS5K661R",
