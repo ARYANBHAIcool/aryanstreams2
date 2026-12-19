@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/19/2026, 10:09:07 AM IST",
+  "last_updated": "12/19/2026, 3:50:44 PM IST",
   "source": "AryanStreams Official Feed",
   "football_count": 48,
   "cricket_count": 13,
@@ -965,81 +965,11 @@
       "streams": []
     },
     {
-      "id": 3116,
-      "title": "Australia vs New Zealand",
-      "slug": "Australia-vs-New-Zealand",
-      "cat": "Cricket",
-      "status": "live",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Trans-Tasman Trophy",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
-        "teamA": "Australia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
-        "teamB": "New Zealand",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
-        "startTimeIST": "2026-12-19 06:00:07 IST",
-        "endTimeIST": "2026-12-19 14:30:10 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "WILLOW - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
-          "api": "dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc"
-        },
-        {
-          "id": 2,
-          "title": "TNT SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "id": 3,
-          "title": "FANCODE - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "id": 4,
-          "title": "WILLOW - ALT",
-          "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
-          "api": "dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc"
-        },
-        {
-          "id": 5,
-          "title": "TAPMAD - AQ",
-          "type": "m3u8",
-          "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "api": ""
-        },
-        {
-          "id": 6,
-          "title": "TEN SPORTS HD",
-          "type": "m3u8",
-          "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "api": ""
-        },
-        {
-          "id": 7,
-          "title": "PTV SPORTS HD",
-          "type": "m3u8",
-          "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "api": ""
-        }
-      ]
-    },
-    {
       "id": 3224,
       "title": "South Africa vs England",
       "slug": "South-Africa-vs-England",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Cricket",
         "category": "Cricket",
@@ -1052,14 +982,50 @@
         "startTimeIST": "2026-12-19 13:30:23 IST",
         "endTimeIST": "2026-12-19 21:30:28 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "WILLOW - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ovsjjv8wm2/out/v1/0c4a71f3e4f645adb2ce50ae4723befe/cenc.mpd",
+          "api": "0ba4b7cb7d1c5e40ae0022539b5805e5:cba9f5a1dd457da91282e9f117ed85eb"
+        },
+        {
+          "id": 2,
+          "title": "WILLOW - ALT",
+          "type": "mpd",
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ovsjjv8wm2/out/v1/0c4a71f3e4f645adb2ce50ae4723befe/cenc.mpd",
+          "api": "0ba4b7cb7d1c5e40ae0022539b5805e5:cba9f5a1dd457da91282e9f117ed85eb"
+        },
+        {
+          "id": 3,
+          "title": "FANCODE - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "id": 4,
+          "title": "SKY CRICKET - AQ",
+          "type": "m3u8",
+          "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "api": ""
+        },
+        {
+          "id": 5,
+          "title": "TAPMAD - AQ",
+          "type": "m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3174,
       "title": "Sydney Thunder vs Sydney Sixers",
       "slug": "Sydney-Thunder-vs-Sydney-Sixers",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Cricket",
         "category": "Cricket",
@@ -1072,14 +1038,50 @@
         "startTimeIST": "2026-12-19 13:45:00 IST",
         "endTimeIST": "2026-12-19 17:45:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "WILLOW - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd",
+          "api": "4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473"
+        },
+        {
+          "id": 2,
+          "title": "WILLOW - ALT",
+          "type": "mpd",
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd",
+          "api": "4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473"
+        },
+        {
+          "id": 3,
+          "title": "TEN SPORTS HD",
+          "type": "m3u8",
+          "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "api": ""
+        },
+        {
+          "id": 4,
+          "title": "PTV SPORTS HD",
+          "type": "m3u8",
+          "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "api": ""
+        },
+        {
+          "id": 5,
+          "title": "TAPMAD - AQ",
+          "type": "m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3125,
       "title": "India vs Sri Lanka",
       "slug": "India-vs-Sri-Lanka",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Cricket",
         "category": "Cricket",
@@ -1092,7 +1094,50 @@
         "startTimeIST": "2026-12-19 14:00:30 IST",
         "endTimeIST": "2026-12-19 22:30:36 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "WILLOW - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd",
+          "api": "ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f"
+        },
+        {
+          "id": 2,
+          "title": "WILLOW - ALT",
+          "type": "mpd",
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd",
+          "api": "ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f"
+        },
+        {
+          "id": 3,
+          "title": "TNT SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "api": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+        },
+        {
+          "id": 4,
+          "title": "TAPMAD - AQ",
+          "type": "m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "api": ""
+        },
+        {
+          "id": 5,
+          "title": "HOTSTAR HIN - IN",
+          "type": "mpd",
+          "link": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?",
+          "api": "effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc"
+        },
+        {
+          "id": 6,
+          "title": "HOTSTAR ENG - IN",
+          "type": "mpd",
+          "link": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd",
+          "api": "14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1"
+        }
+      ]
     },
     {
       "id": 3126,
@@ -1146,6 +1191,76 @@
           "title": "HOTSTAR - IN",
           "type": "mpd",
           "link": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd",
+          "api": ""
+        }
+      ]
+    },
+    {
+      "id": 3116,
+      "title": "Australia vs New Zealand",
+      "slug": "Australia-vs-New-Zealand",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Cricket",
+        "category": "Cricket",
+        "type": "Trans-Tasman Trophy",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
+        "teamA": "Australia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
+        "teamB": "New Zealand",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
+        "startTimeIST": "2026-12-20 06:00:56 IST",
+        "endTimeIST": "2026-12-20 14:30:00 IST"
+      },
+      "streams": [
+        {
+          "id": 1,
+          "title": "WILLOW - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
+          "api": "dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc"
+        },
+        {
+          "id": 2,
+          "title": "TNT SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "id": 3,
+          "title": "FANCODE - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "id": 4,
+          "title": "WILLOW - ALT",
+          "type": "mpd",
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
+          "api": "dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc"
+        },
+        {
+          "id": 5,
+          "title": "TAPMAD - AQ",
+          "type": "m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "api": ""
+        },
+        {
+          "id": 6,
+          "title": "TEN SPORTS HD",
+          "type": "m3u8",
+          "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "api": ""
+        },
+        {
+          "id": 7,
+          "title": "PTV SPORTS HD",
+          "type": "m3u8",
+          "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
           "api": ""
         }
       ]
