@@ -1,8 +1,8 @@
 {
-  "last_updated": "12/19/2026, 5:23:50 AM IST",
+  "last_updated": "12/19/2026, 10:09:07 AM IST",
   "source": "AryanStreams Official Feed",
   "football_count": 48,
-  "cricket_count": 14,
+  "cricket_count": 13,
   "events": [
     {
       "id": 3176,
@@ -969,7 +969,7 @@
       "title": "Australia vs New Zealand",
       "slug": "Australia-vs-New-Zealand",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Cricket",
         "category": "Cricket",
@@ -987,8 +987,8 @@
           "id": 1,
           "title": "WILLOW - AQ",
           "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd",
-          "api": "3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158"
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
+          "api": "dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc"
         },
         {
           "id": 2,
@@ -1008,14 +1008,14 @@
           "id": 4,
           "title": "WILLOW - ALT",
           "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd",
-          "api": "3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158"
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
+          "api": "dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc"
         },
         {
           "id": 5,
           "title": "TAPMAD - AQ",
           "type": "m3u8",
-          "link": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
           "api": ""
         },
         {
@@ -1404,21 +1404,6 @@
       "status": "live",
       "event": {
         "name": "India vs. Sri Lanka",
-        "category": "Cricket",
-        "teamA": "Team A",
-        "teamB": "Team B",
-        "startTimeIST": ""
-      },
-      "dashStreams": []
-    },
-    {
-      "id": "B0HVR5SCCZ",
-      "title": "Afghanistan Premier League T20 2026–27 - 1st Match - Akcel United Kabul vs Kandahar Warriors",
-      "slug": "afghanistan-premier-league-t20-2026-27-1st-match-akcel-united-kabul-vs-kandahar-warriors",
-      "cat": "Live Events",
-      "status": "live",
-      "event": {
-        "name": "Afghanistan Premier League T20 2026–27 - 1st Match - Akcel United Kabul vs Kandahar Warriors",
         "category": "Cricket",
         "teamA": "Team A",
         "teamB": "Team B",
