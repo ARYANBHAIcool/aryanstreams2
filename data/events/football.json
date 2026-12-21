@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/21/2026, 11:46:37 AM IST",
+  "last_updated": "12/21/2026, 9:17:28 PM IST",
   "source": "AryanStreams Official Feed",
   "events": [
     {
@@ -7,7 +7,7 @@
       "title": "Al-Riyadh vs Al-Hilal",
       "slug": "Al-Riyadh-vs-Al-Hilal",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -20,7 +20,22 @@
         "startTimeIST": "2026-12-21 20:15:00 IST",
         "endTimeIST": "2026-12-21 22:35:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "DAZN SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xbxenytzqs/out/v1/2a3c01f08f8342259fce84d7de6242bf/cenc.mpd",
+          "api": "70553d934840c8b2c494c48a7cfeada1:36fb010eabc5a48be336262d989b5090"
+        },
+        {
+          "id": 2,
+          "title": "FOX SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+          "api": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
+        }
+      ]
     },
     {
       "id": 3272,
