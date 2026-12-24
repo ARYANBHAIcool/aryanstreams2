@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/24/2026, 8:25:40 AM IST",
+  "last_updated": "12/24/2026, 3:24:31 PM IST",
   "source": "AryanStreams Official Feed",
   "events": [
     {
@@ -7,7 +7,7 @@
       "title": "D3 T20 Trophy",
       "slug": "d3-t20-trophy",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Cricket",
         "category": "Cricket",
@@ -20,14 +20,22 @@
         "startTimeIST": "2026-12-24 12:00:13 IST",
         "endTimeIST": "2026-12-24 21:30:19 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "T SPORTS HD",
+          "type": "m3u8",
+          "link": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3289,
       "title": "Melbourne Renegades vs Hobart Hurricanes",
       "slug": "Melbourne-Renegades-vs-Hobart-Hurricanes",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Cricket",
         "category": "Cricket",
@@ -40,7 +48,43 @@
         "startTimeIST": "2026-12-24 13:45:00 IST",
         "endTimeIST": "2026-12-24 17:45:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "WILLOW - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd",
+          "api": "bf4289be24564a98c56b96a3df4a9a3b:6483198812cc20841dfcf6381f97da3c"
+        },
+        {
+          "id": 2,
+          "title": "WILLOW - ALT",
+          "type": "mpd",
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd",
+          "api": "bf4289be24564a98c56b96a3df4a9a3b:6483198812cc20841dfcf6381f97da3c"
+        },
+        {
+          "id": 3,
+          "title": "TEN SPORTS HD",
+          "type": "m3u8",
+          "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "api": ""
+        },
+        {
+          "id": 4,
+          "title": "PTV SPORTS HD",
+          "type": "m3u8",
+          "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "api": ""
+        },
+        {
+          "id": 5,
+          "title": "TAPMAD - AQ",
+          "type": "m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3125,
