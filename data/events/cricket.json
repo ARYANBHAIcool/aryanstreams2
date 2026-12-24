@@ -1,332 +1,15 @@
 {
-  "last_updated": "12/24/2026, 10:33:45 PM IST",
+  "last_updated": "12/25/2026, 3:31:57 AM IST",
   "source": "AryanStreams Official Feed",
   "events": [
     {
-      "id": 3125,
-      "title": "India vs Sri Lanka",
-      "slug": "India-vs-Sri-Lanka",
-      "cat": "Cricket",
-      "status": "live",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "T20 International",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-        "teamA": "India",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
-        "teamB": "Sri Lanka",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
-        "startTimeIST": "2026-12-24 19:00:29 IST",
-        "endTimeIST": "2026-12-24 23:24:33 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "WILLOW - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd",
-          "api": "dce366b0b7bffab14be4297bda4e8d07:8fbce3270553e25a95bf281de4b5ece5"
-        },
-        {
-          "id": 2,
-          "title": "WILLOW - ALT",
-          "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd",
-          "api": "dce366b0b7bffab14be4297bda4e8d07:8fbce3270553e25a95bf281de4b5ece5"
-        },
-        {
-          "id": 3,
-          "title": "TNT SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "id": 4,
-          "title": "TAPMAD - AQ",
-          "type": "m3u8",
-          "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "api": ""
-        },
-        {
-          "id": 5,
-          "title": "HOTSTAR HIN - IN",
-          "type": "mpd",
-          "link": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?",
-          "api": "b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774"
-        },
-        {
-          "id": 6,
-          "title": "HOTSTAR ENG - IN",
-          "type": "mpd",
-          "link": "https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?",
-          "api": "e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a"
-        },
-        {
-          "id": 7,
-          "title": "HOTSTAR TAM - IN",
-          "type": "mpd",
-          "link": "https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd?",
-          "api": "01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf"
-        },
-        {
-          "id": 8,
-          "title": "HOTSTAR TEL - IN",
-          "type": "mpd",
-          "link": "https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?",
-          "api": "4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc"
-        },
-        {
-          "id": 9,
-          "title": "HOTSTAR KAN - IN",
-          "type": "mpd",
-          "link": "https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd?",
-          "api": "eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065"
-        }
-      ]
-    },
-    {
-      "id": 3116,
-      "title": "Australia vs New Zealand",
-      "slug": "Australia-vs-New-Zealand",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Trans-Tasman Trophy",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
-        "teamA": "Australia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
-        "teamB": "New Zealand",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
-        "startTimeIST": "2026-12-26 05:00:19 IST",
-        "endTimeIST": "2026-12-26 13:30:24 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "WILLOW - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xpbn7rbg96/out/v1/c0b5816b8776464a99dfcfa26cf6dda4/cenc.mpd",
-          "api": "27e083ef98a45cda55bb4f4b81c9f771:20a8d0e14748b2e334f087298f23d73e"
-        },
-        {
-          "id": 2,
-          "title": "TNT SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "id": 3,
-          "title": "FANCODE - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "id": 4,
-          "title": "WILLOW - ALT",
-          "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xpbn7rbg96/out/v1/c0b5816b8776464a99dfcfa26cf6dda4/cenc.mpd",
-          "api": "27e083ef98a45cda55bb4f4b81c9f771:20a8d0e14748b2e334f087298f23d73e"
-        },
-        {
-          "id": 5,
-          "title": "TAPMAD - AQ",
-          "type": "m3u8",
-          "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "api": ""
-        },
-        {
-          "id": 6,
-          "title": "TEN SPORTS HD",
-          "type": "m3u8",
-          "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "api": ""
-        },
-        {
-          "id": 7,
-          "title": "PTV SPORTS HD",
-          "type": "m3u8",
-          "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "api": ""
-        }
-      ]
-    },
-    {
-      "id": 3317,
-      "title": "Sydney Sixers vs Brisbane Heat",
-      "slug": "Sydney-Sixers-vs-Brisbane-Heat",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Big Bash League",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "teamA": "Sydney Sixers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187764/image",
-        "teamB": "Brisbane Heat",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
-        "startTimeIST": "2026-12-26 12:35:00 IST",
-        "endTimeIST": "2026-12-26 16:35:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 3224,
-      "title": "South Africa vs England",
-      "slug": "South-Africa-vs-England",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Basil D'Oliveira Trophy",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
-        "teamA": "South Africa",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
-        "teamB": "England",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
-        "startTimeIST": "2026-12-26 13:30:12 IST",
-        "endTimeIST": "2026-12-26 21:30:16 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "WILLOW - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yji8r9sfp5/out/v1/05d6caac07ed4883ae33402c98207f66/cenc.mpd",
-          "api": "589475545783934873ac85d5c8ab1ffe:f68703356c721c9217ca38783fe6cb15"
-        },
-        {
-          "id": 2,
-          "title": "WILLOW - ALT",
-          "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yji8r9sfp5/out/v1/05d6caac07ed4883ae33402c98207f66/cenc.mpd",
-          "api": "589475545783934873ac85d5c8ab1ffe:f68703356c721c9217ca38783fe6cb15"
-        },
-        {
-          "id": 3,
-          "title": "FANCODE - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-        },
-        {
-          "id": 4,
-          "title": "SKY CRICKET - AQ",
-          "type": "m3u8",
-          "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "api": ""
-        },
-        {
-          "id": 5,
-          "title": "EUROSPORT HD",
-          "type": "m3u8",
-          "link": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-          "api": ""
-        },
-        {
-          "id": 6,
-          "title": "TAPMAD - AQ",
-          "type": "m3u8",
-          "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-          "api": ""
-        }
-      ]
-    },
-    {
-      "id": 3318,
-      "title": "Perth Scorchers vs Melbourne Stars",
-      "slug": "Perth-Scorchers-vs-Melbourne-Stars",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Big Bash League",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "teamA": "Perth Scorchers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
-        "teamB": "Melbourne Stars",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187762/image",
-        "startTimeIST": "2026-12-26 15:45:00 IST",
-        "endTimeIST": "2026-12-26 19:45:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 3290,
-      "title": "South Africa Women vs India Women",
-      "slug": "South-Africa-Women-vs-India-Women",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "One Day International, Women",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
-        "teamA": "South Africa Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
-        "teamB": "India Women",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
-        "startTimeIST": "2026-12-26 21:30:59 IST",
-        "endTimeIST": "2026-12-27 01:30:05 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 3319,
-      "title": "Sydney Thunder vs Melbourne Renegades",
-      "slug": "Sydney-Thunder-vs-Melbourne-Renegades",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Big Bash League",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "teamA": "Sydney Thunder",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-        "teamB": "Melbourne Renegades",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187761/image",
-        "startTimeIST": "2026-12-27 13:45:00 IST",
-        "endTimeIST": "2026-12-27 17:45:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 3314,
-      "title": "Afghanistan Premier League",
-      "slug": "apl-afghanistan-premier-league",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Afghanistan Premier League",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
-        "teamA": "APL",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
-        "teamB": "APL",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
-        "startTimeIST": "2026-12-27 21:00:33 IST",
-        "endTimeIST": "2026-12-28 01:30:57 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": "B0HVPMM585",
-      "title": "India vs. Sri Lanka",
-      "slug": "india-vs-sri-lanka",
+      "id": "B0HRF4Z7B4",
+      "title": "New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand",
+      "slug": "new-zealand-tour-of-australia-2026-27-3rd-test-australia-vs-new-zealand",
       "cat": "Live Events",
       "status": "live",
       "event": {
-        "name": "India vs. Sri Lanka",
+        "name": "New Zealand tour of Australia 2026-27 - 3rd Test - Australia vs New Zealand",
         "category": "Cricket",
         "teamA": "Team A",
         "teamB": "Team B",
@@ -365,6 +48,21 @@
       "dashStreams": []
     },
     {
+      "id": "B0HF44N3JB",
+      "title": "India Women tour of South Africa 2026 - 1st T20I - South Africa Women vs India Women",
+      "slug": "india-women-tour-of-south-africa-2026-1st-t20i-south-africa-women-vs-india-women",
+      "cat": "Live Events",
+      "status": "live",
+      "event": {
+        "name": "India Women tour of South Africa 2026 - 1st T20I - South Africa Women vs India Women",
+        "category": "Cricket",
+        "teamA": "Team A",
+        "teamB": "Team B",
+        "startTimeIST": ""
+      },
+      "dashStreams": []
+    },
+    {
       "id": "B0HTWWT8K6",
       "title": "Sri Lanka tour of India 2026 - 3rd T20I - India vs Sri Lanka",
       "slug": "sri-lanka-tour-of-india-2026-3rd-t20i-india-vs-sri-lanka",
@@ -372,6 +70,21 @@
       "status": "live",
       "event": {
         "name": "Sri Lanka tour of India 2026 - 3rd T20I - India vs Sri Lanka",
+        "category": "Cricket",
+        "teamA": "Team A",
+        "teamB": "Team B",
+        "startTimeIST": ""
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "B0HW4S8XXR",
+      "title": "India vs. Zimbabwe",
+      "slug": "india-vs-zimbabwe",
+      "cat": "Live Events",
+      "status": "live",
+      "event": {
+        "name": "India vs. Zimbabwe",
         "category": "Cricket",
         "teamA": "Team A",
         "teamB": "Team B",
