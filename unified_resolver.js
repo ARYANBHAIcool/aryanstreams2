@@ -284,8 +284,56 @@
 
     var cachedTimChannelMap = null;
     var cachedTimChannelPromise = null;
-    var UNIFIED_CACHE_KEY = 'asop_unified_cache_v2';
+    var UNIFIED_CACHE_KEY = 'asop_unified_cache_v5';
     var UNIFIED_CACHE_TTL_MS = 45 * 1000;
+
+    function parsePijiregeEventsFromHtml(html) {
+        var list = [];
+        if (!html) return list;
+        var m = html.match(/var\s+EVENTS\s*=\s*(\{[\s\S]*?\});\s*\n/);
+        if (!m) return list;
+        try {
+            var parsed = JSON.parse(m[1]);
+            var byDate = (parsed && parsed.byDate) || {};
+            var seen = {};
+            Object.keys(byDate).sort().forEach(function (dk) {
+                var cats = byDate[dk] || {};
+                Object.keys(cats).forEach(function (cat) {
+                    (cats[cat] || []).forEach(function (item) {
+                        if (!item || !item.pathPart || seen[item.pathPart]) return;
+                        seen[item.pathPart] = true;
+                        list.push({
+                            id: item.pathPart,
+                            title: item.t || '',
+                            category: cat,
+                            date: Number(item.start || 0),
+                            tm: item.tm || '',
+                            isLive: String(item.tm || '').toLowerCase() === 'live' || Number(item.start || 0) === 0,
+                            watch_url: 'https://pijirege.st/event/' + encodeURIComponent(item.pathPart),
+                            mirror_url: 'https://rigiy.st/event/' + encodeURIComponent(item.pathPart)
+                        });
+                    });
+                });
+            });
+        } catch (e) {}
+        return list;
+    }
+
+    function fetchTrendyEvents(basePrefix, signal) {
+        var proxyPijirege = 'https://aryan-sony.pages.dev/api/proxy?url=' + encodeURIComponent('https://pijirege.st/');
+        var pLive = fetch(proxyPijirege, { signal: signal }).then(function (r) {
+            return r.ok ? r.text() : '';
+        }).then(function (html) {
+            return parsePijiregeEventsFromHtml(html);
+        }).catch(function () { return []; });
+
+        var pSynced = fetchJsonWithTimeout(basePrefix + 'data/events/trendy.json?_=' + Date.now(), 2500, { events: [] }, signal)
+            .then(function (d) { return (d && Array.isArray(d.events)) ? d.events : []; });
+
+        return Promise.all([pLive, pSynced]).then(function (res) {
+            return (res[0] && res[0].length > 0) ? res[0] : (res[1] || []);
+        });
+    }
 
     function fetchJsonWithTimeout(url, timeoutMs, fallback, externalSignal) {
         var controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
@@ -385,7 +433,6 @@
         var cleanSlug = slug.toLowerCase().trim();
         var timKey = SLUG_TO_TIM_CHANNEL[cleanSlug] || cleanSlug;
         if (timMap && timMap[timKey]) return timMap[timKey];
-        if (STATIC_CHANNEL_FALLBACKS[cleanSlug]) return STATIC_CHANNEL_FALLBACKS[cleanSlug];
         return 'https://pijirege.st/live-tv?ch=' + cleanSlug;
     }
 
@@ -394,13 +441,16 @@
         var timKey = STREAMKEY_TO_TIM_CHANNEL[kLower];
         if (timKey && timMap && timMap[timKey]) return timMap[timKey];
         if (!url) return url;
-        if (/shoewiki\.click\//i.test(url)) {
-            url = url.replace(/https?:\/\/shoewiki\.click\//i, 'https://prodigyliquise.ddns.net/');
-        }
         var m = url.match(/(?:pijirege\.st\/live-tv\?ch=|trend48\.st\/live-tv\?ch=|trend8\.st\/live-tv\?ch=|trendy48\.site\/embed\/)([a-z0-9\-_]+)/i);
         if (m && m[1]) {
             var resolved = resolveChannelBySlug(m[1], timMap);
             if (resolved) return resolved;
+        }
+        if (/shoewiki\.click|prodigyliquise\.ddns\.net/i.test(url)) {
+            var fallbackSlug = Object.keys(STATIC_CHANNEL_FALLBACKS).find(function (k) {
+                return STATIC_CHANNEL_FALLBACKS[k] === url;
+            });
+            if (fallbackSlug) return 'https://pijirege.st/live-tv?ch=' + fallbackSlug;
         }
         return url;
     }
@@ -560,11 +610,11 @@
             playerUrl: pUrl
         });
 
-        var webUrl = 'https://trendy48.online/event/' + eventSlug;
+        var webUrl = m.mirror_url || ('https://rigiy.st/event/' + eventSlug);
         servers.push({
             index: 2,
             name: 'Server 2',
-            detail: 'Trendy48 Web',
+            detail: 'Trendy48 Mirror',
             type: 'iframe',
             url: webUrl,
             playerUrl: webUrl
@@ -638,62 +688,48 @@
         var signal = options.signal || undefined;
         var futureHorizonMs = options.futureHorizonMs || (48 * 3600 * 1000);
 
-        var pTrendyAll = fetchJsonWithTimeout('https://trendy48.online/api/matches/all', 3500, [], signal);
-        var pTrendyLive = fetchJsonWithTimeout('https://trendy48.online/api/matches/live', 3000, [], signal);
-        var pTimStreams = fetchJsonWithTimeout('https://tim-streams.com/api/live-upcoming', 1200, { events: [] }, signal);
-        var pTimChannels = fetchTimChannelMap(signal);
-        var pAdilFootball = fetchJsonWithTimeout('https://sonujson-v6.pages.dev/Data/events/football.json', 3500, null, signal).then(function (d) {
-            return d || fetchJsonWithTimeout(basePrefix + 'data/events/football.json', 2000, { events: [] }, signal);
-        });
-        var pAdilCricket = fetchJsonWithTimeout('https://sonujson-v6.pages.dev/Data/events/cricket.json', 3500, null, signal).then(function (d) {
-            return d || fetchJsonWithTimeout(basePrefix + 'data/events/cricket.json', 2000, { events: [] }, signal);
-        });
+        var pTrendy = fetchTrendyEvents(basePrefix, signal);
+        var pAllInOne = fetchJsonWithTimeout('https://json-v10.pages.dev/Data/events/allinone.json?_=' + Date.now(), 3500, null, signal);
+        var pMonir = fetchJsonWithTimeout('https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/Sports_data.json?_=' + Date.now(), 3500, null, signal);
+        var pLocalFootball = fetchJsonWithTimeout(basePrefix + 'data/events/football.json?_=' + Date.now(), 2000, { events: [] }, signal);
+        var pLocalCricket = fetchJsonWithTimeout(basePrefix + 'data/events/cricket.json?_=' + Date.now(), 2000, { events: [] }, signal);
         var pFutxFootball = fetchJsonWithTimeout('https://www.futbol-x.xyz/api/football.json', 4000, { streams: [] }, signal);
         var pFutxFights = fetchJsonWithTimeout('https://www.futbol-x.xyz/api/fights.json', 4000, { streams: [] }, signal);
         var pFutxBasket = fetchJsonWithTimeout('https://www.futbol-x.xyz/api/basketball.json', 4000, { streams: [] }, signal);
         var pFutxMotor = fetchJsonWithTimeout('https://www.futbol-x.xyz/api/motorsports.json', 4000, { streams: [] }, signal);
 
         return Promise.all([
-            pTrendyAll, pTrendyLive, pTimStreams, pTimChannels,
-            pAdilFootball, pAdilCricket,
+            pTrendy, pAllInOne, pMonir,
+            pLocalFootball, pLocalCricket,
             pFutxFootball, pFutxFights, pFutxBasket, pFutxMotor
         ]).then(function (results) {
             var now = Date.now();
-            var tAll = Array.isArray(results[0]) ? results[0] : [];
-            var tLive = Array.isArray(results[1]) ? results[1] : [];
-            var timData = results[2] || { events: [] };
-            var timChannelMap = results[3] || {};
-            var aFootball = results[4] || { events: [] };
-            var aCricket = results[5] || { events: [] };
-            var fFootball = results[6] || { streams: [] };
-            var fFights = results[7] || { streams: [] };
-            var fBasket = results[8] || { streams: [] };
-            var fMotor = results[9] || { streams: [] };
+            var tCombined = Array.isArray(results[0]) ? results[0] : [];
+            var allInOne = results[1] || { events: [] };
+            var monirData = results[2] || { matches: [] };
+            var localFootball = results[3] || { events: [] };
+            var localCricket = results[4] || { events: [] };
+            var fFootball = results[5] || { streams: [] };
+            var fFights = results[6] || { streams: [] };
+            var fBasket = results[7] || { streams: [] };
+            var fMotor = results[8] || { streams: [] };
+            var timChannelMap = {};
 
             var liveMatchesMap = {};
-            tLive.forEach(function (m) {
-                if (m && m.id) liveMatchesMap[m.id] = true;
-            });
-
-            // Merge Trendy48 /live rows ahead of /all in case any live match is absent from /all
-            var tCombined = [];
-            var seenTrendyIds = {};
-            tLive.concat(tAll).forEach(function (m) {
-                if (!m || !m.id || seenTrendyIds[m.id]) return;
-                seenTrendyIds[m.id] = true;
-                tCombined.push(m);
+            tCombined.forEach(function (m) {
+                if (m && m.id && m.isLive) liveMatchesMap[m.id] = true;
             });
 
             var unified = [];
 
-            // 1. Trendy48 with Category-Aware Broadcaster Servers (live + upcoming up to 48h, skipping expired)
+            // 1. Trend v2 / pijirege.st (live + upcoming up to 48h, skipping expired)
             tCombined.forEach(function (m) {
                 if (!m || !m.title) return;
                 var cat = (m.category || 'football').toLowerCase();
                 if (cat === 'motor-sports' || cat === 'motorsports' || /formula\s*1|\bf1\b/i.test(m.id + ' ' + m.title)) {
                     cat = 'f1';
                 }
-                var isLiveExplicit = liveMatchesMap[m.id] === true;
+                var isLiveExplicit = Boolean(m.isLive);
                 var startMs = m.date || 0;
                 if (!isLiveExplicit && startMs > now + futureHorizonMs) return;
                 if (isMatchExpired(startMs, 0, isLiveExplicit, cat, now)) return;
@@ -713,72 +749,32 @@
                 });
             });
 
-            // 2. TimStreams (direct shoewiki.click player URLs — 403-free & clean across all origins)
-            var timEvents = (timData && Array.isArray(timData.events)) ? timData.events : [];
-            timEvents.forEach(function (te) {
-                if (!te || !te.name) return;
-                var cat = mapTimGenre(te.genre);
-                var startTime = parseEstTime(te.time);
-                if (isMatchExpired(startTime, 0, false, cat, now)) return;
-
-                var teams = extractTeams(te.name);
-                var target = unified.find(function (m) { return isSameMatch(m.teams, teams, m.date, startTime); });
-
-                var isLive = (startTime > 0 && now >= (startTime - 5 * 60 * 1000) && now <= (startTime + getMatchDurationMs(cat)));
-
-                if (!target) {
-                    var cleanTitle = te.name;
-                    var atParts = te.name.split(/\s+@\s+/i);
-                    if (atParts.length === 2) {
-                        cleanTitle = atParts[1].trim() + ' vs ' + atParts[0].trim();
-                    }
-                    target = {
-                        id: 'tim-' + (te.url || Math.random().toString(36).substring(7)),
-                        title: cleanTitle,
-                        category: cat,
-                        date: startTime,
-                        endDate: startTime > 0 ? (startTime + getMatchDurationMs(cat)) : 0,
-                        isLiveExplicit: false,
-                        isLive: isLive,
-                        teams: teams,
-                        sources: []
-                    };
-                    unified.push(target);
-                } else if (isLive) {
-                    target.isLive = true;
-                }
-
-                if (Array.isArray(te.streams)) {
-                    te.streams.forEach(function (st) {
-                        if (!st || !st.url) return;
-                        var streamUrl = st.url.trim();
-                        var slugMatch = streamUrl.match(/shoewiki\.click\/(?:trefoxy\/)?([a-z0-9\-]+)/i);
-                        var slugBase = slugMatch ? slugMatch[1].split('-')[0] : '';
-
-                        var alreadyExists = target.sources.some(function (s) {
-                            return (s.url && s.url === streamUrl) || (slugBase && slugBase.length >= 6 && s.url && s.url.indexOf(slugBase) !== -1);
-                        });
-                        if (alreadyExists) return;
-
-                        target.sources.push({
-                            index: target.sources.length + 1,
-                            name: 'Server ' + (target.sources.length + 1),
-                            detail: 'TimStreams · ' + (st.name || 'HD'),
-                            type: 'iframe',
-                            url: streamUrl,
-                            playerUrl: streamUrl
-                        });
-                    });
-                }
+            // 2. AllInOne & Monir & Local Events (Cricket & Football Nitro DASH / HLS — skips ended & expired)
+            var monirNormalized = (Array.isArray(monirData.matches) ? monirData.matches : []).map(function (mm, idx) {
+                var ei = mm.eventInfo || {};
+                var c = (mm.Category || mm.category || 'football').toLowerCase();
+                return {
+                    id: 'monir-' + idx,
+                    title: mm.event_name || (ei.teamA && ei.teamB ? (ei.teamA + ' vs ' + ei.teamB) : 'Live Match'),
+                    status: mm.status,
+                    cat: c,
+                    event: { category: c, teamA: ei.teamA, teamB: ei.teamB, startTimeIST: ei.startTime },
+                    streams: (mm.streams || []).map(function (s) {
+                        return { title: s.channel_name, url: s.stream_url, key: (s.kid && s.key) ? (s.kid + ':' + s.key) : '' };
+                    })
+                };
             });
-
-            // 3. AdilX (Football & Cricket DASH / HLS — skips ended & expired matches)
-            var adilEvents = [].concat(aFootball.events || [], aCricket.events || []);
+            var adilEvents = [].concat(
+                Array.isArray(allInOne.events) ? allInOne.events : [],
+                monirNormalized,
+                localFootball.events || [],
+                localCricket.events || []
+            );
             adilEvents.forEach(function (ev) {
                 var status = (ev.status || '').toLowerCase();
                 if (status === 'ended' || status === 'finished' || status === 'completed') return;
 
-                var cat = (ev.event && ev.event.category ? ev.event.category : (ev.cat === 'Cricket' ? 'cricket' : 'football')).toLowerCase();
+                var cat = (ev.event && ev.event.category ? ev.event.category : (ev.cat === 'Cricket' ? 'cricket' : (ev.cat || 'football'))).toLowerCase();
                 var startMs = (ev.event && ev.event.startTimeIST) ? parseIstTime(ev.event.startTimeIST) : 0;
                 var endMs = (ev.event && ev.event.endTimeIST) ? parseIstTime(ev.event.endTimeIST) : 0;
                 var isLive = status === 'live';
@@ -832,7 +828,7 @@
                     target.sources.push({
                         index: target.sources.length + 1,
                         name: 'Server ' + (target.sources.length + 1),
-                        detail: ds.title ? ('AdilX ' + ds.title) : (isDash ? 'AdilX UHD (DASH)' : 'AdilX HD'),
+                        detail: ds.title ? ds.title : (isDash ? 'Direct UHD (DASH)' : 'Direct HD (HLS)'),
                         type: isDash ? 'dash' : 'hls',
                         url: streamUrl,
                         key: streamKey,
@@ -1031,17 +1027,11 @@
             }
 
             if (allowDirectRetry && /^m-/i.test(streamKey || '')) {
-                fetchJsonWithTimeout('https://trendy48.online/api/match/' + encodeURIComponent(streamKey), 2500, null).then(function (row) {
-                    if (row && row.id && !isMatchExpired(row.date || 0, 0, true, row.category || 'football', Date.now())) {
-                        var directSources = getTrendyMasterServers(row, timMap);
-                        var dIdx = parseInt(serParam || '1', 10);
-                        var dSrc = directSources[dIdx - 1] || directSources[0];
-                        var dTitle = row.title + (serParam ? ' (Server ' + serParam + (dSrc && dSrc.detail ? ' · ' + dSrc.detail : '') + ')' : '');
-                        deliverSourceForStandalone(dSrc, dTitle, timMap, cb);
-                    } else {
-                        cb(null);
-                    }
-                });
+                var directSources = getTrendyMasterServers({ id: streamKey, title: streamKey, category: 'football' }, timMap);
+                var dIdx = parseInt(serParam || '1', 10);
+                var dSrc = directSources[dIdx - 1] || directSources[0];
+                var dTitle = streamKey + (serParam ? ' (Server ' + serParam + (dSrc && dSrc.detail ? ' · ' + dSrc.detail : '') + ')' : '');
+                deliverSourceForStandalone(dSrc, dTitle, timMap, cb);
                 return;
             }
 

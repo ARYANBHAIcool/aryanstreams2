@@ -1165,11 +1165,9 @@ async function syncEvents() {
             }
         };
 
-        const [fbV6, fbV5, crV6, crV5, srhadyWillow] = await Promise.all([
-            fetchJson('https://sonujson-v6.pages.dev/Data/events/football.json'),
-            fetchJson('https://sonujson-v5.pages.dev/Data/events/football.json'),
-            fetchJson('https://sonujson-v6.pages.dev/Data/events/cricket.json'),
-            fetchJson('https://sonujson-v5.pages.dev/Data/events/cricket.json'),
+        const [allinoneRes, monirRes, srhadyWillow] = await Promise.all([
+            fetchJson('https://json-v10.pages.dev/Data/events/allinone.json'),
+            fetchJson('https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/Sports_data.json'),
             fetchJson('https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json')
         ]);
 
@@ -1193,8 +1191,63 @@ async function syncEvents() {
             return true;
         };
 
-        const footballEvents = ((fbV6 && fbV6.events && fbV6.events.length > 0) ? fbV6.events : ((fbV5 && fbV5.events) || [])).filter(isActiveEvent);
-        let cricketEvents = ((crV6 && crV6.events && crV6.events.length > 0) ? crV6.events : ((crV5 && crV5.events) || [])).filter(isActiveEvent);
+        const footballEvents = [];
+        const cricketEvents = [];
+
+        if (allinoneRes && Array.isArray(allinoneRes.events)) {
+            allinoneRes.events.forEach(ev => {
+                if (!isActiveEvent(ev)) return;
+                const cat = String((ev.event && ev.event.category) || ev.cat || '').toLowerCase();
+                const normEv = {
+                    id: String(ev.id || ev.slug || ''),
+                    title: ev.title || (ev.event && ev.event.name) || 'Live Event',
+                    slug: ev.slug || '',
+                    cat: ev.cat || 'Sports',
+                    status: ev.status || 'live',
+                    event: ev.event || { name: ev.title, category: cat },
+                    dashStreams: (ev.streams || []).filter(s => s && s.link).map(s => ({
+                        title: s.title || 'Stream',
+                        type: (s.type === 'mpd' || s.link.includes('.mpd')) ? 'dash' : 'hls',
+                        url: s.link,
+                        key: s.api || ''
+                    }))
+                };
+                if (cat === 'cricket') cricketEvents.push(normEv);
+                else footballEvents.push(normEv);
+            });
+        }
+
+        if (monirRes && Array.isArray(monirRes.matches)) {
+            monirRes.matches.forEach((m, idx) => {
+                if (!m || String(m.status || '').toUpperCase() === 'ENDED') return;
+                const cat = String(m.Category || m.category || 'football').toLowerCase();
+                const title = m.event_name || ((m.eventInfo && m.eventInfo.teamA && m.eventInfo.teamB) ? `${m.eventInfo.teamA} vs ${m.eventInfo.teamB}` : 'Live Match');
+                const targetList = cat === 'cricket' ? cricketEvents : footballEvents;
+                const keyNorm = title.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 12);
+                if (targetList.some(e => e.title.toLowerCase().replace(/[^a-z0-9]/g, '').includes(keyNorm))) return;
+                const ei = m.eventInfo || {};
+                targetList.push({
+                    id: `monir-${idx}`,
+                    title,
+                    slug: title.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
+                    cat: cat === 'cricket' ? 'Cricket' : 'Football',
+                    status: String(m.status || 'live').toLowerCase(),
+                    event: {
+                        name: ei.eventName || title,
+                        category: cat === 'cricket' ? 'Cricket' : 'Football',
+                        teamA: ei.teamA || '',
+                        teamB: ei.teamB || '',
+                        startTimeIST: ei.startTime || ''
+                    },
+                    dashStreams: (m.streams || []).filter(s => s && s.stream_url).map(s => ({
+                        title: s.channel_name || 'Stream',
+                        type: (s.stream_url.includes('.mpd') || (s.kid && s.key)) ? 'dash' : 'hls',
+                        url: s.stream_url,
+                        key: (s.kid && s.key) ? `${s.kid}:${s.key}` : ''
+                    }))
+                });
+            });
+        }
 
         if (srhadyWillow && srhadyWillow.Matches && Array.isArray(srhadyWillow.Matches)) {
             srhadyWillow.Matches.forEach(m => {
@@ -1300,9 +1353,59 @@ async function syncVercelLive() {
 }
 
 async function syncTrendyChannels() {
-    console.log("🔄 Syncing Trendy48 Master Live TV Channels...");
+    console.log("🔄 Syncing Trend v2 / pijirege.st live & upcoming events...");
+    let ok = false;
+    for (const url of ['https://pijirege.st/', 'https://rigiy.st/']) {
+        try {
+            const resp = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(6000) });
+            if (!resp.ok) continue;
+            const html = await resp.text();
+            const m = html.match(/var\s+EVENTS\s*=\s*(\{[\s\S]*?\});\s*\n/);
+            if (m) {
+                const parsed = JSON.parse(m[1]);
+                const byDate = (parsed && parsed.byDate) || {};
+                const eventsList = [];
+                const seen = new Set();
+                Object.keys(byDate).sort().forEach(dk => {
+                    const cats = byDate[dk] || {};
+                    Object.keys(cats).forEach(cat => {
+                        const list = cats[cat] || [];
+                        list.forEach(item => {
+                            if (!item || !item.pathPart || seen.has(item.pathPart)) return;
+                            seen.add(item.pathPart);
+                            eventsList.push({
+                                id: item.pathPart,
+                                title: item.t || '',
+                                category: cat,
+                                date: Number(item.start || 0),
+                                tm: item.tm || '',
+                                isLive: String(item.tm || '').toLowerCase() === 'live' || Number(item.start || 0) === 0,
+                                watch_url: 'https://pijirege.st/event/' + encodeURIComponent(item.pathPart),
+                                mirror_url: 'https://rigiy.st/event/' + encodeURIComponent(item.pathPart)
+                            });
+                        });
+                    });
+                });
+                if (eventsList.length > 0) {
+                    const eventsDir = path.join(__dirname, '..', 'data', 'events');
+                    if (!fs.existsSync(eventsDir)) fs.mkdirSync(eventsDir, { recursive: true });
+                    fs.writeFileSync(path.join(eventsDir, 'trendy.json'), JSON.stringify({
+                        updated_at: new Date().toISOString(),
+                        total: eventsList.length,
+                        events: eventsList
+                    }, null, 2), 'utf8');
+                    console.log(`✅ Saved ${eventsList.length} Trend v2 events to data/events/trendy.json`);
+                    ok = true;
+                    break;
+                }
+            }
+        } catch (e) {
+            console.warn(`⚠️ syncTrendyChannels (${url}) error:`, e.message);
+        }
+    }
+
     try {
-        const res = await fetch('https://trendy48.online/live-tv');
+        const res = await fetch('https://trendy48.online/live-tv', { signal: AbortSignal.timeout(4000) });
         const text = await res.text();
         const regex = /data-slug=["']([^"']+)["']\s+data-name=["']([^"']+)["']/gi;
         let match;
@@ -1312,7 +1415,7 @@ async function syncTrendyChannels() {
                 slug: match[1],
                 name: match[2],
                 url: 'https://pijirege.st/live-tv?ch=' + match[1],
-                embed_url: 'https://trendy48.site/embed/' + match[1]
+                embed_url: 'https://pijirege.st/live-tv?ch=' + match[1]
             });
         }
         if (channels.length > 0) {
@@ -1322,13 +1425,10 @@ async function syncTrendyChannels() {
                 total: channels.length,
                 channels: channels
             }, null, 2), "utf8");
-            console.log(`✅ Saved ${channels.length} Trendy48 master live TV channels to data/trendy_channels.json`);
-            return true;
+            ok = true;
         }
-    } catch(e) {
-        console.warn("⚠️ syncTrendyChannels error:", e.message);
-    }
-    return false;
+    } catch (e) {}
+    return ok;
 }
 
 async function syncDynamicChannels() {
