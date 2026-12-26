@@ -12,9 +12,8 @@ const SPORTS_SOURCES = [
 const WILLOW_SOURCES = [
     'https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.json',
     'https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/primevideo_sports.json',
-    'https://raw.githubusercontent.com/sportlive18/Willow-Cricbuzz-Prime-Video-Sport-Live-Event-Auto-Updated-Playlist/refs/heads/main/willow.json',
-    'https://raw.githubusercontent.com/sportlive18/Willow-Cricbuzz-Prime-Video-Sport-Live-Event-Auto-Updated-Playlist/refs/heads/main/primesport.json',
-    'https://sonujson-v5.pages.dev/Data/willow.json'
+    'https://json-v10.pages.dev/Data/events/allinone.json',
+    'https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/Sports_data.json'
 ];
 
 const SONY_M3U8_SOURCES = [
@@ -811,11 +810,22 @@ function normalizeWillowMatch(m) {
         cloudfront_server2: cf2
     };
 
-    let rawStreams = Array.isArray(m.streams) ? m.streams.slice() : [];
+    let rawStreams = Array.isArray(m.streams) ? m.streams.map(st => {
+        if (!st) return null;
+        const u = st.url || st.link || st.stream_url || '';
+        if (!u) return null;
+        const k = st.drm_key || st.api || (st.kid && st.key ? `${st.kid}:${st.key}` : '');
+        return {
+            name: st.name || st.title || st.channel_name || 'Live Stream',
+            url: u,
+            type: st.type || (u.includes('.mpd') ? 'mpd' : (u.includes('.m3u8') ? 'm3u8' : '')),
+            drm_key: k
+        };
+    }).filter(Boolean) : [];
     if (m.url && rawStreams.length === 0) rawStreams.push({ name: 'Live Stream', url: m.url });
-    const cleanId = (m.id || m.match_id || '').replace(/^match-/, '');
+    const cleanId = String(m.slug || m.id || m.match_id || m.event_name || m.title || '').replace(/^match-/, '');
     const title = m.event_name || m.name || m.title || m.synopsis || 'Live Cricket Event';
-    const image = m.image || m.cover_image || m.poster || '';
+    const image = m.image || m.cover_image || m.poster || (m.event && m.event.logo) || (m.eventInfo && m.eventInfo.event_logo) || '';
 
     // Check specific matches to avoid false blanket linear channel assignment
     const isAusVsSa = /south africa.*australia|australia.*south africa/i.test(title);
@@ -833,13 +843,15 @@ function normalizeWillowMatch(m) {
         if (st.url.includes('ppv.st') || st.url.includes('bintv-sources') || st.url.includes('pages.dev') || st.url.includes('trend48')) return false;
         return true;
     });
+    const firstKeyed = rawStreams.find(st => st.drm_key);
+    const derivedKey = firstKeyed ? firstKeyed.drm_key : '';
 
     const hasCnp = Object.values(cnp).some(v => typeof v === 'string' && v.trim().length > 0 && !v.includes('pages.dev'));
     const isLive = hasCnp || rawStreams.length > 0;
     const status = isLive ? 'LIVE' : (m.status ? m.status.toUpperCase() : 'UPCOMING');
 
-    // Preserve exact match time from upstream (IST / UTC)
-    let time = m.time || m.start_time || m.date || (isLive ? 'LIVE NOW' : 'Upcoming');
+    const evInfo = m.event || m.eventInfo || {};
+    let time = m.time || m.start_time || m.date || evInfo.startTimeIST || evInfo.startTime || (isLive ? 'LIVE NOW' : 'Upcoming');
     if (m.time && !m.time.toLowerCase().startsWith('live now') && m.time.toLowerCase() !== 'upcoming') {
         time = m.time;
     } else if (isAusVsSa && (!m.time || m.time === 'Upcoming')) {
@@ -854,8 +866,8 @@ function normalizeWillowMatch(m) {
         time = 'LIVE NOW • Prime Video';
     }
 
-    const sport = m.sport || m.category || (isCricket ? 'Cricket' : (isFootball ? 'Football' : 'Sports'));
-    const drmKey = m.drm_key || '';
+    const sport = m.sport || m.category || m.Category || m.cat || evInfo.category || (isCricket ? 'Cricket' : (isFootball ? 'Football' : 'Sports'));
+    const drmKey = m.drm_key || derivedKey || '';
 
     return {
         id: cleanId,
@@ -886,7 +898,19 @@ async function syncWillow() {
             console.log(`Fetching Willow from upstream: ${src}`);
             const text = await fetchEndpoint(src);
             const data = JSON.parse(text);
-            let rawList = data.Matches || data.matches || (Array.isArray(data) ? data : []);
+            let rawList = data.Matches || data.matches || data.events || (Array.isArray(data) ? data : []);
+            if (Array.isArray(data.events)) {
+                rawList = data.events.filter(e => {
+                    const cat = String(e.cat || (e.event && e.event.category) || '').toLowerCase();
+                    return cat === 'cricket' || /willow|cricket|t20|odi|test|bbl|ipl/i.test(JSON.stringify(e.streams || '') + ' ' + (e.title || ''));
+                });
+            }
+            if (Array.isArray(data.matches)) {
+                rawList = data.matches.filter(e => {
+                    const cat = String(e.Category || e.category || '').toLowerCase();
+                    return cat === 'cricket' || /willow|cricket|t20|odi|test|bbl|ipl/i.test(JSON.stringify(e.streams || '') + ' ' + (e.event_name || ''));
+                });
+            }
             if ((!rawList || rawList.length === 0) && data && (data['Live Events'] || data['Upcoming Events'])) {
                 rawList = (data['Live Events'] || []).concat(data['Upcoming Events'] || []).filter(e => e.category === 'Cricket' || /cricket|test|odi|t20/i.test(e.name || ''));
             }
@@ -1307,6 +1331,150 @@ async function syncTrendyChannels() {
     return false;
 }
 
+async function syncDynamicChannels() {
+    console.log('🔄 Syncing dynamic external channels & match streams (sportlink-json, cust-1zx, allinone, Sports_data)...');
+    const fetchJson = async (url) => {
+        try {
+            const text = await fetchEndpoint(url);
+            return JSON.parse(text);
+        } catch (e) {
+            return null;
+        }
+    };
+
+    const [sl, cust, allinone, monir] = await Promise.all([
+        fetchJson('https://sportlink-json.pages.dev/id.json'),
+        fetchJson('https://cust-1zx.pages.dev/links.json'),
+        fetchJson('https://json-v10.pages.dev/Data/events/allinone.json'),
+        fetchJson('https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/Sports_data.json')
+    ]);
+
+    const channelsMap = {};
+    const eventsMap = {};
+
+    function setDynChannel(id, entry) {
+        if (!id || !entry || !entry.url) return;
+        if (entry.url.includes('lovable.app') || entry.url.includes('test-streams.mux.dev')) return;
+        const k = String(id).trim().toLowerCase();
+        if (!k) return;
+        channelsMap[k] = entry;
+    }
+
+    function extractWrapperList(arr) {
+        if (!Array.isArray(arr)) return;
+        for (const item of arr) {
+            if (!item || !item.id || !item.iframeSrc) continue;
+            const u = String(item.iframeSrc);
+            if (u.includes('drm?url=')) {
+                const raw = u.split('drm?url=')[1];
+                const mpd = raw.split('?')[0].split('|')[0].trim();
+                const km = raw.match(/(?:drmLicense=|keys=)([0-9a-fA-F]{32}:[0-9a-fA-F]{32})/);
+                if (mpd && km) {
+                    const [kid, key] = km[1].toLowerCase().split(':');
+                    setDynChannel(item.id, {
+                        type: 'mpd',
+                        name: item.name || item.id,
+                        url: mpd,
+                        kid,
+                        key
+                    });
+                }
+            } else if (/[?&]url=https?:\/\//i.test(u)) {
+                try {
+                    const rawUrl = decodeURIComponent(u.split(/[?&]url=/i)[1].split('|')[0]).trim();
+                    if (rawUrl.includes('.m3u8')) {
+                        setDynChannel(item.id, {
+                            type: 'm3u8',
+                            name: item.name || item.id,
+                            url: rawUrl,
+                            needsProxy: rawUrl.includes('sxcce.dpdns.org') || rawUrl.includes('slivcdn.com') || rawUrl.includes('fancode.com')
+                        });
+                    }
+                } catch (e) {}
+            }
+        }
+    }
+
+    extractWrapperList(cust && cust.iframes);
+    extractWrapperList(sl);
+
+    function normalizeStreamId(title, idx) {
+        return String(title || `stream_${idx}`).toLowerCase().replace(/[^a-z0-9]/g, '_') + '_' + idx;
+    }
+
+    if (allinone && Array.isArray(allinone.events)) {
+        for (const ev of allinone.events) {
+            if (!ev || String(ev.status || '').toLowerCase() === 'ended') continue;
+            const evStreams = [];
+            (ev.streams || []).forEach((s, idx) => {
+                if (!s || !s.link) return;
+                const sid = normalizeStreamId(s.title, idx);
+                let kid = '', key = '';
+                if (s.api && String(s.api).includes(':')) {
+                    const parts = String(s.api).trim().toLowerCase().split(':');
+                    kid = parts[0];
+                    key = parts[1];
+                }
+                const entry = {
+                    stream_id: sid,
+                    title: s.title || `Stream ${idx + 1}`,
+                    type: (s.type === 'mpd' || s.link.includes('.mpd')) ? 'mpd' : 'm3u8',
+                    url: s.link,
+                    kid,
+                    key
+                };
+                evStreams.push(entry);
+            });
+            if (evStreams.length > 0) {
+                const payload = { title: ev.title || 'Live Event', status: ev.status || 'live', streams: evStreams };
+                if (ev.id !== undefined) eventsMap[String(ev.id).toLowerCase()] = payload;
+                if (ev.slug) eventsMap[String(ev.slug).toLowerCase()] = payload;
+                const compactSlug = String(ev.title || '').toLowerCase().replace(/[^a-z0-9]+/g, '');
+                if (compactSlug) eventsMap[compactSlug] = payload;
+            }
+        }
+    }
+
+    if (monir && Array.isArray(monir.matches)) {
+        monir.matches.forEach((m, mIdx) => {
+            if (!m || String(m.status || '').toUpperCase() === 'ENDED') return;
+            const evStreams = (m.streams || []).filter(s => s && s.stream_url).map((s, idx) => ({
+                stream_id: normalizeStreamId(s.channel_name, idx),
+                title: s.channel_name || `Stream ${idx + 1}`,
+                type: (s.stream_url.includes('.mpd') || (s.kid && s.key)) ? 'mpd' : 'm3u8',
+                url: s.stream_url,
+                kid: String(s.kid || '').toLowerCase(),
+                key: String(s.key || '').toLowerCase()
+            }));
+            if (evStreams.length > 0) {
+                const slug = String(m.event_name || `match_${mIdx}`).toLowerCase().replace(/[^a-z0-9]+/g, '');
+                if (slug && !eventsMap[slug]) {
+                    eventsMap[slug] = { title: m.event_name || 'Live Match', status: String(m.status || 'live').toLowerCase(), streams: evStreams };
+                }
+            }
+        });
+    }
+
+    const chKeys = Object.keys(channelsMap);
+    const evKeys = Object.keys(eventsMap);
+    if (chKeys.length > 0 || evKeys.length > 0) {
+        const dataDir = path.join(__dirname, '..', 'data');
+        if (!fs.existsSync(dataDir)) fs.mkdirSync(dataDir, { recursive: true });
+        const outPath = path.join(dataDir, 'channels_dynamic.json');
+        const payload = {
+            last_updated: new Date().toLocaleString('en-US', { timeZone: 'Asia/Kolkata' }) + ' IST',
+            channel_count: chKeys.length,
+            event_count: evKeys.length,
+            channels: channelsMap,
+            events: eventsMap
+        };
+        fs.writeFileSync(outPath, JSON.stringify(payload, null, 2), 'utf8');
+        console.log(`✅ Saved ${chKeys.length} dynamic channels & ${evKeys.length} events to data/channels_dynamic.json`);
+        return true;
+    }
+    return false;
+}
+
 async function main() {
     const vOk = await syncVercelLive();
     const sOk = await syncSports();
@@ -1314,11 +1482,12 @@ async function main() {
     const mOk = await syncSonyM3U8();
     const tOk = await syncTrendyChannels();
     const eOk = await syncEvents();
-    if (!sOk && !wOk && !mOk && !eOk && !tOk) {
+    const dOk = await syncDynamicChannels();
+    if (!sOk && !wOk && !mOk && !eOk && !tOk && !dOk) {
         console.error('❌ Failed to sync any feeds');
         process.exit(1);
     }
-    console.log('🎉 All live feeds (Sports, Willow, Sony M3U8, Trendy Master & Own Events) successfully synchronized!');
+    console.log('🎉 All live feeds (Sports, Willow, Sony M3U8, Trendy Master, Dynamic Channels & Own Events) successfully synchronized!');
 }
 
 main();

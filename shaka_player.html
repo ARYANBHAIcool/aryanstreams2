@@ -292,8 +292,19 @@
             'f1skysports': { kid: '5f7132d386a8e28c87e26e7c359ce61e', key: '75c6cd5fb14d015cd04832a0be1b203a' },
             'fc1': { kid: '82dfca238e8c4b430a3269db71965db9', key: 'a00b28caf4ac628e77a553d440c0ddca' },
             'fc2': { kid: '1994b1df7dfd2e8a8d7b9bf3fb900285', key: '22a1444b3da18e139191665b3d652835' },
-            'fancode1': { kid: '82dfca238e8c4b430a3269db71965db9', key: 'a00b28caf4ac628e77a553d440c0ddca' },
-            'fancode2': { kid: '1994b1df7dfd2e8a8d7b9bf3fb900285', key: '22a1444b3da18e139191665b3d652835' },
+            'fancode1': { kid: '0e47c9f3fc42508890477a3c08bdbefa', key: 'f2886951de89b084ef21e4281ec20ab6' },
+            'fancode2': { kid: '59410808ba6e9198106152d447b84b3b', key: '06cdafdbc983147a5e19f6f3fac21e47' },
+            'euro': { kid: '12ed56d780abcfebcd23aa27e4ac5015', key: '6784567890abcfebcd23aa27e4ac2814' },
+            'eurosport': { kid: '12ed56d780abcfebcd23aa27e4ac5015', key: '6784567890abcfebcd23aa27e4ac2814' },
+            'eurohd': { kid: '12ed56d780abcfebcd23aa27e4ac5015', key: '6784567890abcfebcd23aa27e4ac2814' },
+            'eurosport_hd': { kid: '12ed56d780abcfebcd23aa27e4ac5015', key: '6784567890abcfebcd23aa27e4ac2814' },
+            'bbl12': { kid: 'c183b682e506fb8d1b22cda9ea3f41b4', key: '02588125b3b7f51492a4fc1592659305' },
+            'bbl13': { kid: 'c183b682e506fb8d1b22cda9ea3f41b4', key: '02588125b3b7f51492a4fc1592659305' },
+            'willow_aq': { kid: '8570f90006244c0f8f617324c1b4a70d', key: 'd9e8b280e34dc13ed574a7d64c4dc531' },
+            'dsports': { kid: 'f836853d8eac19446ed9535f5fc568b1', key: 'b3bc5ef00602b29abac7e482d3d9fbf3' },
+            'starzplay': { kid: 'e6136af0960e4fb8b535dd6b1dd307c8', key: '7e73113b6fbcc167612a0b2e58715bd8' },
+            'starzplay1': { kid: 'e6136af0960e4fb8b535dd6b1dd307c8', key: '7e73113b6fbcc167612a0b2e58715bd8' },
+            'actionsports': { kid: 'e6136af0960e4fb8b535dd6b1dd307c8', key: '7e73113b6fbcc167612a0b2e58715bd8' },
             // Star Sports
             'h1hd': { kid: '11073b8f426e5092a2effada3bfaf721', key: '5d1c59a8052956bd056810f260161e5f' },
             'ss1h': { kid: '11073b8f426e5092a2effada3bfaf721', key: '5d1c59a8052956bd056810f260161e5f' },
@@ -763,6 +774,24 @@
                     }
                 } catch(e) {}
             }
+            try {
+                var rDyn = await fetchWithTimeout('data/channels_dynamic.json?_=' + Date.now(), 2500);
+                if (rDyn.ok) {
+                    var dDyn = await rDyn.json();
+                    var dynCh = dDyn && dDyn.channels && dDyn.channels[cleanId];
+                    if (dynCh && dynCh.url && dynCh.type === 'mpd' && dynCh.kid && dynCh.key) {
+                        var dynCk = {};
+                        dynCk[dynCh.kid.toLowerCase()] = dynCh.key.toLowerCase();
+                        return {
+                            name: dynCh.name || cleanId,
+                            stream_url: dynCh.url,
+                            key_id: dynCh.kid.toLowerCase(),
+                            key: dynCh.key.toLowerCase(),
+                            clearKeys: dynCk
+                        };
+                    }
+                }
+            } catch(e) {}
             return null;
         }
         async function fetchChannelData(id) {
@@ -966,6 +995,18 @@
                     } catch(e) {}
                 }
                 return firstCandidate;
+            }
+            if (mappedId === 'eurohd' || /^(?:euro|eurosport|eurosport_hd|eurohd|875|1294)$/i.test(idStr)) {
+                return {
+                    name: 'Eurosport HD',
+                    stream_url: 'https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd',
+                    key_id: '12ed56d780abcfebcd23aa27e4ac5015',
+                    key: '6784567890abcfebcd23aa27e4ac2814',
+                    clearKeys: {
+                        '12ed56d780abcfebcd23aa27e4ac5015': '6784567890abcfebcd23aa27e4ac2814'
+                    },
+                    source: 'https://wbd.skandha.tv'
+                };
             }
             return null;
         }
