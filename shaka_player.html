@@ -252,14 +252,14 @@
             'E1SD': ['e1sd', 'e1hd', '1142'],
             'H2SD': ['h2sd', 'h2hd', '1985'],
             'E2SD': ['e2sd', 'e2hd', '1141'],
-            'S2HD': ['s2hd', '3273', '3277'],
+            'S2HD': ['s2hd', 'tl2hd', '3273', '3277'],
             'TE1HD': ['te1hd', 'tu1hd', '3278', 'ss1tel', 'star1telugu', '1651', 'te1sd', 'tu1sd'],
             'TE1SD': ['te1sd', 'tu1sd', '1651', '3278', 'te1hd', 'tu1hd'],
             'TE2HD': ['te2hd', 'tu2hd', '3274', 'ss2tel', 'star2telugu', '2852', 'te2sd', 'tu2sd'],
             'TE2SD': ['te2sd', 'tu2sd', '2852', '3274', 'te2hd', 'tu2hd'],
             'TU1HD': ['tu1hd', 'te1hd', '3278', 'ss1tel', 'star1telugu'],
             'TU2HD': ['tu2hd', 'te2hd', '3274', 'ss2tel', 'star2telugu'],
-            'T1HD': ['t1hd', '3277'],
+            'T1HD': ['t1hd', 'tl1hd', '3277'],
             'KA1SD': ['ka1sd', '1650'],
             'SSK': ['ssk', 'skhel', 'smat', 'sskhel'],
             'KA2SD': ['ka2sd', '1122'],
@@ -515,15 +515,72 @@
             'se2hd': 'se2hd', 'se2': 'se2', 'select2': 'se2hd', '461': 'se2hd', 'ssselect2': 'se2hd'
         };
 
+        async function fetchWithTimeout(url, ms) {
+            var controller = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+            var timeoutId = controller ? setTimeout(function() { controller.abort(); }, ms || 3000) : null;
+            try {
+                var opts = { cache: 'no-store' };
+                if (controller) opts.signal = controller.signal;
+                return await fetch(url, opts);
+            } finally {
+                if (timeoutId) clearTimeout(timeoutId);
+            }
+        }
+
+        function findMatchingSportChannel(list, normId, mappedId, workerKey) {
+            if (!Array.isArray(list)) return null;
+            var lowMapped = String(mappedId || '').toLowerCase();
+            return list.find(function(c) {
+                var cId = String(c.id || '').toLowerCase();
+                var cCh = String(c.channel_id || '').toLowerCase();
+                var cNm = String(c.name || '').toLowerCase();
+                if (cId === normId || cCh === normId || (lowMapped && (cId === lowMapped || cCh === lowMapped)) || (workerKey && (cId === workerKey || cCh === workerKey))) return true;
+                if ((normId === '892' || normId.includes('ten3') || normId === 'sten3' || workerKey === 'sten3') && (cId === 'sten3' || cNm.includes('sports 3') || cNm.includes('ten 3'))) return true;
+                if ((normId === '891' || normId.includes('ten2') || normId === 'sten2' || workerKey === 'sten2') && (cId === 'sten2' || cNm.includes('sports 2') || cNm.includes('ten 2'))) return true;
+                if ((normId === '162' || normId.includes('ten1') || normId === 'sten1' || workerKey === 'sten1') && (cId === 'sten1' || cNm.includes('sports 1') || cNm.includes('ten 1'))) return true;
+                if ((normId === '3514' || normId.includes('ten4') || normId === 'stent' || workerKey === 'stent') && (cId === 'stent' || cNm.includes('sports 4') || cNm.includes('ten 4') || cNm.includes('tamil'))) return true;
+                if ((normId === '1773' || normId === 'stentu' || workerKey === 'stentu') && (cId === 'stentu' || (cNm.includes('telugu') && cNm.includes('sony')))) return true;
+                if (workerKey === 'ss1tel' && (cId === 'tu1hd' || cId === 'te1hd' || cId === '3278' || cId === 'tu1sd' || (cNm.includes('star') && cNm.includes('telugu') && !cNm.includes(' 2 ')))) return true;
+                if (workerKey === 'ss2tel' && (cId === 'tu2hd' || cId === 'te2hd' || cId === '3274' || cId === 'tu2sd' || (cNm.includes('star') && cNm.includes('telugu') && (cNm.includes(' 2 ') || cNm.includes('2 telugu'))))) return true;
+                if (workerKey === 'ss1tam' && (cId === 'tl1hd' || cId === 't1hd' || cId === 'tl1sd' || cId === '3277' || (cNm.includes('star') && cNm.includes('tamil') && !cNm.includes(' 2 ')))) return true;
+                if (workerKey === 'ss2tam' && (cId === 'tl2hd' || cId === 's2hd' || cId === 'tl2sd' || cId === '3273' || (cNm.includes('star') && cNm.includes('tamil') && cNm.includes('2')))) return true;
+                if ((normId === '155' || normId.includes('ten5') || normId === 'sten5' || workerKey === 'sten5') && (cId === 'sten5' || cNm.includes('sports 5') || cNm.includes('ten 5'))) return true;
+                if ((normId.includes('hindi') || normId === 'h1hd' || workerKey === 'ss1h') && (cId === 'h1hd' || cNm.includes('hindi'))) return true;
+                if ((normId.includes('eng') || normId === 'e1hd' || workerKey === 'ss1') && (cId === 'e1hd' || (cNm.includes('sports 1') && !cNm.includes('hindi')))) return true;
+                if ((normId === 'st1hd' || normId === 'se1hd' || normId === 'select1' || normId === 'ssselect1' || normId === '460' || workerKey === 'select1' || workerKey === 'ssselect1') && (cId === 'st1hd' || (cNm.includes('select') && (cNm.includes('1') || cNm.includes('one')) && cNm.includes('hd')))) return true;
+                if ((normId === 'st2hd' || normId === 'se2hd' || normId === 'select2' || normId === 'ssselect2' || normId === '461' || workerKey === 'select2' || workerKey === 'ssselect2') && (cId === 'st2hd' || (cNm.includes('select') && (cNm.includes('2') || cNm.includes('two')) && cNm.includes('hd')))) return true;
+                return false;
+            });
+        }
+
         async function fetchFreshCookie(id) {
             var normId = String(id || '').toLowerCase().trim();
+            var mapped = (ID_MAP[normId] || '').toLowerCase();
             var workerKey = DYNAMIC_COOKIE_MAP[normId];
             if (!workerKey) {
-                var mapped = (ID_MAP[normId] || '').toLowerCase();
                 workerKey = DYNAMIC_COOKIE_MAP[mapped] || normId;
             }
 
-            // 0. Live CTV Provider Dynamic Token Fetch (Sony Ten 1-5, Star 1 HD, Star 1 Hindi HD)
+            // 0. Primary Live Allrounder Sports APIs (fresh 6h cookies + multi-key ClearKey DRM)
+            var liveJsonApis = [
+                'https://allrounder2-0.pages.dev/api/sports.json',
+                'https://allrounder3-0.pages.dev/api/sports.json'
+            ];
+            for (var aIdx = 0; aIdx < liveJsonApis.length; aIdx++) {
+                try {
+                    var rAll = await fetchWithTimeout(liveJsonApis[aIdx] + '?_=' + Date.now(), 2500);
+                    if (rAll.ok) {
+                        var dAll = await rAll.json();
+                        var listAll = (dAll && (dAll.channels || dAll.data)) || (Array.isArray(dAll) ? dAll : []);
+                        var foundAll = findMatchingSportChannel(listAll, normId, mapped, workerKey);
+                        if (foundAll && foundAll.cookie && isCookieValid(foundAll.cookie, foundAll.cookie_expire)) {
+                            return foundAll.cookie.trim();
+                        }
+                    }
+                } catch(e) {}
+            }
+
+            // 1. Live CTV Provider Dynamic Token Fetch (Sony Ten 1-5, Star 1 HD, Star 1 Hindi HD)
             try {
                 var ctvLookup = {
                     '162': 'T1HD', 'sten1': 'T1HD', 'ten1': 'T1HD', 'ten1hd': 'T1HD', 'sony1': 'T1HD', 't1hd': 'T1HD',
@@ -537,7 +594,7 @@
                 };
                 var ctvTarget = ctvLookup[normId] || (workerKey && ctvLookup[workerKey]);
                 if (ctvTarget) {
-                    var rCtv = await fetch('https://ctvlive.pages.dev/n?id=' + ctvTarget + '&_=' + Date.now(), { cache: 'no-store' });
+                    var rCtv = await fetchWithTimeout('https://ctvlive.pages.dev/n?id=' + ctvTarget + '&_=' + Date.now(), 2500);
                     if (rCtv.ok) {
                         var htmlCtv = await rCtv.text();
                         var matchCtv = htmlCtv.match(/const CHANNELS\s*=\s*(\{[\s\S]*?\});\s*(?:let|const|var|function)/);
@@ -551,41 +608,9 @@
                 }
             } catch(e) {}
 
-            // 1. Live Sports JSON Real-time Token Sync (SonuJSON provides live valid cookies with channel ACLs)
-            try {
-                var rSonu = await fetch('https://sonujson-v7.pages.dev/Data/sports.json?_=' + Date.now(), { cache: 'no-store' });
-                if (!rSonu.ok) rSonu = await fetch('https://sonujson-v5.pages.dev/Data/sports.json?_=' + Date.now(), { cache: 'no-store' });
-                if (rSonu.ok) {
-                    var dSonu = await rSonu.json();
-                    var listSonu = (dSonu && dSonu.channels) || (Array.isArray(dSonu) ? dSonu : []);
-                    var found = listSonu.find(function(c) {
-                        var cId = String(c.id || '').toLowerCase();
-                        var cCh = String(c.channel_id || '').toLowerCase();
-                        var cNm = String(c.name || '').toLowerCase();
-                        if (cId === normId || cCh === normId || (workerKey && (cId === workerKey || cCh === workerKey))) return true;
-                        if ((normId === '892' || normId.includes('ten3') || normId === 'sten3' || workerKey === 'sten3') && (cId === 'sten3' || cNm.includes('sports 3') || cNm.includes('ten 3'))) return true;
-                        if ((normId === '891' || normId.includes('ten2') || normId === 'sten2' || workerKey === 'sten2') && (cId === 'sten2' || cNm.includes('sports 2') || cNm.includes('ten 2'))) return true;
-                        if ((normId === '162' || normId.includes('ten1') || normId === 'sten1' || workerKey === 'sten1') && (cId === 'sten1' || cNm.includes('sports 1') || cNm.includes('ten 1'))) return true;
-                        if ((normId === '3514' || normId.includes('ten4') || normId === 'stent' || workerKey === 'stent') && (cId === 'stent' || cNm.includes('sports 4') || cNm.includes('ten 4') || cNm.includes('tamil'))) return true;
-                        if ((normId === '1773' || normId === 'stentu' || workerKey === 'stentu') && (cId === 'stentu' || (cNm.includes('telugu') && cNm.includes('sony')))) return true;
-                        if (workerKey === 'ss1tel' && (cId === 'tu1hd' || cId === 'te1hd' || cId === '3278' || cId === 'tu1sd' || (cNm.includes('star') && cNm.includes('telugu') && !cNm.includes(' 2 ')))) return true;
-                        if (workerKey === 'ss2tel' && (cId === 'tu2hd' || cId === 'te2hd' || cId === '3274' || cId === 'tu2sd' || (cNm.includes('star') && cNm.includes('telugu') && (cNm.includes(' 2 ') || cNm.includes('2 telugu'))))) return true;
-                        if ((normId === '155' || normId.includes('ten5') || normId === 'sten5' || workerKey === 'sten5') && (cId === 'sten5' || cNm.includes('sports 5') || cNm.includes('ten 5'))) return true;
-                        if ((normId.includes('hindi') || normId === 'h1hd' || workerKey === 'ss1h') && (cId === 'h1hd' || cNm.includes('hindi'))) return true;
-                        if ((normId.includes('eng') || normId === 'e1hd' || workerKey === 'ss1') && (cId === 'e1hd' || (cNm.includes('sports 1') && !cNm.includes('hindi')))) return true;
-                        if ((normId === 'st1hd' || normId === 'se1hd' || normId === 'select1' || normId === 'ssselect1' || normId === '460' || workerKey === 'select1' || workerKey === 'ssselect1') && (cId === 'st1hd' || (cNm.includes('select') && (cNm.includes('1') || cNm.includes('one')) && cNm.includes('hd')))) return true;
-                        if ((normId === 'st2hd' || normId === 'se2hd' || normId === 'select2' || normId === 'ssselect2' || normId === '461' || workerKey === 'select2' || workerKey === 'ssselect2') && (cId === 'st2hd' || (cNm.includes('select') && (cNm.includes('2') || cNm.includes('two')) && cNm.includes('hd')))) return true;
-                        return false;
-                    });
-                    if (found && found.cookie && isCookieValid(found.cookie, found.cookie_expire)) {
-                        return found.cookie.trim();
-                    }
-                }
-            } catch(e) {}
-
             // 2. Live Jio M3U Real-time Token Sync (Direct from sportlink-playlist zio.m3u)
             try {
-                var rZio = await fetch('https://sportlink-playlist.pages.dev/zio.m3u', { cache: 'no-store' });
+                var rZio = await fetchWithTimeout('https://sportlink-playlist.pages.dev/zio.m3u', 2500);
                 if (rZio.ok) {
                     var tZio = await rZio.text();
                     var listZio = parseM3uChannels(tZio);
@@ -605,35 +630,13 @@
                 }
             } catch(e) {}
 
-            // 2. High-Performance Worker API (Validate freshness before returning)
+            // 3. Worker Fallback APIs (Validate freshness before returning)
             if (workerKey) {
                 try {
-                    var r1 = await fetch('https://rough-snowflake-13bc.himanshuvalverde.workers.dev/?id=' + encodeURIComponent(workerKey) + '&_=' + Date.now(), {
-                        cache: 'no-store'
-                    });
+                    var r1 = await fetchWithTimeout('https://rough-snowflake-13bc.himanshuvalverde.workers.dev/?id=' + encodeURIComponent(workerKey) + '&_=' + Date.now(), 2000);
                     if (r1.ok) {
                         var d1 = await r1.json();
                         if (d1 && d1.cookie && isCookieValid(d1.cookie)) return d1.cookie.trim();
-                    }
-                } catch(e) {}
-            }
-
-            // 3. Allrounder Fallback APIs (Validate freshness before returning)
-            if (workerKey === 'ss1h' || normId.indexOf('hindi') !== -1 || normId === 'h1hd') {
-                try {
-                    var r2 = await fetch('https://allrounder2-0.pages.dev/api/Hindi.json?_=' + Date.now(), { cache: 'no-store' });
-                    if (r2.ok) {
-                        var d2 = await r2.json();
-                        if (d2 && d2.cookie && isCookieValid(d2.cookie)) return d2.cookie.trim();
-                    }
-                } catch(e) {}
-            }
-            if (workerKey === 'ss1' || normId.indexOf('eng') !== -1 || normId === 'e1hd') {
-                try {
-                    var r3 = await fetch('https://allrounder2-0.pages.dev/api/sony-3.json?_=' + Date.now(), { cache: 'no-store' });
-                    if (r3.ok) {
-                        var d3 = await r3.json();
-                        if (d3 && d3.cookie && isCookieValid(d3.cookie)) return d3.cookie.trim();
                     }
                 } catch(e) {}
             }
@@ -766,26 +769,10 @@
             var idStr = String(id).trim().toLowerCase();
             var mappedId = (ID_MAP[idStr] || idStr).toLowerCase();
 
-            // High-reliability feed for Sony Ten 2 HD (uses active Ten2_HD_MOB with matching KID 91FCE77F)
-            if (idStr === '891' || idStr === 'sten2' || idStr === 'ten2' || idStr === 'ten2hd' || idStr === 'sony2' || idStr === 't2hd' || mappedId === 'sten2') {
-                return {
-                    id: idStr,
-                    name: 'Sony Sports Ten 2 HD',
-                    stream_url: 'https://jiotvmblive.cdn.jio.com/bpk-tv/Ten2_HD_MOB/WDVLive/index.mpd',
-                    key_id: '91fce77f2f8056f084ed961c7ebe86ed',
-                    key: '8214bd5eb6c21444e8ea644824affd79',
-                    clearKeys: {
-                        '91fce77f2f8056f084ed961c7ebe86ed': '8214bd5eb6c21444e8ea644824affd79',
-                        'bc3eb526f6125a33a8f44658daeb03f5': '511554c790f7bd575bd0aa1e9c17f34c'
-                    },
-                    cookie: '__hdnea__=st=1794758416~exp=1794844816~acl=/*~hmac=3e89d09bd5484305e7c6d85f1a92c7ee23c92ba8e514b052fe3c2f1484ed3b65',
-                    cookie_expire: 1794844816
-                };
-            }
-
             // Real-time CTV Provider Feed for Sony Ten 1-5, Star 1 HD, Star 1 Hindi HD
             var ctvLookup = {
                 '162': 'T1HD', 'sten1': 'T1HD', 'ten1': 'T1HD', 'ten1hd': 'T1HD', 'sony1': 'T1HD', 't1hd': 'T1HD',
+                '891': 'T2HD', 'sten2': 'T2HD', 'ten2': 'T2HD', 'ten2hd': 'T2HD', 'sony2': 'T2HD', 't2hd': 'T2HD',
                 '892': 'T3HD', 'sten3': 'T3HD', 'ten3': 'T3HD', 'ten3hd': 'T3HD', 'sony3': 'T3HD', 't3hd': 'T3HD',
                 '3514': 'T4TAMIL', '3397': 'T4TAMIL', 'stent': 'T4TAMIL', 'ten4': 'T4TAMIL', 'ten4hd': 'T4TAMIL', 's4tamil': 'T4TAMIL', 't4tamil': 'T4TAMIL',
                 '1773': 'T4TELUGU', '3398': 'T4TELUGU', 'stentu': 'T4TELUGU', 'ten4telugu': 'T4TELUGU', 's4telugu': 'T4TELUGU', 't4telugu': 'T4TELUGU',
@@ -796,7 +783,7 @@
             var targetCtv = ctvLookup[idStr] || ctvLookup[mappedId];
             if (targetCtv) {
                 try {
-                    var rCtv = await fetch('https://ctvlive.pages.dev/n?id=' + targetCtv + '&_=' + Date.now(), { cache: 'no-store' });
+                    var rCtv = await fetchWithTimeout('https://ctvlive.pages.dev/n?id=' + targetCtv + '&_=' + Date.now(), 2500);
                     if (rCtv.ok) {
                         var htmlCtv = await rCtv.text();
                         var matchCtv = htmlCtv.match(/const CHANNELS\s*=\s*(\{[\s\S]*?\});\s*(?:let|const|var|function)/);
@@ -828,20 +815,23 @@
                 } catch(e) {}
             }
 
-            // Dynamic auto-updater check for live feeds (F1, SAFF, TNT, beIN, etc.)
-            try {
-                var dynamicLive = await fetchLiveFeed(idStr) || await fetchLiveFeed(mappedId);
-                if (dynamicLive && dynamicLive.stream_url) {
-                    return dynamicLive;
-                }
-            } catch(e) {}
+            // Dynamic auto-updater check for non-Star/Sony live feeds (F1, SAFF, TNT, beIN, etc.)
+            var isStarOrSony = Boolean(ID_MAP[idStr] && idStr !== 'npl' && idStr !== 'npl1');
+            if (!isStarOrSony) {
+                try {
+                    var dynamicLive = await fetchLiveFeed(idStr) || await fetchLiveFeed(mappedId);
+                    if (dynamicLive && dynamicLive.stream_url) {
+                        return dynamicLive;
+                    }
+                } catch(e) {}
+            }
             var isSony = /sten|ten[1-5]|sony[1-5]|891|892|3514|1773|155|162|stent|stentu/i.test(idStr) || /sten|stent/i.test(mappedId);
 
-            // Prioritize reliable CORS-enabled live broadcast feeds: sports.json, SonuJSON, zio.m3u
+            // Prioritize live CORS-enabled Allrounder APIs first, then local sports.json & zio.m3u
             var endpoints = [
+                'https://allrounder2-0.pages.dev/api/sports.json?_=' + Date.now(),
+                'https://allrounder3-0.pages.dev/api/sports.json?_=' + Date.now(),
                 'data/sports.json',
-                'https://sonujson-v7.pages.dev/Data/sports.json',
-                'https://sonujson-v5.pages.dev/Data/sports.json',
                 'https://sportlink-playlist.pages.dev/zio.m3u',
                 'data/sony_m3u8.json'
             ];
@@ -910,18 +900,21 @@
                             var cookie = target.cookie || '';
                             var expire = target.cookie_expire || 0;
                             var clearKeys = {};
-                            if (Array.isArray(target.sonuxs)) {
-                                target.sonuxs.forEach(function(pair) {
+                            function addKeyPairs(pairs) {
+                                if (!Array.isArray(pairs)) return;
+                                pairs.forEach(function(pair) {
                                     var parts = String(pair).split(':');
                                     if (parts.length === 2 && parts[0].trim() && parts[1].trim()) {
                                         clearKeys[parts[0].trim().toLowerCase()] = parts[1].trim().toLowerCase();
                                     }
                                 });
                             }
+                            addKeyPairs(target.sonuxs);
+                            addKeyPairs(target.key);
                             var kid = target.key_id || target.keyId || target.kid || '';
-                            var key = target.key || '';
+                            var key = (!Array.isArray(target.key) && target.key) ? String(target.key) : '';
                             if (kid && key) {
-                                clearKeys[String(kid).trim().toLowerCase()] = String(key).trim().toLowerCase();
+                                clearKeys[String(kid).trim().toLowerCase()] = key.trim().toLowerCase();
                             }
                             var clearKeyIds = Object.keys(clearKeys);
                             if (!key && clearKeyIds.length > 0) {
@@ -1200,7 +1193,7 @@
         };
 
         async function getFreshSonyM3uUrl(m3uKey) {
-            var proxyBase = 'https://asp1.lovable.app/api/proxy?u=';
+            var proxyBase = 'https://aryan-sony.pages.dev/api/proxy?url=';
             function isExpired(u) {
                 var m = String(u || '').match(/exp=(\d+)/i);
                 if (!m) return true;

@@ -4,7 +4,9 @@ const fs = require('fs');
 const path = require('path');
 
 const SPORTS_SOURCES = [
-    'https://sportlink-playlist.pages.dev/zio.m3u'
+    'https://sportlink-playlist.pages.dev/zio.m3u',
+    'https://allrounder2-0.pages.dev/api/sports.json',
+    'https://allrounder3-0.pages.dev/api/sports.json'
 ];
 
 const WILLOW_SOURCES = [
@@ -66,13 +68,13 @@ const JIO_MAP = {
     '1123': ['ST1SD', 'SE1', '1123'],
     '461':  ['ST2HD', 'SE2HD', 'select2', 'ssselect2', '461', 'starselect2'],
     '1114': ['ST2SD', 'SE2', '1114'],
-    '3277': ['T1HD', 'star1tamil', 'ss1tam', '3277'],
-    '1124': ['T1SD', '1124'],
+    '3277': ['T1HD', 'TL1HD', 'tl1hd', 'star1tamil', 'ss1tam', '3277'],
+    '1124': ['T1SD', 'TL1SD', 'tl1sd', '1124'],
     '3278': ['TE1HD', 'star1telugu', 'ss1tel', '3278', 'TU1HD', 'tu1hd'],
     '1651': ['TE1SD', '1651', 'TU1SD', 'tu1sd'],
     '1650': ['KA1SD', 'star1kannada', 'ss1kan', '1650'],
     '1122': ['KA2SD', 'star2kannada', 'ss2kan', '1122'],
-    '3273': ['S2HD', 'star2tamil', 'ss2tam', '3273'],
+    '3273': ['S2HD', 'TL2HD', 'tl2hd', 'star2tamil', 'ss2tam', '3273'],
     '3274': ['TE2HD', 'star2telugu', 'ss2tel', '3274', 'TU2HD', 'tu2hd'],
     '2852': ['TE2SD', '2852', 'TU2SD', 'tu2sd'],
 
@@ -425,67 +427,119 @@ async function syncSports() {
                 const nowSec = Math.floor(Date.now() / 1000);
                 const cookieCache = {};
                 let refreshedCookiesCount = 0;
-                // Sync fresh tokens from sonujson (Star Sports Select 1/2 HD & SD, etc.)
-                try {
-                    console.log('Fetching live backup sports tokens from https://sonujson-v7.pages.dev/Data/sports.json ...');
-                    let sonuRaw = '';
+                // Sync fresh tokens from Allrounder & SonuJSON (Star Sports, Sony Ten 1-5, Select 1/2, etc.)
+                const tokenFeeds = [
+                    'https://allrounder2-0.pages.dev/api/sports.json',
+                    'https://allrounder3-0.pages.dev/api/sports.json',
+                    'https://sonujson-v7.pages.dev/Data/sports.json',
+                    'https://sonujson-v5.pages.dev/Data/sports.json'
+                ];
+                for (const feedUrl of tokenFeeds) {
                     try {
-                        sonuRaw = await fetchEndpoint('https://sonujson-v7.pages.dev/Data/sports.json');
-                    } catch(e) {
-                        sonuRaw = await fetchEndpoint('https://sonujson-v5.pages.dev/Data/sports.json');
-                    }
-                    const sonuParsed = JSON.parse(sonuRaw);
-                    const sonuChannels = sonuParsed.channels || [];
-                    const sonuMap = new Map();
-                    sonuChannels.forEach(c => {
-                        const lowId = (c.id || '').toLowerCase();
-                        if (lowId) sonuMap.set(lowId, c);
-                        if (c.channel_id) sonuMap.set(String(c.channel_id).toLowerCase(), c);
-                        if (lowId === 'st1hd') {
-                            sonuMap.set('se1hd', c);
-                            sonuMap.set('select1', c);
-                            sonuMap.set('ssselect1', c);
-                            sonuMap.set('460', c);
-                        } else if (lowId === 'st2hd') {
-                            sonuMap.set('se2hd', c);
-                            sonuMap.set('select2', c);
-                            sonuMap.set('ssselect2', c);
-                            sonuMap.set('461', c);
-                        }
-                    });
+                        console.log(`Fetching live sports tokens from ${feedUrl} ...`);
+                        const feedRaw = await fetchEndpoint(feedUrl);
+                        const feedParsed = JSON.parse(feedRaw);
+                        const feedChannels = (feedParsed && (feedParsed.channels || feedParsed.data)) || (Array.isArray(feedParsed) ? feedParsed : []);
+                        if (!Array.isArray(feedChannels) || feedChannels.length === 0) continue;
 
-                    for (const ch of channels) {
-                        const aliases = ch.aliases || (ch.channel_id && JIO_MAP[ch.channel_id]) || [ch.id || '', ch.channel_id || ''];
-                        let match = null;
-                        for (const a of aliases) {
-                            if (a && sonuMap.has(String(a).toLowerCase())) {
-                                match = sonuMap.get(String(a).toLowerCase());
-                                break;
+                        const tokenMap = new Map();
+                        feedChannels.forEach(c => {
+                            const lowId = String(c.id || '').toLowerCase();
+                            if (lowId) tokenMap.set(lowId, c);
+                            if (c.channel_id) tokenMap.set(String(c.channel_id).toLowerCase(), c);
+                            if (lowId === 'st1hd') {
+                                ['se1hd', 'select1', 'ssselect1', '460'].forEach(k => tokenMap.set(k, c));
+                            } else if (lowId === 'st2hd') {
+                                ['se2hd', 'select2', 'ssselect2', '461'].forEach(k => tokenMap.set(k, c));
+                            } else if (lowId === 'tl1hd') {
+                                ['t1hd', 'ss1tam', '3277'].forEach(k => tokenMap.set(k, c));
+                            } else if (lowId === 'tl2hd') {
+                                ['s2hd', 'ss2tam', '3273'].forEach(k => tokenMap.set(k, c));
+                            } else if (lowId === 'tu1hd') {
+                                ['te1hd', 'ss1tel', '3278'].forEach(k => tokenMap.set(k, c));
+                            } else if (lowId === 'tu2hd') {
+                                ['te2hd', 'ss2tel', '3274'].forEach(k => tokenMap.set(k, c));
+                            }
+                        });
+
+                        for (const ch of channels) {
+                            const aliases = ch.aliases || (ch.channel_id && JIO_MAP[ch.channel_id]) || [ch.id || '', ch.channel_id || ''];
+                            let match = null;
+                            for (const a of aliases) {
+                                if (a && tokenMap.has(String(a).toLowerCase())) {
+                                    match = tokenMap.get(String(a).toLowerCase());
+                                    break;
+                                }
+                            }
+                            if (match) {
+                                let mExp = match.cookie_expire || 0;
+                                if (!mExp && match.cookie) {
+                                    const expM = String(match.cookie).match(/exp=(\d+)/);
+                                    if (expM) mExp = parseInt(expM[1], 10);
+                                }
+                                const isFreshCookie = Boolean(match.cookie && mExp > (nowSec + 60));
+                                if (isFreshCookie && (!ch.cookie_expire || mExp >= ch.cookie_expire)) {
+                                    ch.cookie = String(match.cookie).trim();
+                                    ch.cookie_expire = mExp;
+                                    refreshedCookiesCount++;
+                                }
+                                if (match.stream_url) {
+                                    ch.stream_url = match.stream_url.replace('.com//', '.com/');
+                                }
+                                if (Array.isArray(match.sonuxs) && match.sonuxs.length > 0) {
+                                    ch.sonuxs = match.sonuxs;
+                                } else if (Array.isArray(match.key) && match.key.length > 0) {
+                                    ch.sonuxs = match.key.map(p => String(p).trim().toLowerCase());
+                                    const firstPair = String(ch.sonuxs[0] || '').split(':');
+                                    if (firstPair.length === 2) {
+                                        ch.key_id = firstPair[0].trim();
+                                        ch.key = firstPair[1].trim();
+                                    }
+                                } else if (match.key_id && match.key && !Array.isArray(match.key)) {
+                                    ch.key_id = String(match.key_id).toLowerCase();
+                                    ch.key = String(match.key).toLowerCase();
+                                    ch.sonuxs = [`${ch.key_id}:${ch.key}`];
+                                }
+                                if (match.key_id) ch.key_id = String(match.key_id).toLowerCase();
+                                if (match.key && !Array.isArray(match.key)) ch.key = String(match.key).toLowerCase();
                             }
                         }
-                        if (match) {
-                            const isFreshCookie = match.cookie && match.cookie_expire && match.cookie_expire > nowSec;
-                            if (isFreshCookie && (!ch.cookie_expire || match.cookie_expire >= ch.cookie_expire)) {
-                                ch.cookie = match.cookie;
-                                ch.cookie_expire = match.cookie_expire;
-                                refreshedCookiesCount++;
+
+                        // Ensure any missing canonical channels (e.g. SSK) from tokenFeeds are included
+                        for (const fc of feedChannels) {
+                            const fId = String(fc.id || '').toLowerCase();
+                            if (!fId) continue;
+                            const exists = channels.some(c => {
+                                const cId = String(c.id || '').toLowerCase();
+                                const cCh = String(c.channel_id || '').toLowerCase();
+                                return cId === fId || cCh === fId || (Array.isArray(c.aliases) && c.aliases.some(a => String(a).toLowerCase() === fId));
+                            });
+                            if (!exists && fc.stream_url) {
+                                let mExp = fc.cookie_expire || 0;
+                                if (!mExp && fc.cookie) {
+                                    const expM = String(fc.cookie).match(/exp=(\d+)/);
+                                    if (expM) mExp = parseInt(expM[1], 10);
+                                }
+                                const sonuxs = Array.isArray(fc.sonuxs) ? fc.sonuxs : (Array.isArray(fc.key) ? fc.key.map(p => String(p).trim().toLowerCase()) : []);
+                                const firstPair = String(sonuxs[0] || '').split(':');
+                                channels.push({
+                                    id: fc.id,
+                                    channel_id: fc.channel_id || fc.id,
+                                    name: fc.name || fc.id,
+                                    logo: fc.logo || '',
+                                    stream_url: fc.stream_url,
+                                    cookie: fc.cookie || '',
+                                    cookie_expire: mExp,
+                                    key_id: fc.key_id || (firstPair[0] || ''),
+                                    key: (!Array.isArray(fc.key) && fc.key) ? fc.key : (firstPair[1] || ''),
+                                    sonuxs: sonuxs,
+                                    aliases: [fc.id, fId]
+                                });
                             }
-                            if (match.stream_url) {
-                                ch.stream_url = match.stream_url.replace('.com//', '.com/');
-                            }
-                            if (match.sonuxs && match.sonuxs.length > 0) {
-                                ch.sonuxs = match.sonuxs;
-                            } else if (match.key_id && match.key) {
-                                ch.key_id = match.key_id.toLowerCase();
-                                ch.key = match.key.toLowerCase();
-                                ch.sonuxs = [`${ch.key_id}:${ch.key}`];
-                            }
-                            if (match.key_id) ch.key_id = match.key_id.toLowerCase();
-                            if (match.key) ch.key = match.key.toLowerCase();
                         }
+                    } catch (e) {
+                        console.log(`Note: live token merge skipped for ${feedUrl}:`, e.message);
                     }
-                } catch(e) {
-                    console.log('Note: sonujson live token merge skipped:', e.message);
                 }
 
                 // Sync fresh tokens from ctvlive (Sony Ten 1-5, Star 1 HD, Star 1 Hindi HD)
@@ -1001,7 +1055,7 @@ async function syncSonyM3U8() {
                                 id: id,
                                 name: rawName || (nameMatch ? nameMatch[1] : id),
                                 raw_url: streamUrl,
-                                proxied_url: 'https://asp1.lovable.app/api/proxy?u=' + encodeURIComponent(streamUrl),
+                                proxied_url: 'https://aryan-sony.pages.dev/api/proxy?url=' + encodeURIComponent(streamUrl),
                                 backup_proxied_url: 'https://stream-through-spark.lovable.app/api/proxy?u=' + encodeURIComponent(streamUrl)
                             });
                         }
@@ -1017,7 +1071,7 @@ async function syncSonyM3U8() {
                         id: def.id,
                         name: def.name,
                         raw_url: fullUrl,
-                        proxied_url: 'https://asp1.lovable.app/api/proxy?u=' + encodeURIComponent(fullUrl),
+                        proxied_url: 'https://aryan-sony.pages.dev/api/proxy?url=' + encodeURIComponent(fullUrl),
                         backup_proxied_url: 'https://stream-through-spark.lovable.app/api/proxy?u=' + encodeURIComponent(fullUrl)
                     });
                 }
