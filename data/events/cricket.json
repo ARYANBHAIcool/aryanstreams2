@@ -1,58 +1,13 @@
 {
-  "last_updated": "12/27/2026, 1:11:41 AM IST",
+  "last_updated": "12/27/2026, 4:54:55 AM IST",
   "source": "AryanStreams Official Feed",
   "events": [
-    {
-      "id": "3290",
-      "title": "South Africa Women vs India Women",
-      "slug": "South-Africa-Women-vs-India-Women",
-      "cat": "Cricket",
-      "status": "live",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "One Day International, Women",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
-        "teamA": "South Africa Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
-        "teamB": "India Women",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
-        "startTimeIST": "2026-12-26 21:30:59 IST",
-        "endTimeIST": "2026-12-27 01:30:05 IST"
-      },
-      "dashStreams": [
-        {
-          "title": "WILLOW - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd",
-          "key": "6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630"
-        },
-        {
-          "title": "WILLOW - ALT",
-          "type": "dash",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd",
-          "key": "6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630"
-        },
-        {
-          "title": "HOTSTAR HIN - IN",
-          "type": "hls",
-          "url": "https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026/master_ap.m3u8?hdnea=exp=1798384961~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026~ttl=86400~type=free~data=ip=SatED4h4fCm5yikVzUz7Ih-userid=4UdYZZLiD9CgDmkUFosHNCZwhSmX79vV7iTKiIr8pFQP-did=vYVmpTyKevW-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=d94d2de84ea6886e72833fbdd34cbcd66e3aeb68fcb71cb2910051a106cc9050",
-          "key": ""
-        },
-        {
-          "title": "HOTSTAR ENG - IN",
-          "type": "hls",
-          "url": "https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026/master_ap.m3u8?hdnea=exp=1798384893~acl=/hls/live/2123181/inallow-indvssa-2026/eng/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026~ttl=86400~type=free~data=ip=7kRmOrhnKFI3xMJ7ld28zH-userid=4UdYZZLiD9CgDmkUFosHNCZwhSmX79vV7iTKiIr8pFQP-did=vYVmpTyKevW-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=11cfeb0722398df1491e4b5a771c8705f46194722beafabe10212a14a1aacb49",
-          "key": ""
-        }
-      ]
-    },
     {
       "id": "3116",
       "title": "Australia vs New Zealand",
       "slug": "Australia-vs-New-Zealand",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Cricket",
         "category": "Cricket",
@@ -304,139 +259,7 @@
       ]
     },
     {
-      "id": "monir-7",
-      "title": "Central Hinds vs Wellington Blaze",
-      "slug": "central-hinds-vs-wellington-blaze",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Women's Super Smash",
-        "category": "Cricket",
-        "teamA": "Central Hinds",
-        "teamB": "Wellington Blaze",
-        "startTimeIST": "2026-12-27 05:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-10",
-      "title": "Auckland Hearts vs Northern Brave Women",
-      "slug": "auckland-hearts-vs-northern-brave-women",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Women's Super Smash",
-        "category": "Cricket",
-        "teamA": "Auckland Hearts",
-        "teamB": "Northern Brave Women",
-        "startTimeIST": "2026-12-27 05:30:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-11",
-      "title": "Otago Sparks vs Canterbury Magicians",
-      "slug": "otago-sparks-vs-canterbury-magicians",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Women's Super Smash",
-        "category": "Cricket",
-        "teamA": "Otago Sparks",
-        "teamB": "Canterbury Magicians",
-        "startTimeIST": "2026-12-27 05:30:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-25",
-      "title": "Central Stags vs Wellington Firebirds",
-      "slug": "central-stags-vs-wellington-firebirds",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Super Smash",
-        "category": "Cricket",
-        "teamA": "Central Stags",
-        "teamB": "Wellington Firebirds",
-        "startTimeIST": "2026-12-27 08:45:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-29",
-      "title": "Auckland Aces vs Northern Districts",
-      "slug": "auckland-aces-vs-northern-districts",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Super Smash",
-        "category": "Cricket",
-        "teamA": "Auckland Aces",
-        "teamB": "Northern Districts",
-        "startTimeIST": "2026-12-27 09:15:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-30",
-      "title": "Otago Volts vs Canterbury",
-      "slug": "otago-volts-vs-canterbury",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Super Smash",
-        "category": "Cricket",
-        "teamA": "Otago Volts",
-        "teamB": "Canterbury",
-        "startTimeIST": "2026-12-27 09:20:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-43",
+      "id": "monir-36",
       "title": "D3 Trophy T20 vs D3 Trophy T20",
       "slug": "d3-trophy-t20-vs-d3-trophy-t20",
       "cat": "Cricket",
@@ -476,7 +299,7 @@
       ]
     },
     {
-      "id": "monir-51",
+      "id": "monir-44",
       "title": "Akcel United Kabul vs Kandahar Warriors",
       "slug": "akcel-united-kabul-vs-kandahar-warriors",
       "cat": "Cricket",
@@ -498,7 +321,7 @@
       ]
     },
     {
-      "id": "monir-52",
+      "id": "monir-45",
       "title": "Royal Challengers Bengaluru vs Mumbai Indians",
       "slug": "royal-challengers-bengaluru-vs-mumbai-indians",
       "cat": "Cricket",
@@ -520,7 +343,7 @@
       ]
     },
     {
-      "id": "monir-53",
+      "id": "monir-46",
       "title": "Delhi Capitals vs Royal Challengers Bengaluru",
       "slug": "delhi-capitals-vs-royal-challengers-bengaluru",
       "cat": "Cricket",
@@ -542,7 +365,7 @@
       ]
     },
     {
-      "id": "monir-56",
+      "id": "monir-49",
       "title": "Sunrisers Eastern Cape vs Pretoria Capitals",
       "slug": "sunrisers-eastern-cape-vs-pretoria-capitals",
       "cat": "Cricket",
@@ -564,7 +387,7 @@
       ]
     },
     {
-      "id": "monir-65",
+      "id": "monir-58",
       "title": "Sri Lanka Women vs Australia Women",
       "slug": "sri-lanka-women-vs-australia-women",
       "cat": "Cricket",
@@ -586,7 +409,7 @@
       ]
     },
     {
-      "id": "monir-69",
+      "id": "monir-62",
       "title": "Sydney Sixers vs Brisbane Heat",
       "slug": "sydney-sixers-vs-brisbane-heat",
       "cat": "Cricket",
@@ -648,6 +471,21 @@
           "key": ""
         }
       ]
+    },
+    {
+      "id": "amzn1.dv.gti.1a2b0461-d222-4ec5-a89b-a3717efc421f",
+      "title": "India Women tour of South Africa 2026 - 1st T20I - South Africa Women vs India Women",
+      "slug": "india-women-tour-of-south-africa-2026-1st-t20i-south-africa-women-vs-india-women",
+      "cat": "Live Events",
+      "status": "live",
+      "event": {
+        "name": "India Women tour of South Africa 2026 - 1st T20I - South Africa Women vs India Women",
+        "category": "Cricket",
+        "teamA": "Team A",
+        "teamB": "Team B",
+        "startTimeIST": ""
+      },
+      "dashStreams": []
     },
     {
       "id": "amzn1.dv.gti.65e97f80-be33-42a4-ab18-5a355f708e00",
