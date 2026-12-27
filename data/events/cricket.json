@@ -1,121 +1,13 @@
 {
-  "last_updated": "12/27/2026, 3:22:06 PM IST",
+  "last_updated": "12/27/2026, 10:18:52 PM IST",
   "source": "AryanStreams Official Feed",
   "events": [
-    {
-      "id": "3224",
-      "title": "South Africa vs England",
-      "slug": "South-Africa-vs-England",
-      "cat": "Cricket",
-      "status": "live",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Basil D'Oliveira Trophy",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
-        "teamA": "South Africa",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
-        "teamB": "England",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
-        "startTimeIST": "2026-12-27 13:30:18 IST",
-        "endTimeIST": "2026-12-27 21:30:23 IST"
-      },
-      "dashStreams": [
-        {
-          "title": "WILLOW - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd",
-          "key": "8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7"
-        },
-        {
-          "title": "WILLOW - ALT",
-          "type": "dash",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd",
-          "key": "8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7"
-        },
-        {
-          "title": "FANCODE - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-        },
-        {
-          "title": "A SPORTS HD",
-          "type": "hls",
-          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "key": ""
-        },
-        {
-          "title": "TAPMAD - AQ",
-          "type": "hls",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "3319",
-      "title": "Sydney Thunder vs Melbourne Renegades",
-      "slug": "Sydney-Thunder-vs-Melbourne-Renegades",
-      "cat": "Cricket",
-      "status": "live",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Big Bash League",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "teamA": "Sydney Thunder",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-        "teamB": "Melbourne Renegades",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187761/image",
-        "startTimeIST": "2026-12-27 13:45:00 IST",
-        "endTimeIST": "2026-12-27 17:45:00 IST"
-      },
-      "dashStreams": [
-        {
-          "title": "WILLOW - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd",
-          "key": "00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0"
-        },
-        {
-          "title": "WILLOW - ALT",
-          "type": "dash",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd",
-          "key": "00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0"
-        },
-        {
-          "title": "TEN SPORTS HD",
-          "type": "hls",
-          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "key": ""
-        },
-        {
-          "title": "PTV SPORTS HD",
-          "type": "hls",
-          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "key": ""
-        },
-        {
-          "title": "EUROSPORT HD",
-          "type": "hls",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-          "key": ""
-        },
-        {
-          "title": "TAPMAD - AQ",
-          "type": "hls",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "key": ""
-        }
-      ]
-    },
     {
       "id": "3125",
       "title": "India vs Sri Lanka",
       "slug": "India-vs-Sri-Lanka",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Cricket",
         "category": "Cricket",
@@ -132,20 +24,20 @@
         {
           "title": "WILLOW - AQ",
           "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd",
-          "key": "dce366b0b7bffab14be4297bda4e8d07:8fbce3270553e25a95bf281de4b5ece5"
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8ozoil2bix/out/v1/0ec10a6ef136493980b8d93d295625e8/cenc.mpd",
+          "key": "df735ecd45f1a56dc8a4e770f31e9f97:b3e5dc1885baae7d2c8da37b060f688d"
         },
         {
           "title": "WILLOW - ALT",
           "type": "dash",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd",
-          "key": "dce366b0b7bffab14be4297bda4e8d07:8fbce3270553e25a95bf281de4b5ece5"
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8ozoil2bix/out/v1/0ec10a6ef136493980b8d93d295625e8/cenc.mpd",
+          "key": "df735ecd45f1a56dc8a4e770f31e9f97:b3e5dc1885baae7d2c8da37b060f688d"
         },
         {
           "title": "TNT SPORTS - AQ",
           "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
         },
         {
           "title": "TAPMAD - AQ",
@@ -156,7 +48,7 @@
         {
           "title": "HOTSTAR HIN - IN",
           "type": "dash",
-          "url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?",
+          "url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd",
           "key": "b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774"
         },
         {
@@ -184,26 +76,6 @@
           "key": "eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065"
         }
       ]
-    },
-    {
-      "id": "3314",
-      "title": "Afghanistan Premier League",
-      "slug": "apl-afghanistan-premier-league",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Afghanistan Premier League",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
-        "teamA": "APL",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
-        "teamB": "APL",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
-        "startTimeIST": "2026-12-27 21:00:33 IST",
-        "endTimeIST": "2026-12-28 01:30:57 IST"
-      },
-      "dashStreams": []
     },
     {
       "id": "3116",
@@ -296,6 +168,97 @@
       ]
     },
     {
+      "id": "3224",
+      "title": "South Africa vs England",
+      "slug": "South-Africa-vs-England",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Cricket",
+        "category": "Cricket",
+        "type": "Basil D'Oliveira Trophy",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
+        "teamA": "South Africa",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+        "teamB": "England",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
+        "startTimeIST": "2026-12-28 13:30:16 IST",
+        "endTimeIST": "2026-12-28 21:30:20 IST"
+      },
+      "dashStreams": [
+        {
+          "title": "WILLOW - AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd",
+          "key": "8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7"
+        },
+        {
+          "title": "WILLOW - ALT",
+          "type": "dash",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd",
+          "key": "8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7"
+        },
+        {
+          "title": "FANCODE - AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "title": "A SPORTS HD",
+          "type": "hls",
+          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+          "key": ""
+        },
+        {
+          "title": "TAPMAD - AQ",
+          "type": "hls",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "3335",
+      "title": "Brisbane Heat vs Adelaide Strikers",
+      "slug": "Brisbane-Heat-vs-Adelaide-Strikers",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Cricket",
+        "category": "Cricket",
+        "type": "Big Bash League",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "teamA": "Brisbane Heat",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+        "teamB": "Adelaide Strikers",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+        "startTimeIST": "2026-12-28 13:45:00 IST",
+        "endTimeIST": "2026-12-28 17:45:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3336",
+      "title": "Hobart Hurricanes vs Melbourne Stars",
+      "slug": "Hobart-Hurricanes-vs-Melbourne-Stars",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Cricket",
+        "category": "Cricket",
+        "type": "Big Bash League",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "teamA": "Hobart Hurricanes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
+        "teamB": "Melbourne Stars",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187762/image",
+        "startTimeIST": "2026-12-29 13:45:00 IST",
+        "endTimeIST": "2026-12-29 17:45:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
       "id": "3324",
       "title": "South Africa Women vs India Women",
       "slug": "South-Africa-Women-vs-India-Women",
@@ -316,7 +279,27 @@
       "dashStreams": []
     },
     {
-      "id": "monir-59",
+      "id": "3314",
+      "title": "Afghanistan Premier League",
+      "slug": "apl-afghanistan-premier-league",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Cricket",
+        "category": "Cricket",
+        "type": "Afghanistan Premier League",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
+        "teamA": "APL",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
+        "teamB": "APL",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
+        "startTimeIST": "2027-01-07 21:00:58 IST",
+        "endTimeIST": "2027-01-08 01:30:04 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "monir-46",
       "title": "D3 Trophy T20 vs D3 Trophy T20",
       "slug": "d3-trophy-t20-vs-d3-trophy-t20",
       "cat": "Cricket",
@@ -356,7 +339,7 @@
       ]
     },
     {
-      "id": "monir-69",
+      "id": "monir-57",
       "title": "Akcel United Kabul vs Kandahar Warriors",
       "slug": "akcel-united-kabul-vs-kandahar-warriors",
       "cat": "Cricket",
@@ -378,7 +361,7 @@
       ]
     },
     {
-      "id": "monir-70",
+      "id": "monir-58",
       "title": "Royal Challengers Bengaluru vs Mumbai Indians",
       "slug": "royal-challengers-bengaluru-vs-mumbai-indians",
       "cat": "Cricket",
@@ -400,7 +383,7 @@
       ]
     },
     {
-      "id": "monir-71",
+      "id": "monir-59",
       "title": "Delhi Capitals vs Royal Challengers Bengaluru",
       "slug": "delhi-capitals-vs-royal-challengers-bengaluru",
       "cat": "Cricket",
@@ -422,7 +405,7 @@
       ]
     },
     {
-      "id": "monir-74",
+      "id": "monir-62",
       "title": "Sunrisers Eastern Cape vs Pretoria Capitals",
       "slug": "sunrisers-eastern-cape-vs-pretoria-capitals",
       "cat": "Cricket",
@@ -444,7 +427,7 @@
       ]
     },
     {
-      "id": "monir-83",
+      "id": "monir-71",
       "title": "Sri Lanka Women vs Australia Women",
       "slug": "sri-lanka-women-vs-australia-women",
       "cat": "Cricket",
@@ -466,13 +449,98 @@
       ]
     },
     {
-      "id": "amzn1.dv.gti.65e97f80-be33-42a4-ab18-5a355f708e00",
-      "title": "Big Bash League 2026-27 - 14th Match - Sydney Thunder vs Melbourne Renegades",
-      "slug": "big-bash-league-2026-27-14th-match-sydney-thunder-vs-melbourne-renegades",
+      "id": "monir-76",
+      "title": "Sydney Thunder vs Melbourne Renegades",
+      "slug": "sydney-thunder-vs-melbourne-renegades",
+      "cat": "Cricket",
+      "status": "finished",
+      "event": {
+        "name": "Big Bash League",
+        "category": "Cricket",
+        "teamA": "Sydney Thunder",
+        "teamB": "Melbourne Renegades",
+        "startTimeIST": "2026-12-27 02:15:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "WILLOW - AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd",
+          "key": "00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0"
+        },
+        {
+          "title": "WILLOW S2 - AQ",
+          "type": "dash",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd",
+          "key": "00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0"
+        },
+        {
+          "title": "TAPMAD - AQ",
+          "type": "hls",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "key": ""
+        },
+        {
+          "title": "EUROSPORT EN AQ",
+          "type": "hls",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+          "key": ""
+        },
+        {
+          "title": "PTV SPORTS HD",
+          "type": "hls",
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "key": ""
+        },
+        {
+          "title": "TEN SPORTS HD",
+          "type": "hls",
+          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "key": ""
+        },
+        {
+          "title": "SandBrix - HD",
+          "type": "hls",
+          "url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
+          "key": ""
+        },
+        {
+          "title": "FANCODE [IND]",
+          "type": "hls",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251280_english_hls_ad752d62b997409_7ta-di_h264/index.m3u8",
+          "key": ""
+        },
+        {
+          "title": "SD STREAM",
+          "type": "hls",
+          "url": "http://193.47.62.41/hls/FRFRFRa.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "amzn1.dv.gti.67c9b709-4463-4b32-b1df-2c9d87d7896d",
+      "title": "England tour of South Africa 2026-27 - 2nd Test - South Africa vs England",
+      "slug": "england-tour-of-south-africa-2026-27-2nd-test-south-africa-vs-england",
       "cat": "Live Events",
       "status": "live",
       "event": {
-        "name": "Big Bash League 2026-27 - 14th Match - Sydney Thunder vs Melbourne Renegades",
+        "name": "England tour of South Africa 2026-27 - 2nd Test - South Africa vs England",
+        "category": "Cricket",
+        "teamA": "Team A",
+        "teamB": "Team B",
+        "startTimeIST": ""
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "amzn1.dv.gti.f0e108fd-6ddb-47f7-9818-afff964c4aaf",
+      "title": "Big Bash League 2026-27 - 15th Match -Brisbane Heat vs Adelaide Strikers",
+      "slug": "big-bash-league-2026-27-15th-match-brisbane-heat-vs-adelaide-strikers",
+      "cat": "Live Events",
+      "status": "live",
+      "event": {
+        "name": "Big Bash League 2026-27 - 15th Match -Brisbane Heat vs Adelaide Strikers",
         "category": "Cricket",
         "teamA": "Team A",
         "teamB": "Team B",
