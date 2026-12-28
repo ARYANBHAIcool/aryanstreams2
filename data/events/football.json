@@ -1,105 +1,7 @@
 {
-  "last_updated": "12/28/2026, 2:45:46 AM IST",
+  "last_updated": "12/28/2026, 6:51:24 AM IST",
   "source": "AryanStreams Official Feed",
   "events": [
-    {
-      "id": "3312",
-      "title": "Crystal Palace vs Arsenal",
-      "slug": "Crystal-Palace-vs-Arsenal",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "Premier League",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "teamA": "Crystal Palace",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/7/image",
-        "teamB": "Arsenal",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/42/image",
-        "startTimeIST": "2026-12-28 00:30:00 IST",
-        "endTimeIST": "2026-12-28 02:50:00 IST"
-      },
-      "dashStreams": [
-        {
-          "title": "FUBO SPORTS - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
-          "key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
-        },
-        {
-          "title": "NBC SPORTS - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
-          "key": "36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e"
-        },
-        {
-          "title": "FUBO SPORTS - ALT",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
-          "key": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1"
-        },
-        {
-          "title": "SKY SPORT PL - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-          "key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
-        },
-        {
-          "title": "SKY SPORTS EPL",
-          "type": "hls",
-          "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "3331",
-      "title": "Las Vegas Raiders vs Tennessee Titans",
-      "slug": "Las-Vegas-Raiders-vs-Tennessee-Titans",
-      "cat": "American football",
-      "status": "live",
-      "event": {
-        "name": "American football",
-        "category": "American football",
-        "type": "NFL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Las Vegas Raiders",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4390/image",
-        "teamB": "Tennessee Titans",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4431/image",
-        "startTimeIST": "2026-12-28 02:35:00 IST",
-        "endTimeIST": "2026-12-28 05:35:00 IST"
-      },
-      "dashStreams": [
-        {
-          "title": "TSN SPORTS - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-        }
-      ]
-    },
-    {
-      "id": "3332",
-      "title": "Kansas City Chiefs vs San Francisco 49ers",
-      "slug": "Kansas-City-Chiefs-vs-San-Francisco-49ers",
-      "cat": "American football",
-      "status": "upcoming",
-      "event": {
-        "name": "American football",
-        "category": "American football",
-        "type": "NFL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Kansas City Chiefs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4422/image",
-        "teamB": "San Francisco 49ers",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4389/image",
-        "startTimeIST": "2026-12-28 02:55:00 IST",
-        "endTimeIST": "2026-12-28 05:55:00 IST"
-      },
-      "dashStreams": []
-    },
     {
       "id": "3333",
       "title": "Dallas Cowboys vs Jacksonville Jaguars",
@@ -118,7 +20,20 @@
         "startTimeIST": "2026-12-28 06:50:00 IST",
         "endTimeIST": "2026-12-28 09:50:00 IST"
       },
-      "dashStreams": []
+      "dashStreams": [
+        {
+          "title": "TSN SPORTS - AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "title": "SKY TOP EVENT - AQ",
+          "type": "dash",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        }
+      ]
     },
     {
       "id": "3127",
@@ -215,74 +130,1395 @@
     },
     {
       "id": "monir-0",
-      "title": "Miami Dolphins vs Los Angeles Chargers",
-      "slug": "miami-dolphins-vs-los-angeles-chargers",
+      "title": "Las Vegas Raiders vs Tennessee Titans",
+      "slug": "las-vegas-raiders-vs-tennessee-titans",
       "cat": "Football",
       "status": "live",
       "event": {
         "name": "NFL",
         "category": "Football",
-        "teamA": "Miami Dolphins",
-        "teamB": "Los Angeles Chargers",
-        "startTimeIST": "2026-12-28 12:00:00 AM"
+        "teamA": "Las Vegas Raiders",
+        "teamB": "Tennessee Titans",
+        "startTimeIST": "2026-12-28 03:05:00 AM"
       },
       "dashStreams": [
         {
-          "title": "NFL GAMEPASS (Multi-Audio)",
+          "title": "TSN SPORTS FHD",
           "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/okssden9et/out/v1/1fc43acd0e3242428ee20872337dedde/cenc.mpd",
-          "key": "c0ac08d0227af6a4a174dce33f582035:79bf1770e37313bc00e0cc5651c3656e"
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
         },
         {
-          "title": "TSN",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
-          "key": "85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b"
-        },
-        {
-          "title": "NFL GAMEPASS - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k5eutgnvnf/out/v1/14460498fbfa4d3096ae4ad2730c5f39/cenc.mpd",
-          "key": "f39f326349332c7dac504d7fb43cf9aa:b11d359b3f1158e3d4037df7acaffca2"
-        },
-        {
-          "title": "SM IPTV LIVE",
+          "title": "SM IPTV Live",
           "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63489/load-playlist",
+          "url": "https://chatgpt.hereisman.net/playlist/63501/load-playlist?",
           "key": ""
         },
         {
-          "title": "SM IPTV NFL HD",
+          "title": "HD SERVER",
           "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63489/load-playlist-multi?&.m3u8",
+          "url": "https://chatgpt.hereisman.net/playlist/63501/load-playlist",
           "key": ""
         },
         {
-          "title": "SERVER 1 HD [USA]",
+          "title": "HD SERVER 2",
           "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63477/load-playlist-multi?&.m3u8",
-          "key": ""
-        },
-        {
-          "title": "SERVER 2 HD [USA]",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63478/load-playlist-multi?&.m3u8",
-          "key": ""
-        },
-        {
-          "title": "LOW QUALITY",
-          "type": "hls",
-          "url": "http://193.47.62.59/hls/LILILIA.m3u8",
+          "url": "https://pl.playlist6.space/playlist/63501/simplefuturetower92/caxi",
           "key": ""
         }
       ]
     },
     {
       "id": "monir-1",
+      "title": "Kansas City Chiefs vs San Francisco 49ers",
+      "slug": "kansas-city-chiefs-vs-san-francisco-49ers",
+      "cat": "Football",
+      "status": "live",
+      "event": {
+        "name": "NFL",
+        "category": "Football",
+        "teamA": "Kansas City Chiefs",
+        "teamB": "San Francisco 49ers",
+        "startTimeIST": "2026-12-28 03:25:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "CBS STATION FHD",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/t5cdscxxqm/out/v1/ce1f4f7e64bf457da18e7fcb838fe344/cenc.mpd",
+          "key": "a8fbd7b9482628b7443495343cecf5e9:647d8fef205c9cde570029c0ad0c5e48"
+        },
+        {
+          "title": "SM IPTV Live",
+          "type": "hls",
+          "url": "https://chatgpt.hereisman.net/playlist/63504/load-playlist-multi?&.m3u8",
+          "key": ""
+        },
+        {
+          "title": "SERVER 2 HD",
+          "type": "hls",
+          "url": "https://chatgpt.hereisman.net/playlist/63499/load-playlist-multi?&.m3u8",
+          "key": ""
+        },
+        {
+          "title": "LOW QUALITY",
+          "type": "hls",
+          "url": "http://193.47.62.55/hls/KIKIKIAAA.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-2",
+      "title": "St. Louis Blues vs New York Rangers",
+      "slug": "st-louis-blues-vs-new-york-rangers",
+      "cat": "Football",
+      "status": "live",
+      "event": {
+        "name": "NHL",
+        "category": "Football",
+        "teamA": "St. Louis Blues",
+        "teamB": "New York Rangers",
+        "startTimeIST": "2026-12-28 04:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "SPORTCAST - AQ",
+          "type": "hls",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/05a5a492-7458-4574-9e72-34bd05ddbdf8/master.m3u8",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://chatgpt.hereisman.net/playlist/63505/load-playlist",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-3",
+      "title": "Orlando Magic vs Milwaukee Bucks",
+      "slug": "orlando-magic-vs-milwaukee-bucks",
+      "cat": "Football",
+      "status": "live",
+      "event": {
+        "name": "NBA",
+        "category": "Football",
+        "teamA": "Orlando Magic",
+        "teamB": "Milwaukee Bucks",
+        "startTimeIST": "2026-12-28 05:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "SM IPTV Live",
+          "type": "hls",
+          "url": "http://193.47.62.41/hls/ZZZZA.m3u8",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=5c05dbc4c7ea7aa7ab5dfc4d506991d3&wsABSTime=1798439795",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=3c63b26b4ddec485168de01fcff461f4&wsABSTime=1798439788",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-4",
+      "title": "Sacramento Kings vs Utah Jazz",
+      "slug": "sacramento-kings-vs-utah-jazz",
+      "cat": "Football",
+      "status": "live",
+      "event": {
+        "name": "NBA",
+        "category": "Football",
+        "teamA": "Sacramento Kings",
+        "teamB": "Utah Jazz",
+        "startTimeIST": "2026-12-28 05:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "SM IPTV Live",
+          "type": "hls",
+          "url": "http://193.47.62.44/hls/IIIIA.m3u8",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=eb27c685fc563bbb2e7176af7564836c&wsABSTime=1798439816",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-5",
+      "title": "Cleveland Cavaliers vs Washington Wizards",
+      "slug": "cleveland-cavaliers-vs-washington-wizards",
+      "cat": "Football",
+      "status": "live",
+      "event": {
+        "name": "NBA",
+        "category": "Football",
+        "teamA": "Cleveland Cavaliers",
+        "teamB": "Washington Wizards",
+        "startTimeIST": "2026-12-28 05:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "SM IPTV Live",
+          "type": "hls",
+          "url": "http://193.47.62.41/hls/ZZZZ.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-6",
+      "title": "New York Knicks vs Brooklyn Nets",
+      "slug": "new-york-knicks-vs-brooklyn-nets",
+      "cat": "Football",
+      "status": "live",
+      "event": {
+        "name": "NBA",
+        "category": "Football",
+        "teamA": "New York Knicks",
+        "teamB": "Brooklyn Nets",
+        "startTimeIST": "2026-12-28 05:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "SM IPTV Live",
+          "type": "hls",
+          "url": "http://193.47.62.59/hls/SSSS.m3u8",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel25.flv",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-7",
+      "title": "Miami Heat vs Charlotte Hornets",
+      "slug": "miami-heat-vs-charlotte-hornets",
+      "cat": "Football",
+      "status": "live",
+      "event": {
+        "name": "NBA",
+        "category": "Football",
+        "teamA": "Miami Heat",
+        "teamB": "Charlotte Hornets",
+        "startTimeIST": "2026-12-28 05:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "SM IPTV Live",
+          "type": "hls",
+          "url": "http://193.47.62.44/hls/IIII.m3u8",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-8",
+      "title": "Columbus Blue Jackets vs Edmonton Oilers",
+      "slug": "columbus-blue-jackets-vs-edmonton-oilers",
+      "cat": "Football",
+      "status": "live",
+      "event": {
+        "name": "NHL",
+        "category": "Football",
+        "teamA": "Columbus Blue Jackets",
+        "teamB": "Edmonton Oilers",
+        "startTimeIST": "2026-12-28 05:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "PREMIER SPORTS - AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+        },
+        {
+          "title": "SM IPTV Live",
+          "type": "hls",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/564a8072-af9b-479c-995b-8016ed820fc3/master.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-9",
+      "title": "Switzerland U20 vs Norway U20",
+      "slug": "switzerland-u20-vs-norway-u20",
+      "cat": "Football",
+      "status": "live",
+      "event": {
+        "name": "World Junior Ice Hockey Championships",
+        "category": "Football",
+        "teamA": "Switzerland U20",
+        "teamB": "Norway U20",
+        "startTimeIST": "2026-12-28 05:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "TSN SPORTS - AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+        }
+      ]
+    },
+    {
+      "id": "monir-10",
+      "title": "San Antonio Spurs vs Atlanta Hawks",
+      "slug": "san-antonio-spurs-vs-atlanta-hawks",
+      "cat": "Football",
+      "status": "live",
+      "event": {
+        "name": "NBA",
+        "category": "Football",
+        "teamA": "San Antonio Spurs",
+        "teamB": "Atlanta Hawks",
+        "startTimeIST": "2026-12-28 06:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "SM IPTV Live",
+          "type": "hls",
+          "url": "http://193.47.62.41/hls/ZZZZAA.m3u8",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://live1.zelvarmediatransit.com/live/channel48.flv?wsSecret=8554eb1e2a5faef9a71025e87ee6fc72&wsABSTime=1798439823",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-11",
+      "title": "Detroit Pistons vs Portland Trail Blazers",
+      "slug": "detroit-pistons-vs-portland-trail-blazers",
+      "cat": "Football",
+      "status": "live",
+      "event": {
+        "name": "NBA",
+        "category": "Football",
+        "teamA": "Detroit Pistons",
+        "teamB": "Portland Trail Blazers",
+        "startTimeIST": "2026-12-28 06:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "SM IPTV Live",
+          "type": "hls",
+          "url": "http://193.47.62.59/hls/SSSSA.m3u8",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://live1.zelvarmediatransit.com/live/channel47.flv?wsSecret=381499260687b470af39a274bb1f9aa2&wsABSTime=1798439641",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-12",
+      "title": "Montréal Canadiens vs Dallas Stars",
+      "slug": "montr-al-canadiens-vs-dallas-stars",
+      "cat": "Football",
+      "status": "live",
+      "event": {
+        "name": "NHL",
+        "category": "Football",
+        "teamA": "Montréal Canadiens",
+        "teamB": "Dallas Stars",
+        "startTimeIST": "2026-12-28 06:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "SM IPTV Live",
+          "type": "hls",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/6477d0e8-cafb-44e6-abda-26ac3ce9160c/master.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-13",
+      "title": "New York Islanders vs Ottawa Senators",
+      "slug": "new-york-islanders-vs-ottawa-senators",
+      "cat": "Football",
+      "status": "live",
+      "event": {
+        "name": "NHL",
+        "category": "Football",
+        "teamA": "New York Islanders",
+        "teamB": "Ottawa Senators",
+        "startTimeIST": "2026-12-28 06:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "SM IPTV Live",
+          "type": "hls",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/90261c3f-1f40-4d66-8980-75a167525b63/master.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-14",
+      "title": "New Jersey Devils vs Boston Bruins",
+      "slug": "new-jersey-devils-vs-boston-bruins",
+      "cat": "Football",
+      "status": "live",
+      "event": {
+        "name": "NHL",
+        "category": "Football",
+        "teamA": "New Jersey Devils",
+        "teamB": "Boston Bruins",
+        "startTimeIST": "2026-12-28 06:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "PREMIER SPORTS - AQ",
+          "type": "dash",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        },
+        {
+          "title": "SM IPTV Live",
+          "type": "hls",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e96c7ea1-1b25-4f9f-92b8-6b36187a356f/master.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-16",
+      "title": "Denver Nuggets vs Indiana Pacers",
+      "slug": "denver-nuggets-vs-indiana-pacers",
+      "cat": "Football",
+      "status": "live",
+      "event": {
+        "name": "NBA",
+        "category": "Football",
+        "teamA": "Denver Nuggets",
+        "teamB": "Indiana Pacers",
+        "startTimeIST": "2026-12-28 07:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "SM IPTV Live",
+          "type": "hls",
+          "url": "http://193.47.62.44/hls/IIIIAA.m3u8",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel31.flv",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-17",
+      "title": "Anaheim Ducks vs Colorado Avalanche",
+      "slug": "anaheim-ducks-vs-colorado-avalanche",
+      "cat": "Football",
+      "status": "live",
+      "event": {
+        "name": "NHL",
+        "category": "Football",
+        "teamA": "Anaheim Ducks",
+        "teamB": "Colorado Avalanche",
+        "startTimeIST": "2026-12-28 07:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "SM IPTV Live",
+          "type": "hls",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/45a1ab26-ded6-4ce6-9685-0b409eb676fb/master.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-19",
+      "title": "Golden State Warriors vs Minnesota Timberwolves",
+      "slug": "golden-state-warriors-vs-minnesota-timberwolves",
+      "cat": "Football",
+      "status": "live",
+      "event": {
+        "name": "NBA",
+        "category": "Football",
+        "teamA": "Golden State Warriors",
+        "teamB": "Minnesota Timberwolves",
+        "startTimeIST": "2026-12-28 07:30:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "SM IPTV Live",
+          "type": "hls",
+          "url": "http://193.47.62.59/hls/SSSSAA.m3u8",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-20",
+      "title": "Germany U20 vs Finland U20",
+      "slug": "germany-u20-vs-finland-u20",
+      "cat": "Football",
+      "status": "live",
+      "event": {
+        "name": "World Junior Ice Hockey Championships",
+        "category": "Football",
+        "teamA": "Germany U20",
+        "teamB": "Finland U20",
+        "startTimeIST": "2026-12-28 07:30:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "TSN SPORTS - AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+        },
+        {
+          "title": "TSN SPORTS - AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        }
+      ]
+    },
+    {
+      "id": "monir-21",
+      "title": "Los Angeles Lakers vs Memphis Grizzlies",
+      "slug": "los-angeles-lakers-vs-memphis-grizzlies",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "NBA",
+        "category": "Football",
+        "teamA": "Los Angeles Lakers",
+        "teamB": "Memphis Grizzlies",
+        "startTimeIST": "2026-12-28 08:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "SM IPTV Live",
+          "type": "hls",
+          "url": "http://193.47.62.44/hls/IIIIAAA.m3u8",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-22",
+      "title": "Los Angeles Clippers vs Philadelphia 76ers",
+      "slug": "los-angeles-clippers-vs-philadelphia-76ers",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "NBA",
+        "category": "Football",
+        "teamA": "Los Angeles Clippers",
+        "teamB": "Philadelphia 76ers",
+        "startTimeIST": "2026-12-28 08:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "SM IPTV Live",
+          "type": "hls",
+          "url": "http://193.47.62.41/hls/ZZZZAAA.m3u8",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel25.flv",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-25",
+      "title": "Sydney FC vs Macarthur FC",
+      "slug": "sydney-fc-vs-macarthur-fc",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "A-League Men",
+        "category": "Football",
+        "teamA": "Sydney FC",
+        "teamB": "Macarthur FC",
+        "startTimeIST": "2026-12-28 02:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "SM IPTV Live",
+          "type": "hls",
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-27",
+      "title": "WWE RAW vs WWE RAW",
+      "slug": "wwe-raw-vs-wwe-raw",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "WWE Monday Night RAW",
+        "category": "Football",
+        "teamA": "WWE RAW",
+        "teamB": "WWE RAW",
+        "startTimeIST": "2026-12-29 07:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "SM IPTV",
+          "type": "hls",
+          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://chatgpt.hereisman.net/playlist/58315/load-playlist",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://pl.playlist6.space/playlist/58315/simplefuturetower92/caxi",
+          "key": ""
+        },
+        {
+          "title": "SD STREAM BK",
+          "type": "hls",
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-29",
+      "title": "JOTKO vs MURADOV",
+      "slug": "jotko-vs-muradov",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "OKTAGON 100",
+        "category": "Football",
+        "teamA": "JOTKO",
+        "teamB": "MURADOV",
+        "startTimeIST": "2026-12-29 11:00:00 PM"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "monir-30",
+      "title": "WWE NXT vs WWE NXT",
+      "slug": "wwe-nxt-vs-wwe-nxt",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "NXT",
+        "category": "Football",
+        "teamA": "WWE NXT",
+        "teamB": "WWE NXT",
+        "startTimeIST": "2026-12-30 07:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "HD STREAM",
+          "type": "hls",
+          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
+          "key": ""
+        },
+        {
+          "title": "NXT HD",
+          "type": "hls",
+          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8",
+          "key": ""
+        },
+        {
+          "title": "NXT SD",
+          "type": "hls",
+          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8",
+          "key": ""
+        },
+        {
+          "title": "SM IPTV HD",
+          "type": "hls",
+          "url": "https://admin2.formaturamaxi.com.br/wwe.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-31",
+      "title": "YEREVAN vs ARMENIA",
+      "slug": "yerevan-vs-armenia",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Hype Dubai",
+        "category": "Football",
+        "teamA": "YEREVAN",
+        "teamB": "ARMENIA",
+        "startTimeIST": "2026-12-30 11:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "DAZN AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/qmpdzckwa2/out/v1/4d165f326fa043c4a001ba1bf7ad013a/cenc.mpd",
+          "key": "5df5adf50da0ba3a3b74a3897b7fef5b:56932386794d03e1ba97a188b7efb796"
+        }
+      ]
+    },
+    {
+      "id": "monir-32",
+      "title": "DYNAMITE vs DYNAMITE",
+      "slug": "dynamite-vs-dynamite",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "AEW Dynamite",
+        "category": "Football",
+        "teamA": "DYNAMITE",
+        "teamB": "DYNAMITE",
+        "startTimeIST": "2026-12-31 07:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "TSN SPORTS AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd",
+          "key": "66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62"
+        },
+        {
+          "title": "WWE LIVE FHD",
+          "type": "hls",
+          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
+          "key": ""
+        },
+        {
+          "title": "FOX SPORTS ES AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd",
+          "key": "9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426"
+        },
+        {
+          "title": "EUROSPORT - AQ",
+          "type": "dash",
+          "url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+          "key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
+        },
+        {
+          "title": "AEW TV AQ",
+          "type": "dash",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd",
+          "key": "90ea3ce17c88e287c41edc55f5d08073:99542fa51629e7ece3f934388c0e954d"
+        }
+      ]
+    },
+    {
+      "id": "monir-33",
+      "title": "ONE vs ONE",
+      "slug": "one-vs-one",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "ONE FRIDAY FIGHTS 184",
+        "category": "Football",
+        "teamA": "ONE",
+        "teamB": "ONE",
+        "startTimeIST": "2027-01-01 07:30:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "ONE PPV - AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd",
+          "key": "308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d"
+        },
+        {
+          "title": "ONE FIGHT - AQ",
+          "type": "hls",
+          "url": "https://fastly.live.brightcove.com/1870589077269940904/ap-northeast-1/6195549636001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoidTBzYTJxLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjE5NTU0OTYzNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MTk1NTQ5NjM2MDAxIl0sImp0aSI6IjE4NzA1ODkwNzcyNjk5NDA5MDQifQ.lXj1GmSg6qP5Vr089nM3lEvwAspkJUicfhIX0htOsRk/playlist-hls.m3u8",
+          "key": ""
+        },
+        {
+          "title": "BEIN SPORTS AQ",
+          "type": "dash",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+          "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+        }
+      ]
+    },
+    {
+      "id": "monir-34",
+      "title": "SmackDown vs SmackDown",
+      "slug": "smackdown-vs-smackdown",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Friday Night SmackDown",
+        "category": "Football",
+        "teamA": "SmackDown",
+        "teamB": "SmackDown",
+        "startTimeIST": "2027-01-02 07:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "WWE LIVE FHD",
+          "type": "hls",
+          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
+          "key": ""
+        },
+        {
+          "title": "NETFLIX FHD",
+          "type": "hls",
+          "url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
+          "key": ""
+        },
+        {
+          "title": "SMACKDOWN HD",
+          "type": "hls",
+          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8",
+          "key": ""
+        },
+        {
+          "title": "NETFLIX HD",
+          "type": "hls",
+          "url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/2.m3u8",
+          "key": ""
+        },
+        {
+          "title": "SMACKDOWN SD",
+          "type": "hls",
+          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8",
+          "key": ""
+        },
+        {
+          "title": "NETFLIX SD",
+          "type": "hls",
+          "url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8",
+          "key": ""
+        },
+        {
+          "title": "SM IPTV HD",
+          "type": "hls",
+          "url": "https://pz.ekkktb.workers.dev/?q=WWE vs wwe",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-35",
+      "title": "COLLISION vs COLLISION",
+      "slug": "collision-vs-collision",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "AEW COLLISION",
+        "category": "Football",
+        "teamA": "COLLISION",
+        "teamB": "COLLISION",
+        "startTimeIST": "2027-01-03 07:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "FOX SPORTS ES AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd",
+          "key": "8836fb04d62dc64c9f8a39ef8640d5eb:d4f05ce56c5231b7cdf53455bea58621"
+        },
+        {
+          "title": "WWE LIVE FHD",
+          "type": "hls",
+          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
+          "key": ""
+        },
+        {
+          "title": "EUROSPORT - AQ",
+          "type": "dash",
+          "url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+          "key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
+        },
+        {
+          "title": "AEW TV AQ",
+          "type": "dash",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd",
+          "key": "90ea3ce17c88e287c41edc55f5d08073:99542fa51629e7ece3f934388c0e954d"
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://pl.playlist6.space/playlist/62986/simplefuturetower92/caxi",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-39",
+      "title": "Smaili vs Afakir",
+      "slug": "smaili-vs-afakir",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "GLORY RIVALS 7",
+        "category": "Football",
+        "teamA": "Smaili",
+        "teamB": "Afakir",
+        "startTimeIST": "2027-01-16 11:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "GLORY",
+          "type": "dash",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/7hggjh4lik/out/v1/59001e970ee042d3808eca86ca255310/cenc.mpd",
+          "key": "1647b6ecdbd39db5ad18bbbb2287814e:2c18fd2e15cb13c931600e378ab17aa2"
+        },
+        {
+          "title": "FUBO SPORTS AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/y3mtc7phj2/out/v1/a48ab8dfd51c4d1f9a08774b3cd4c49e/cenc.mpd",
+          "key": "fa5e8db5359fc7d1f15207d5de2a3ac4:78a6c0a41972dfdba2145ae0ad4bd681"
+        },
+        {
+          "title": "SD STREAM",
+          "type": "hls",
+          "url": "http://193.47.62.44/hls/JXXX.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-42",
+      "title": "MISFITS vs MISFITS",
+      "slug": "misfits-vs-misfits",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "MISFITS",
+        "category": "Football",
+        "teamA": "MISFITS",
+        "teamB": "MISFITS",
+        "startTimeIST": "2027-01-24 01:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "DAZN AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/cvg6g4xzw3/out/v1/432703ab15534e4185cf069ae3a00427/cenc.mpd",
+          "key": "4b1bd0a6a35c3cceb6b8cdbebf78c6d8:44b31d388a2d8480426cee0b17687ed7"
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://chatgpt.hereisman.net/playlist/62864/load-playlist",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-43",
+      "title": "Arman Tsarukyan vs Henry Cejudo",
+      "slug": "arman-tsarukyan-vs-henry-cejudo",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "RAF 17",
+        "category": "Football",
+        "teamA": "Arman Tsarukyan",
+        "teamB": "Henry Cejudo",
+        "startTimeIST": "2027-01-24 07:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "SM IPTV",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/1ouapczcbu/1ouapczcbu/cenc.mpd",
+          "key": "bd55173118fc8beea36ac69b96dfceb1:448eef72a4de9c7752c4f5b8e8668eef"
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://chatgpt.hereisman.net/playlist/62995/load-playlist",
+          "key": ""
+        },
+        {
+          "title": "SD STREAM",
+          "type": "hls",
+          "url": "http://193.47.62.59/hls/DFFFF.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-44",
+      "title": "BKFC vs BKFC",
+      "slug": "bkfc-vs-bkfc",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "BKFSEA BRUISE CRUISE",
+        "category": "Football",
+        "teamA": "BKFC",
+        "teamB": "BKFC",
+        "startTimeIST": "2027-01-24 08:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "FUBO SPORTS - AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xtkswns2yn/out/v1/9c348c1bc962495a9420f01ac0964a86/cenc.mpd",
+          "key": "fa5e8db5359fc7d1f15207d5de2a3ac4:78a6c0a41972dfdba2145ae0ad4bd681"
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://chatgpt.hereisman.net/playlist/62371/load-playlist",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://pl.playlist6.space/playlist/62371/simplefuturetower92/caxi",
+          "key": ""
+        },
+        {
+          "title": "SD STREAM",
+          "type": "hls",
+          "url": "http://193.47.62.44/hls/AGGGA.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-45",
+      "title": "McKenna vs Aleksejevs",
+      "slug": "mckenna-vs-aleksejevs",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Zuffa Boxing 15",
+        "category": "Football",
+        "teamA": "McKenna",
+        "teamB": "Aleksejevs",
+        "startTimeIST": "2027-01-30 08:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "SONYLIV PPV AQ",
+          "type": "dash",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/uz2wyn0jvs/out/v1/e4fc19d35abc4ca39984c42343da4ebc/cenc.mpd",
+          "key": "0165661fe6d22af7019bd82f5c797b9f:8ba65bf101c7275c0a1c5872596857fb"
+        },
+        {
+          "title": "MBC ACTION AQ",
+          "type": "dash",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-action/8ea6ca1108d03e03da5e61372354f5c8/index.mpd",
+          "key": "73d6c44e70d24e09a1c4735bb6e2f696:22f2237a1722bf4d4623346a3ea08b7c"
+        },
+        {
+          "title": "SETANTA SPORTS RU AQ",
+          "type": "hls",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=setanta-kz.m3u8",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://chatgpt.hereisman.net/playlist/61790/load-playlist",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://pl.playlist6.space/playlist/61790/simplefuturetower92/caxi",
+          "key": ""
+        },
+        {
+          "title": "SONYLIV ENG - AQ",
+          "type": "hls",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796437333~acl=/*~id=06578464938506574017550027032169~hmac=250eec0f7ef294ebabb3681fc122ee0a8dfc45b96ef687ed3c4c2f55943af253",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-46",
+      "title": "DUBOIS vs PARKER",
+      "slug": "dubois-vs-parker",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "QUEENSBERRY",
+        "category": "Football",
+        "teamA": "DUBOIS",
+        "teamB": "PARKER",
+        "startTimeIST": "2027-01-31 01:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "DAZN AQ",
+          "type": "dash",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jvht3mu0x2/out/v1/9fc5552b438e401c87fa4e16453432bd/cenc.mpd",
+          "key": "dcfa62b5f935b7fe033a9e35a69750f7:667791f8b69dc065c70dc65126113891"
+        },
+        {
+          "title": "DAZN ALT AQ",
+          "type": "dash",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/konflgxuwo/out/v1/78ccf226af3d41f59eeb90b1875b982c/cenc.mpd",
+          "key": "7efe4077d52f75e1a37f636a0c131b65:c6e5c4f3055a93ff4ce79b42c19e546c"
+        },
+        {
+          "title": "DAZN HD Live",
+          "type": "hls",
+          "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61247\\/load-playlist",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://chatgpt.hereisman.net/playlist/61248/load-playlist",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://pl.playlist6.space/playlist/61248/simplefuturetower92/caxi",
+          "key": ""
+        },
+        {
+          "title": "SD STREAM",
+          "type": "hls",
+          "url": "http://193.47.62.55/hls/KIKIKIAA.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-47",
+      "title": "ENNIS vs KELLY",
+      "slug": "ennis-vs-kelly",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "MatchRoom Boxing",
+        "category": "Football",
+        "teamA": "ENNIS",
+        "teamB": "KELLY",
+        "startTimeIST": "2027-02-28 07:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "DAZN AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/fuqq11fxdp/out/v1/fedadd873ceb4e3eba43361dc51d67e8/cenc.mpd",
+          "key": "5e1e238ed34f8fc18c2f195abc9bac7a:bc05a48d6621d3b7e99a519296d5d55f"
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://chatgpt.hereisman.net/playlist/63069/load-playlist",
+          "key": ""
+        },
+        {
+          "title": "SD STREAM",
+          "type": "hls",
+          "url": "http://193.47.62.50/hls/LOLOLOLOLO.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-48",
+      "title": "Golazo Show vs Golazo Show",
+      "slug": "golazo-show-vs-golazo-show",
+      "cat": "Football",
+      "status": "finished",
+      "event": {
+        "name": "The - Golazo Show",
+        "category": "Football",
+        "teamA": "Golazo Show",
+        "teamB": "Golazo Show",
+        "startTimeIST": "2026-11-26 11:40:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "PARAMOUNT+",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dfwewesw54/out/v1/522359f03dd5411fa96d4fb84375f0df/cenc.mpd",
+          "key": "629217a2952c541bed541053bebb6e79:78329d9e16fd79edd93ff9f7f9c758e8"
+        },
+        {
+          "title": "CBS SPORTS GOLAZO AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+          "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+        }
+      ]
+    },
+    {
+      "id": "monir-49",
+      "title": "ATP vs ATP",
+      "slug": "atp-vs-atp",
+      "cat": "Football",
+      "status": "finished",
+      "event": {
+        "name": "Next Gen ATP Finals",
+        "category": "Football",
+        "teamA": "ATP",
+        "teamB": "ATP",
+        "startTimeIST": "2026-12-13 10:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "BEIN SPORTS - AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+          "key": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
+        },
+        {
+          "title": "TSN SPORTS AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd",
+          "key": "66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62"
+        },
+        {
+          "title": "SKY TOP EVENT AQ",
+          "type": "dash",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        },
+        {
+          "title": "SKY TENNIS AQ",
+          "type": "dash",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd",
+          "key": "e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f"
+        },
+        {
+          "title": "TENNIS 2 - AQ",
+          "type": "dash",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bfigtl960n/out/v1/5ba5484550e84681bff2e8ca994266c1/cenc.mpd",
+          "key": "59f50679c9e60963bd0cb6640992aaaa:8685817c4d31f322e08940feeae2855a"
+        },
+        {
+          "title": "SETANTA SPORTS AQ",
+          "type": "hls",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8",
+          "key": ""
+        },
+        {
+          "title": "FANCODE [IND]",
+          "type": "hls",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251156_english_hls_691d0d362670550_1ta-di_h264/index.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-52",
+      "title": "Sri Lanka vs Hong Kong",
+      "slug": "sri-lanka-vs-hong-kong",
+      "cat": "Football",
+      "status": "finished",
+      "event": {
+        "name": "ASIA RUGBY",
+        "category": "Football",
+        "teamA": "Sri Lanka",
+        "teamB": "Hong Kong",
+        "startTimeIST": "2026-12-19 03:30:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "SM IPTV",
+          "type": "dash",
+          "url": "https://dice-live-ap.akamaized.net/hdntl=exp=1797757838~acl=*dash%2flive%2f2002000%2f322764-342326%2f*!*dash%2flive%2f2002000-b%2f322764-342326-b%2f*~id=5dca4d75-2bd1-411c-934d-67d827289a4a~data=hdntl,dWlkPUF4dWszZXw3ODZhMzg0ZS01YWQyLTQwMGItYTg3NS0wOWYxMzliMzM2OTEmc3JjPWRnZSZpcD0zNi4yNTUuNDEuMTEwJmV4cD0xNzk3NzU3ODY4JmVpZD0zMjI3NjQmY2lkPWRjZS53b3JsZHJ1Z2J5Jm9pZD0zNzgmdHlwZT1MSVZFJmRhcD0w~hmac=f142a03e490af2559c006dcd66b7ef68c8539b5398956d7ce2282646bc6fb7db/dash/live/2002000/322764-342326/manifest-d.mpd",
+          "key": "5fdcfa712faf42f3859d7899810d30f4:b6542750bc5444a58996352007894849"
+        }
+      ]
+    },
+    {
+      "id": "monir-53",
+      "title": "LAPILUS vs McKEE",
+      "slug": "lapilus-vs-mckee",
+      "cat": "Football",
+      "status": "finished",
+      "event": {
+        "name": "PFL LYON",
+        "category": "Football",
+        "teamA": "LAPILUS",
+        "teamB": "McKEE",
+        "startTimeIST": "2026-12-19 10:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "DAZN AQ",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zywvfxxglk/out/v1/d22072d1eb754cf3bab56a1c1efb43e4/cenc.mpd",
+          "key": "311d8ccef9bb25b5a907ec1506248a78:52fb791b59f54ada3d6c5e12937349e4"
+        },
+        {
+          "title": "AD SPORTS EN/AR - AQ",
+          "type": "dash",
+          "url": "https://fawah.pukadis.workers.dev/sps3.starzplayarabia.com/out/v1/95528122fa434bcd948c9ed2e7afabee/index.mpd",
+          "key": "117c29396ec6fd295880013241a466e1:3dfb883251884e66d784111877c44b13"
+        },
+        {
+          "title": "STAN SPORTS AQ (AUS)",
+          "type": "dash",
+          "url": "https://fastlylive.stan.video/out/v1/live/live-6320850B/CENCxALL/timeline.mpd",
+          "key": "fee515861cc63bd8b56c26db1636500f:249af28eb5b627cb6eb623947ba72679"
+        },
+        {
+          "title": "TAPMAD - AQ",
+          "type": "hls",
+          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://chatgpt.hereisman.net/playlist/62386/load-playlist",
+          "key": ""
+        },
+        {
+          "title": "HD SERVER",
+          "type": "hls",
+          "url": "https://pl.playlist6.space/playlist/62386/simplefuturetower92/caxi",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-54",
+      "title": "Jack Paul vs Cedric Doumbe",
+      "slug": "jack-paul-vs-cedric-doumbe",
+      "cat": "Football",
+      "status": "finished",
+      "event": {
+        "name": "MVP",
+        "category": "Football",
+        "teamA": "Jack Paul",
+        "teamB": "Cedric Doumbe",
+        "startTimeIST": "2026-12-25 01:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "DAZN PPV HD",
+          "type": "hls",
+          "url": "https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi?&.m3u8",
+          "key": ""
+        },
+        {
+          "title": "SERVER 1 HD",
+          "type": "hls",
+          "url": "https://chatgpt.hereisman.net/playlist/63381/load-playlist-multi?&.m3u8",
+          "key": ""
+        },
+        {
+          "title": "SERVER 2 HD",
+          "type": "hls",
+          "url": "https://chatgpt.hereisman.net/playlist/63382/load-playlist-multi?&.m3u8",
+          "key": ""
+        },
+        {
+          "title": "SD STREAM",
+          "type": "hls",
+          "url": "http://193.47.62.44/hls/LLLL.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-56",
       "title": "Baltimore Ravens vs Cleveland Browns",
       "slug": "baltimore-ravens-vs-cleveland-browns",
       "cat": "Football",
-      "status": "live",
+      "status": "finished",
       "event": {
         "name": "NFL",
         "category": "Football",
@@ -354,204 +1590,11 @@
       ]
     },
     {
-      "id": "monir-2",
-      "title": "Pittsburgh Steelers vs Carolina Panthers",
-      "slug": "pittsburgh-steelers-vs-carolina-panthers",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "NFL",
-        "category": "Football",
-        "teamA": "Pittsburgh Steelers",
-        "teamB": "Carolina Panthers",
-        "startTimeIST": "2026-12-28 12:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "FOX NFL (Multi-Audio)",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/kpyweccdwl/out/v1/d83f4f18f99a4aeeadb0bc17acf7b473/cenc.mpd",
-          "key": "6e62565b8ad515bda2276819bb90ca8f:1508cf9581782cabf89d89f8f326653e"
-        },
-        {
-          "title": "NFL GAMEPASS - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/khutjhakmg/out/v1/3d7c1bbb7fb545848b961b3ca9f0e876/cenc.mpd",
-          "key": "e5513bbf04f3e60e8a18cc340bd491d4:d7e057394dcbca1ed48b6727e4c1defb"
-        },
-        {
-          "title": "FOX STATION FHD",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.mpd",
-          "key": "b5826153133e128a0de085d35fa1f512:f90d63cf1233a3699781a9b95d125834"
-        },
-        {
-          "title": "NOVA",
-          "type": "dash",
-          "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
-          "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "title": "SM IPTV",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63485/load-playlist",
-          "key": ""
-        },
-        {
-          "title": "SM IPTV NFL HD",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63485/load-playlist-multi?&.m3u8",
-          "key": ""
-        },
-        {
-          "title": "SERVER 1 HD [USA]",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63471/load-playlist-multi?&.m3u8",
-          "key": ""
-        },
-        {
-          "title": "SERVER 2 HD [USA]",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63472/load-playlist-multi?&.m3u8",
-          "key": ""
-        },
-        {
-          "title": "LOW QUALITY",
-          "type": "hls",
-          "url": "http://193.47.62.55/hls/KIKIKI.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-3",
-      "title": "New Orleans Saints vs Arizona Cardinals",
-      "slug": "new-orleans-saints-vs-arizona-cardinals",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "NFL",
-        "category": "Football",
-        "teamA": "New Orleans Saints",
-        "teamB": "Arizona Cardinals",
-        "startTimeIST": "2026-12-28 12:00:00 AM"
-      },
-      "dashStreams": []
-    },
-    {
-      "id": "monir-4",
-      "title": "Atlanta Falcons vs Tampa Bay Buccaneers",
-      "slug": "atlanta-falcons-vs-tampa-bay-buccaneers",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "NFL",
-        "category": "Football",
-        "teamA": "Atlanta Falcons",
-        "teamB": "Tampa Bay Buccaneers",
-        "startTimeIST": "2026-12-28 12:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "NFL GAMEPASS (Multi-Audio)",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ti7msobtwb/out/v1/686f37c905aa4ca9b05ee43605ea5104/cenc.mpd",
-          "key": "b393410d98c169735dda641fd0e814b7:aa9a0bb592eb382a851b294c84fcbabb"
-        },
-        {
-          "title": "NFL GAMEPASS - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dqrexwdnws/out/v1/f5a53bb7bfc64f86b9c6905d9822fb6d/cenc.mpd",
-          "key": "14f766d6f48e6b84794833d41823e802:908488182e6281b7c65b8e4ef855a87a"
-        },
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63487/load-playlist",
-          "key": ""
-        },
-        {
-          "title": "SM IPTV NFL HD",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63487/load-playlist-multi?&.m3u8",
-          "key": ""
-        },
-        {
-          "title": "SERVER 1 HD [USA]",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63474/load-playlist-multi?&.m3u8",
-          "key": ""
-        },
-        {
-          "title": "SERVER 2 HD [USA]",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63473/load-playlist-multi?&.m3u8",
-          "key": ""
-        },
-        {
-          "title": "LOW QUALITY",
-          "type": "hls",
-          "url": "http://193.47.62.59/hls/LILILI.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-5",
-      "title": "Latvia U20 vs Czechia U20",
-      "slug": "latvia-u20-vs-czechia-u20",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "World Junior Ice Hockey Championships",
-        "category": "Football",
-        "teamA": "Latvia U20",
-        "teamB": "Czechia U20",
-        "startTimeIST": "2026-12-28 12:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "TSN SPORTS AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
-        }
-      ]
-    },
-    {
-      "id": "monir-6",
-      "title": "Sampdoria vs Hellas Verona",
-      "slug": "sampdoria-vs-hellas-verona",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "Serie B",
-        "category": "Football",
-        "teamA": "Sampdoria",
-        "teamB": "Hellas Verona",
-        "startTimeIST": "2026-12-28 12:30:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel4.flv",
-          "key": ""
-        },
-        {
-          "title": "SD STREAM",
-          "type": "hls",
-          "url": "http://193.47.62.44/hls/SIIIIA.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-7",
+      "id": "monir-57",
       "title": "Darts vs Darts",
       "slug": "darts-vs-darts",
       "cat": "Football",
-      "status": "live",
+      "status": "finished",
       "event": {
         "name": "Darts Live - WM",
         "category": "Football",
@@ -561,16 +1604,16 @@
       },
       "dashStreams": [
         {
-          "title": "DAZN EN AQ",
+          "title": "DAZN SPORTS (EN)",
           "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jsg6p1dxkm/out/v1/46e5384f71c148c4b05827636ae607c0/cenc.mpd",
-          "key": "e2b684004aad1a78fa548357704f3616:e220cc0c7db52cc753f42e768a94ff37"
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ooxlwvhcpk/out/v1/0d8409dd79da4982bd705a88df6eb37f/cenc.mpd",
+          "key": "7fdd29f8f7954753a4d2886c4c5be030:c78cc8902adc14fc37d3d4a6b5f2e049"
         },
         {
-          "title": "DAZN DE AQ",
+          "title": "DAZN SPORTS (DE)",
           "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/hvit11hsax/out/v1/6c8f083a49864937a63ae371544b70ec/cenc.mpd",
-          "key": "bc7d02c34c4c1869c32d3e1820fa3096:534789196847089a1fedb927b22d01fa"
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/uwigo9gxi4/out/v1/7d97524cc6cb4a4b929bbab610c50bf8/cenc.mpd",
+          "key": "45cd54f7358ce3aa7da641ad4f5b506a:6dccb05db63eb00439c3f316c10aac4a"
         },
         {
           "title": "SPORT 1 DE AQ",
@@ -593,11 +1636,11 @@
       ]
     },
     {
-      "id": "monir-8",
+      "id": "monir-58",
       "title": "Munster vs Leinster Rugby",
       "slug": "munster-vs-leinster-rugby",
       "cat": "Football",
-      "status": "live",
+      "status": "finished",
       "event": {
         "name": "United Rugby Championship",
         "category": "Football",
@@ -615,11 +1658,11 @@
       ]
     },
     {
-      "id": "monir-9",
+      "id": "monir-59",
       "title": "Chicago Blackhawks vs Philadelphia Flyers",
       "slug": "chicago-blackhawks-vs-philadelphia-flyers",
       "cat": "Football",
-      "status": "live",
+      "status": "finished",
       "event": {
         "name": "NHL",
         "category": "Football",
@@ -673,11 +1716,11 @@
       ]
     },
     {
-      "id": "monir-10",
+      "id": "monir-60",
       "title": "Houston Rockets vs Oklahoma City Thunder",
       "slug": "houston-rockets-vs-oklahoma-city-thunder",
       "cat": "Football",
-      "status": "live",
+      "status": "finished",
       "event": {
         "name": "NBA",
         "category": "Football",
@@ -686,6 +1729,18 @@
         "startTimeIST": "2026-12-28 02:30:00 AM"
       },
       "dashStreams": [
+        {
+          "title": "SM IPTV Live",
+          "type": "hls",
+          "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63502\\/load-playlist",
+          "key": ""
+        },
+        {
+          "title": "AQ",
+          "type": "hls",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/cbcd6425-1277-432e-946f-9e802dc4150b/master.m3u8",
+          "key": ""
+        },
         {
           "title": "HD SERVER",
           "type": "hls",
@@ -701,11 +1756,11 @@
       ]
     },
     {
-      "id": "monir-11",
+      "id": "monir-61",
       "title": "Slovakia U20 vs Sweden U20",
       "slug": "slovakia-u20-vs-sweden-u20",
       "cat": "Football",
-      "status": "live",
+      "status": "finished",
       "event": {
         "name": "World Junior Ice Hockey Championships",
         "category": "Football",
@@ -725,1425 +1780,6 @@
           "type": "dash",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
           "key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        }
-      ]
-    },
-    {
-      "id": "monir-14",
-      "title": "St. Louis Blues vs New York Rangers",
-      "slug": "st-louis-blues-vs-new-york-rangers",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "NHL",
-        "category": "Football",
-        "teamA": "St. Louis Blues",
-        "teamB": "New York Rangers",
-        "startTimeIST": "2026-12-28 04:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/05a5a492-7458-4574-9e72-34bd05ddbdf8/master.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-15",
-      "title": "Orlando Magic vs Milwaukee Bucks",
-      "slug": "orlando-magic-vs-milwaukee-bucks",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "NBA",
-        "category": "Football",
-        "teamA": "Orlando Magic",
-        "teamB": "Milwaukee Bucks",
-        "startTimeIST": "2026-12-28 05:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=830d995e838f7400fbe38346e41454d70c7a2b9e-ed-1798444809-1798390809",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=5c05dbc4c7ea7aa7ab5dfc4d506991d3&wsABSTime=1798439795",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=3c63b26b4ddec485168de01fcff461f4&wsABSTime=1798439788",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-16",
-      "title": "Sacramento Kings vs Utah Jazz",
-      "slug": "sacramento-kings-vs-utah-jazz",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "NBA",
-        "category": "Football",
-        "teamA": "Sacramento Kings",
-        "teamB": "Utah Jazz",
-        "startTimeIST": "2026-12-28 05:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=85b09846d1a8a63390d54a60a4644f997e76ed28-90-1798444810-1798390810",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=eb27c685fc563bbb2e7176af7564836c&wsABSTime=1798439816",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-17",
-      "title": "Cleveland Cavaliers vs Washington Wizards",
-      "slug": "cleveland-cavaliers-vs-washington-wizards",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "NBA",
-        "category": "Football",
-        "teamA": "Cleveland Cavaliers",
-        "teamB": "Washington Wizards",
-        "startTimeIST": "2026-12-28 05:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=d5c89997bd8d6af5ba270dc70e7c5ee424d86081-27-1798444810-1798390810",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-18",
-      "title": "New York Knicks vs Brooklyn Nets",
-      "slug": "new-york-knicks-vs-brooklyn-nets",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "NBA",
-        "category": "Football",
-        "teamA": "New York Knicks",
-        "teamB": "Brooklyn Nets",
-        "startTimeIST": "2026-12-28 05:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=3a5d8f282daf8c2b10b88ee323dd9703ba94464d-46-1798444808-1798390808",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel25.flv",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-19",
-      "title": "Miami Heat vs Charlotte Hornets",
-      "slug": "miami-heat-vs-charlotte-hornets",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "NBA",
-        "category": "Football",
-        "teamA": "Miami Heat",
-        "teamB": "Charlotte Hornets",
-        "startTimeIST": "2026-12-28 05:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=b4b716ccf846e686c49512df9edbc0f7c389d208-fa-1798444807-1798390807",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-20",
-      "title": "Columbus Blue Jackets vs Edmonton Oilers",
-      "slug": "columbus-blue-jackets-vs-edmonton-oilers",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "NHL",
-        "category": "Football",
-        "teamA": "Columbus Blue Jackets",
-        "teamB": "Edmonton Oilers",
-        "startTimeIST": "2026-12-28 05:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "PREMIER SPORTS - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
-        },
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-21",
-      "title": "Switzerland U20 vs Norway U20",
-      "slug": "switzerland-u20-vs-norway-u20",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "World Junior Ice Hockey Championships",
-        "category": "Football",
-        "teamA": "Switzerland U20",
-        "teamB": "Norway U20",
-        "startTimeIST": "2026-12-28 05:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "TSN SPORTS - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
-        }
-      ]
-    },
-    {
-      "id": "monir-22",
-      "title": "San Antonio Spurs vs Atlanta Hawks",
-      "slug": "san-antonio-spurs-vs-atlanta-hawks",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "NBA",
-        "category": "Football",
-        "teamA": "San Antonio Spurs",
-        "teamB": "Atlanta Hawks",
-        "startTimeIST": "2026-12-28 06:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=8bb6556f3c645d6afd8108f87f58ab3e123289ef-b9-1798444812-1798390812",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://live1.zelvarmediatransit.com/live/channel48.flv?wsSecret=8554eb1e2a5faef9a71025e87ee6fc72&wsABSTime=1798439823",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-23",
-      "title": "Detroit Pistons vs Portland Trail Blazers",
-      "slug": "detroit-pistons-vs-portland-trail-blazers",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "NBA",
-        "category": "Football",
-        "teamA": "Detroit Pistons",
-        "teamB": "Portland Trail Blazers",
-        "startTimeIST": "2026-12-28 06:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=2ffbbc5bdf140067f0a6872a33157de83f2993aa-c4-1798444811-1798390811",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://live1.zelvarmediatransit.com/live/channel47.flv?wsSecret=381499260687b470af39a274bb1f9aa2&wsABSTime=1798439641",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-24",
-      "title": "Montréal Canadiens vs Dallas Stars",
-      "slug": "montr-al-canadiens-vs-dallas-stars",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "NHL",
-        "category": "Football",
-        "teamA": "Montréal Canadiens",
-        "teamB": "Dallas Stars",
-        "startTimeIST": "2026-12-28 06:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-25",
-      "title": "New York Islanders vs Ottawa Senators",
-      "slug": "new-york-islanders-vs-ottawa-senators",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "NHL",
-        "category": "Football",
-        "teamA": "New York Islanders",
-        "teamB": "Ottawa Senators",
-        "startTimeIST": "2026-12-28 06:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-26",
-      "title": "New Jersey Devils vs Boston Bruins",
-      "slug": "new-jersey-devils-vs-boston-bruins",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "NHL",
-        "category": "Football",
-        "teamA": "New Jersey Devils",
-        "teamB": "Boston Bruins",
-        "startTimeIST": "2026-12-28 06:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "PREMIER SPORTS - AQ",
-          "type": "dash",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-        },
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-28",
-      "title": "Denver Nuggets vs Indiana Pacers",
-      "slug": "denver-nuggets-vs-indiana-pacers",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "NBA",
-        "category": "Football",
-        "teamA": "Denver Nuggets",
-        "teamB": "Indiana Pacers",
-        "startTimeIST": "2026-12-28 07:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=ac400214a45fce5146ef6742d2249caefd41160c-d9-1798444813-1798390813",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel31.flv",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-29",
-      "title": "Anaheim Ducks vs Colorado Avalanche",
-      "slug": "anaheim-ducks-vs-colorado-avalanche",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "NHL",
-        "category": "Football",
-        "teamA": "Anaheim Ducks",
-        "teamB": "Colorado Avalanche",
-        "startTimeIST": "2026-12-28 07:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-31",
-      "title": "Golden State Warriors vs Minnesota Timberwolves",
-      "slug": "golden-state-warriors-vs-minnesota-timberwolves",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "NBA",
-        "category": "Football",
-        "teamA": "Golden State Warriors",
-        "teamB": "Minnesota Timberwolves",
-        "startTimeIST": "2026-12-28 07:30:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=434ea6096e30a7affbdf34ff4e05fd5ad299d9d9-3a-1798444814-1798390814",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-32",
-      "title": "Germany U20 vs Finland U20",
-      "slug": "germany-u20-vs-finland-u20",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "World Junior Ice Hockey Championships",
-        "category": "Football",
-        "teamA": "Germany U20",
-        "teamB": "Finland U20",
-        "startTimeIST": "2026-12-28 07:30:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "TSN SPORTS - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
-        },
-        {
-          "title": "TSN SPORTS - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        }
-      ]
-    },
-    {
-      "id": "monir-33",
-      "title": "Los Angeles Lakers vs Memphis Grizzlies",
-      "slug": "los-angeles-lakers-vs-memphis-grizzlies",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "NBA",
-        "category": "Football",
-        "teamA": "Los Angeles Lakers",
-        "teamB": "Memphis Grizzlies",
-        "startTimeIST": "2026-12-28 08:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://khala.futvivosk.com/global/nba12/index.m3u8?token=a5a710aeb77fb24bd0f4813d9ad6466bfd38edb7-79-1798444815-1798390815",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-34",
-      "title": "Los Angeles Clippers vs Philadelphia 76ers",
-      "slug": "los-angeles-clippers-vs-philadelphia-76ers",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "NBA",
-        "category": "Football",
-        "teamA": "Los Angeles Clippers",
-        "teamB": "Philadelphia 76ers",
-        "startTimeIST": "2026-12-28 08:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://khala.futvivosk.com/global/nba11/index.m3u8?token=61740aa741d3562f887ec5ed50e9f60e4fd6f4b7-5f-1798444814-1798390814",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel25.flv",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-37",
-      "title": "Sydney FC vs Macarthur FC",
-      "slug": "sydney-fc-vs-macarthur-fc",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "A-League Men",
-        "category": "Football",
-        "teamA": "Sydney FC",
-        "teamB": "Macarthur FC",
-        "startTimeIST": "2026-12-28 02:00:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-38",
-      "title": "WWE RAW vs WWE RAW",
-      "slug": "wwe-raw-vs-wwe-raw",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "WWE Monday Night RAW",
-        "category": "Football",
-        "teamA": "WWE RAW",
-        "teamB": "WWE RAW",
-        "startTimeIST": "2026-12-29 07:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV",
-          "type": "hls",
-          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/58315/load-playlist",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://pl.playlist6.space/playlist/58315/simplefuturetower92/caxi",
-          "key": ""
-        },
-        {
-          "title": "SD STREAM BK",
-          "type": "hls",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-39",
-      "title": "JOTKO vs MURADOV",
-      "slug": "jotko-vs-muradov",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "OKTAGON 100",
-        "category": "Football",
-        "teamA": "JOTKO",
-        "teamB": "MURADOV",
-        "startTimeIST": "2026-12-29 11:00:00 PM"
-      },
-      "dashStreams": []
-    },
-    {
-      "id": "monir-40",
-      "title": "WWE NXT vs WWE NXT",
-      "slug": "wwe-nxt-vs-wwe-nxt",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "NXT",
-        "category": "Football",
-        "teamA": "WWE NXT",
-        "teamB": "WWE NXT",
-        "startTimeIST": "2026-12-30 07:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "HD STREAM",
-          "type": "hls",
-          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
-          "key": ""
-        },
-        {
-          "title": "NXT HD",
-          "type": "hls",
-          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8",
-          "key": ""
-        },
-        {
-          "title": "NXT SD",
-          "type": "hls",
-          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8",
-          "key": ""
-        },
-        {
-          "title": "SM IPTV HD",
-          "type": "hls",
-          "url": "https://admin2.formaturamaxi.com.br/wwe.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-41",
-      "title": "YEREVAN vs ARMENIA",
-      "slug": "yerevan-vs-armenia",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Hype Dubai",
-        "category": "Football",
-        "teamA": "YEREVAN",
-        "teamB": "ARMENIA",
-        "startTimeIST": "2026-12-30 11:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "DAZN AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/qmpdzckwa2/out/v1/4d165f326fa043c4a001ba1bf7ad013a/cenc.mpd",
-          "key": "5df5adf50da0ba3a3b74a3897b7fef5b:56932386794d03e1ba97a188b7efb796"
-        }
-      ]
-    },
-    {
-      "id": "monir-42",
-      "title": "DYNAMITE vs DYNAMITE",
-      "slug": "dynamite-vs-dynamite",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "AEW Dynamite",
-        "category": "Football",
-        "teamA": "DYNAMITE",
-        "teamB": "DYNAMITE",
-        "startTimeIST": "2026-12-31 07:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "TSN SPORTS AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd",
-          "key": "66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62"
-        },
-        {
-          "title": "WWE LIVE FHD",
-          "type": "hls",
-          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
-          "key": ""
-        },
-        {
-          "title": "FOX SPORTS ES AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd",
-          "key": "9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426"
-        },
-        {
-          "title": "EUROSPORT - AQ",
-          "type": "dash",
-          "url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
-          "key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
-        },
-        {
-          "title": "AEW TV AQ",
-          "type": "dash",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd",
-          "key": "90ea3ce17c88e287c41edc55f5d08073:99542fa51629e7ece3f934388c0e954d"
-        }
-      ]
-    },
-    {
-      "id": "monir-43",
-      "title": "ONE vs ONE",
-      "slug": "one-vs-one",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "ONE FRIDAY FIGHTS 184",
-        "category": "Football",
-        "teamA": "ONE",
-        "teamB": "ONE",
-        "startTimeIST": "2027-01-01 07:30:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "ONE PPV - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd",
-          "key": "308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d"
-        },
-        {
-          "title": "ONE FIGHT - AQ",
-          "type": "hls",
-          "url": "https://fastly.live.brightcove.com/1870589077269940904/ap-northeast-1/6195549636001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoidTBzYTJxLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjE5NTU0OTYzNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MTk1NTQ5NjM2MDAxIl0sImp0aSI6IjE4NzA1ODkwNzcyNjk5NDA5MDQifQ.lXj1GmSg6qP5Vr089nM3lEvwAspkJUicfhIX0htOsRk/playlist-hls.m3u8",
-          "key": ""
-        },
-        {
-          "title": "BEIN SPORTS AQ",
-          "type": "dash",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-          "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-        }
-      ]
-    },
-    {
-      "id": "monir-44",
-      "title": "SmackDown vs SmackDown",
-      "slug": "smackdown-vs-smackdown",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Friday Night SmackDown",
-        "category": "Football",
-        "teamA": "SmackDown",
-        "teamB": "SmackDown",
-        "startTimeIST": "2027-01-02 07:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "WWE LIVE FHD",
-          "type": "hls",
-          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
-          "key": ""
-        },
-        {
-          "title": "NETFLIX FHD",
-          "type": "hls",
-          "url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
-          "key": ""
-        },
-        {
-          "title": "SMACKDOWN HD",
-          "type": "hls",
-          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8",
-          "key": ""
-        },
-        {
-          "title": "NETFLIX HD",
-          "type": "hls",
-          "url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/2.m3u8",
-          "key": ""
-        },
-        {
-          "title": "SMACKDOWN SD",
-          "type": "hls",
-          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8",
-          "key": ""
-        },
-        {
-          "title": "NETFLIX SD",
-          "type": "hls",
-          "url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8",
-          "key": ""
-        },
-        {
-          "title": "SM IPTV HD",
-          "type": "hls",
-          "url": "https://pz.ekkktb.workers.dev/?q=WWE vs wwe",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-45",
-      "title": "COLLISION vs COLLISION",
-      "slug": "collision-vs-collision",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "AEW COLLISION",
-        "category": "Football",
-        "teamA": "COLLISION",
-        "teamB": "COLLISION",
-        "startTimeIST": "2027-01-03 07:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "FOX SPORTS ES AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd",
-          "key": "8836fb04d62dc64c9f8a39ef8640d5eb:d4f05ce56c5231b7cdf53455bea58621"
-        },
-        {
-          "title": "WWE LIVE FHD",
-          "type": "hls",
-          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
-          "key": ""
-        },
-        {
-          "title": "EUROSPORT - AQ",
-          "type": "dash",
-          "url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
-          "key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
-        },
-        {
-          "title": "AEW TV AQ",
-          "type": "dash",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd",
-          "key": "90ea3ce17c88e287c41edc55f5d08073:99542fa51629e7ece3f934388c0e954d"
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://pl.playlist6.space/playlist/62986/simplefuturetower92/caxi",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-49",
-      "title": "Smaili vs Afakir",
-      "slug": "smaili-vs-afakir",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "GLORY RIVALS 7",
-        "category": "Football",
-        "teamA": "Smaili",
-        "teamB": "Afakir",
-        "startTimeIST": "2027-01-16 11:00:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "GLORY",
-          "type": "dash",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/7hggjh4lik/out/v1/59001e970ee042d3808eca86ca255310/cenc.mpd",
-          "key": "1647b6ecdbd39db5ad18bbbb2287814e:2c18fd2e15cb13c931600e378ab17aa2"
-        },
-        {
-          "title": "FUBO SPORTS AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/y3mtc7phj2/out/v1/a48ab8dfd51c4d1f9a08774b3cd4c49e/cenc.mpd",
-          "key": "fa5e8db5359fc7d1f15207d5de2a3ac4:78a6c0a41972dfdba2145ae0ad4bd681"
-        },
-        {
-          "title": "SD STREAM",
-          "type": "hls",
-          "url": "http://193.47.62.44/hls/JXXX.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-52",
-      "title": "MISFITS vs MISFITS",
-      "slug": "misfits-vs-misfits",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "MISFITS",
-        "category": "Football",
-        "teamA": "MISFITS",
-        "teamB": "MISFITS",
-        "startTimeIST": "2027-01-24 01:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "DAZN AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/cvg6g4xzw3/out/v1/432703ab15534e4185cf069ae3a00427/cenc.mpd",
-          "key": "4b1bd0a6a35c3cceb6b8cdbebf78c6d8:44b31d388a2d8480426cee0b17687ed7"
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/62864/load-playlist",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-53",
-      "title": "Arman Tsarukyan vs Henry Cejudo",
-      "slug": "arman-tsarukyan-vs-henry-cejudo",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "RAF 17",
-        "category": "Football",
-        "teamA": "Arman Tsarukyan",
-        "teamB": "Henry Cejudo",
-        "startTimeIST": "2027-01-24 07:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/1ouapczcbu/1ouapczcbu/cenc.mpd",
-          "key": "bd55173118fc8beea36ac69b96dfceb1:448eef72a4de9c7752c4f5b8e8668eef"
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/62995/load-playlist",
-          "key": ""
-        },
-        {
-          "title": "SD STREAM",
-          "type": "hls",
-          "url": "http://193.47.62.59/hls/DFFFF.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-54",
-      "title": "BKFC vs BKFC",
-      "slug": "bkfc-vs-bkfc",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "BKFSEA BRUISE CRUISE",
-        "category": "Football",
-        "teamA": "BKFC",
-        "teamB": "BKFC",
-        "startTimeIST": "2027-01-24 08:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "FUBO SPORTS - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xtkswns2yn/out/v1/9c348c1bc962495a9420f01ac0964a86/cenc.mpd",
-          "key": "fa5e8db5359fc7d1f15207d5de2a3ac4:78a6c0a41972dfdba2145ae0ad4bd681"
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/62371/load-playlist",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://pl.playlist6.space/playlist/62371/simplefuturetower92/caxi",
-          "key": ""
-        },
-        {
-          "title": "SD STREAM",
-          "type": "hls",
-          "url": "http://193.47.62.44/hls/AGGGA.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-55",
-      "title": "McKenna vs Aleksejevs",
-      "slug": "mckenna-vs-aleksejevs",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Zuffa Boxing 15",
-        "category": "Football",
-        "teamA": "McKenna",
-        "teamB": "Aleksejevs",
-        "startTimeIST": "2027-01-30 08:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "SONYLIV PPV AQ",
-          "type": "dash",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/uz2wyn0jvs/out/v1/e4fc19d35abc4ca39984c42343da4ebc/cenc.mpd",
-          "key": "0165661fe6d22af7019bd82f5c797b9f:8ba65bf101c7275c0a1c5872596857fb"
-        },
-        {
-          "title": "MBC ACTION AQ",
-          "type": "dash",
-          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-action/8ea6ca1108d03e03da5e61372354f5c8/index.mpd",
-          "key": "73d6c44e70d24e09a1c4735bb6e2f696:22f2237a1722bf4d4623346a3ea08b7c"
-        },
-        {
-          "title": "SETANTA SPORTS RU AQ",
-          "type": "hls",
-          "url": "https://hoast-plm.shop/playztv/links.php?id=setanta-kz.m3u8",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/61790/load-playlist",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://pl.playlist6.space/playlist/61790/simplefuturetower92/caxi",
-          "key": ""
-        },
-        {
-          "title": "SONYLIV ENG - AQ",
-          "type": "hls",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796437333~acl=/*~id=06578464938506574017550027032169~hmac=250eec0f7ef294ebabb3681fc122ee0a8dfc45b96ef687ed3c4c2f55943af253",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-56",
-      "title": "DUBOIS vs PARKER",
-      "slug": "dubois-vs-parker",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "QUEENSBERRY",
-        "category": "Football",
-        "teamA": "DUBOIS",
-        "teamB": "PARKER",
-        "startTimeIST": "2027-01-31 01:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "DAZN AQ",
-          "type": "dash",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jvht3mu0x2/out/v1/9fc5552b438e401c87fa4e16453432bd/cenc.mpd",
-          "key": "dcfa62b5f935b7fe033a9e35a69750f7:667791f8b69dc065c70dc65126113891"
-        },
-        {
-          "title": "DAZN ALT AQ",
-          "type": "dash",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/konflgxuwo/out/v1/78ccf226af3d41f59eeb90b1875b982c/cenc.mpd",
-          "key": "7efe4077d52f75e1a37f636a0c131b65:c6e5c4f3055a93ff4ce79b42c19e546c"
-        },
-        {
-          "title": "DAZN HD Live",
-          "type": "hls",
-          "url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61247\\/load-playlist",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/61248/load-playlist",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://pl.playlist6.space/playlist/61248/simplefuturetower92/caxi",
-          "key": ""
-        },
-        {
-          "title": "SD STREAM",
-          "type": "hls",
-          "url": "http://193.47.62.55/hls/KIKIKIAA.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-57",
-      "title": "ENNIS vs KELLY",
-      "slug": "ennis-vs-kelly",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "MatchRoom Boxing",
-        "category": "Football",
-        "teamA": "ENNIS",
-        "teamB": "KELLY",
-        "startTimeIST": "2027-02-28 07:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "DAZN AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/fuqq11fxdp/out/v1/fedadd873ceb4e3eba43361dc51d67e8/cenc.mpd",
-          "key": "5e1e238ed34f8fc18c2f195abc9bac7a:bc05a48d6621d3b7e99a519296d5d55f"
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63069/load-playlist",
-          "key": ""
-        },
-        {
-          "title": "SD STREAM",
-          "type": "hls",
-          "url": "http://193.47.62.50/hls/LOLOLOLOLO.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-58",
-      "title": "Golazo Show vs Golazo Show",
-      "slug": "golazo-show-vs-golazo-show",
-      "cat": "Football",
-      "status": "finished",
-      "event": {
-        "name": "The - Golazo Show",
-        "category": "Football",
-        "teamA": "Golazo Show",
-        "teamB": "Golazo Show",
-        "startTimeIST": "2026-11-26 11:40:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "PARAMOUNT+",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dfwewesw54/out/v1/522359f03dd5411fa96d4fb84375f0df/cenc.mpd",
-          "key": "629217a2952c541bed541053bebb6e79:78329d9e16fd79edd93ff9f7f9c758e8"
-        },
-        {
-          "title": "CBS SPORTS GOLAZO AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-          "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-        }
-      ]
-    },
-    {
-      "id": "monir-59",
-      "title": "ATP vs ATP",
-      "slug": "atp-vs-atp",
-      "cat": "Football",
-      "status": "finished",
-      "event": {
-        "name": "Next Gen ATP Finals",
-        "category": "Football",
-        "teamA": "ATP",
-        "teamB": "ATP",
-        "startTimeIST": "2026-12-13 10:00:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "BEIN SPORTS - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-          "key": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
-        },
-        {
-          "title": "TSN SPORTS AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd",
-          "key": "66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62"
-        },
-        {
-          "title": "SKY TOP EVENT AQ",
-          "type": "dash",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-        },
-        {
-          "title": "SKY TENNIS AQ",
-          "type": "dash",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd",
-          "key": "e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f"
-        },
-        {
-          "title": "TENNIS 2 - AQ",
-          "type": "dash",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bfigtl960n/out/v1/5ba5484550e84681bff2e8ca994266c1/cenc.mpd",
-          "key": "59f50679c9e60963bd0cb6640992aaaa:8685817c4d31f322e08940feeae2855a"
-        },
-        {
-          "title": "SETANTA SPORTS AQ",
-          "type": "hls",
-          "url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8",
-          "key": ""
-        },
-        {
-          "title": "FANCODE [IND]",
-          "type": "hls",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251156_english_hls_691d0d362670550_1ta-di_h264/index.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-62",
-      "title": "Sri Lanka vs Hong Kong",
-      "slug": "sri-lanka-vs-hong-kong",
-      "cat": "Football",
-      "status": "finished",
-      "event": {
-        "name": "ASIA RUGBY",
-        "category": "Football",
-        "teamA": "Sri Lanka",
-        "teamB": "Hong Kong",
-        "startTimeIST": "2026-12-19 03:30:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV",
-          "type": "dash",
-          "url": "https://dice-live-ap.akamaized.net/hdntl=exp=1797757838~acl=*dash%2flive%2f2002000%2f322764-342326%2f*!*dash%2flive%2f2002000-b%2f322764-342326-b%2f*~id=5dca4d75-2bd1-411c-934d-67d827289a4a~data=hdntl,dWlkPUF4dWszZXw3ODZhMzg0ZS01YWQyLTQwMGItYTg3NS0wOWYxMzliMzM2OTEmc3JjPWRnZSZpcD0zNi4yNTUuNDEuMTEwJmV4cD0xNzk3NzU3ODY4JmVpZD0zMjI3NjQmY2lkPWRjZS53b3JsZHJ1Z2J5Jm9pZD0zNzgmdHlwZT1MSVZFJmRhcD0w~hmac=f142a03e490af2559c006dcd66b7ef68c8539b5398956d7ce2282646bc6fb7db/dash/live/2002000/322764-342326/manifest-d.mpd",
-          "key": "5fdcfa712faf42f3859d7899810d30f4:b6542750bc5444a58996352007894849"
-        }
-      ]
-    },
-    {
-      "id": "monir-63",
-      "title": "LAPILUS vs McKEE",
-      "slug": "lapilus-vs-mckee",
-      "cat": "Football",
-      "status": "finished",
-      "event": {
-        "name": "PFL LYON",
-        "category": "Football",
-        "teamA": "LAPILUS",
-        "teamB": "McKEE",
-        "startTimeIST": "2026-12-19 10:00:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "DAZN AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zywvfxxglk/out/v1/d22072d1eb754cf3bab56a1c1efb43e4/cenc.mpd",
-          "key": "311d8ccef9bb25b5a907ec1506248a78:52fb791b59f54ada3d6c5e12937349e4"
-        },
-        {
-          "title": "AD SPORTS EN/AR - AQ",
-          "type": "dash",
-          "url": "https://fawah.pukadis.workers.dev/sps3.starzplayarabia.com/out/v1/95528122fa434bcd948c9ed2e7afabee/index.mpd",
-          "key": "117c29396ec6fd295880013241a466e1:3dfb883251884e66d784111877c44b13"
-        },
-        {
-          "title": "STAN SPORTS AQ (AUS)",
-          "type": "dash",
-          "url": "https://fastlylive.stan.video/out/v1/live/live-6320850B/CENCxALL/timeline.mpd",
-          "key": "fee515861cc63bd8b56c26db1636500f:249af28eb5b627cb6eb623947ba72679"
-        },
-        {
-          "title": "TAPMAD - AQ",
-          "type": "hls",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/62386/load-playlist",
-          "key": ""
-        },
-        {
-          "title": "HD SERVER",
-          "type": "hls",
-          "url": "https://pl.playlist6.space/playlist/62386/simplefuturetower92/caxi",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-64",
-      "title": "Jack Paul vs Cedric Doumbe",
-      "slug": "jack-paul-vs-cedric-doumbe",
-      "cat": "Football",
-      "status": "finished",
-      "event": {
-        "name": "MVP",
-        "category": "Football",
-        "teamA": "Jack Paul",
-        "teamB": "Cedric Doumbe",
-        "startTimeIST": "2026-12-25 01:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "DAZN PPV HD",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi?&.m3u8",
-          "key": ""
-        },
-        {
-          "title": "SERVER 1 HD",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63381/load-playlist-multi?&.m3u8",
-          "key": ""
-        },
-        {
-          "title": "SERVER 2 HD",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63382/load-playlist-multi?&.m3u8",
-          "key": ""
-        },
-        {
-          "title": "SD STREAM",
-          "type": "hls",
-          "url": "http://193.47.62.44/hls/LLLL.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-66",
-      "title": "Bath Rugby vs Leicester Tigers",
-      "slug": "bath-rugby-vs-leicester-tigers",
-      "cat": "Football",
-      "status": "finished",
-      "event": {
-        "name": "Prem Rugby",
-        "category": "Football",
-        "teamA": "Bath Rugby",
-        "teamB": "Leicester Tigers",
-        "startTimeIST": "2026-12-27 11:30:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "TNT SPORTS AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        }
-      ]
-    },
-    {
-      "id": "monir-67",
-      "title": "Ulster Rugby vs Connacht Rugby",
-      "slug": "ulster-rugby-vs-connacht-rugby",
-      "cat": "Football",
-      "status": "finished",
-      "event": {
-        "name": "United Rugby Championship",
-        "category": "Football",
-        "teamA": "Ulster Rugby",
-        "teamB": "Connacht Rugby",
-        "startTimeIST": "2026-12-27 11:30:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "PREMIER SPORTS FHD",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
-        },
-        {
-          "title": "SD STREAM",
-          "type": "hls",
-          "url": "http://193.47.62.44/hls/RPPPA.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-68",
-      "title": "NFL REDZONE vs NFL REDZONE",
-      "slug": "nfl-redzone-vs-nfl-redzone",
-      "cat": "Football",
-      "status": "finished",
-      "event": {
-        "name": "NFL | NFL REDZONE",
-        "category": "Football",
-        "teamA": "NFL REDZONE",
-        "teamB": "NFL REDZONE",
-        "startTimeIST": "2026-12-27 11:55:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "REDZONE - AQ",
-          "type": "dash",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
-          "key": "85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b"
-        },
-        {
-          "title": "REDZONE FHD",
-          "type": "dash",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ym9kbji9jh/out/v1/fddb9964cee64f9a9f5bd97bf0ad668e/cenc.mpd?",
-          "key": "f60169a33f5c94aca22d7d93079bbfa1:888e18968c39f6e3b7fcada59b87e857"
-        },
-        {
-          "title": "RedZone - Week 16",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3vcrspaelo/out/v1/4b0ab5d8d6574e47b578f1d4e97ec096/cenc.mpd",
-          "key": "1e12b6e197572af405ba509abcb5d8c2:35010e0ac1e09b1dccbd343820e84079"
-        },
-        {
-          "title": "NFL Konferenz - Week 15",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
-        },
-        {
-          "title": "SM IPTV NFL REDZONE",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63490/load-playlist-multi?&.m3u8",
-          "key": ""
-        },
-        {
-          "title": "SERVER 1 HD [USA]",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63468/load-playlist-multi?&.m3u8",
-          "key": ""
-        },
-        {
-          "title": "SERVER 2 HD [USA]",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63469/load-playlist-multi?&.m3u8",
-          "key": ""
-        },
-        {
-          "title": "SERVER 3 HD [USA]",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/63470/load-playlist-multi?&.m3u8",
-          "key": ""
-        },
-        {
-          "title": "NFL NETWORK HD",
-          "type": "hls",
-          "url": "https://chatgpt.hereisman.net/playlist/54923/load-playlist?",
-          "key": ""
         }
       ]
     }
