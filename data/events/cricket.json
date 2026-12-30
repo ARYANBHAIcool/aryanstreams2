@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/30/2026, 5:16:56 AM IST",
+  "last_updated": "12/30/2026, 10:42:07 AM IST",
   "source": "AryanStreams Official Feed",
   "events": [
     {
@@ -24,8 +24,8 @@
         {
           "title": "WILLOW - AQ",
           "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9qbt7fdfzu/out/v1/d57e990b9ac146b1a45960514f7c5b87/cenc.mpd",
-          "key": "03924ce20f5f349c7744f18ebf042faf:ff127f11989b46eff87bf68fa2ff54c0"
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ndgwfbyjud/out/v1/ae7220b5ac7b4468913ccc11c0b33d68/cenc.mpd",
+          "key": "2c19d0298c5dce45b32cd36b1d70e2c9:834a97a8263018b96da3449e2ffb07ef"
         },
         {
           "title": "TNT SPORTS - AQ",
@@ -42,8 +42,8 @@
         {
           "title": "WILLOW - ALT",
           "type": "dash",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9qbt7fdfzu/out/v1/d57e990b9ac146b1a45960514f7c5b87/cenc.mpd",
-          "key": "03924ce20f5f349c7744f18ebf042faf:ff127f11989b46eff87bf68fa2ff54c0"
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ndgwfbyjud/out/v1/ae7220b5ac7b4468913ccc11c0b33d68/cenc.mpd",
+          "key": "2c19d0298c5dce45b32cd36b1d70e2c9:834a97a8263018b96da3449e2ffb07ef"
         },
         {
           "title": "TEN SPORTS HD",
@@ -293,150 +293,6 @@
         "endTimeIST": "2027-01-08 01:30:04 IST"
       },
       "dashStreams": []
-    },
-    {
-      "id": "monir-61",
-      "title": "India vs Zimbabwe",
-      "slug": "india-vs-zimbabwe",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "One Day International",
-        "category": "Cricket",
-        "teamA": "India",
-        "teamB": "Zimbabwe",
-        "startTimeIST": "2027-01-03 02:30:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=25ccd16d3802ecb219acb37f2465659105864ef9-0d-1798614008-1798560008",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-62",
-      "title": "Akcel United Kabul vs Kandahar Warriors",
-      "slug": "akcel-united-kabul-vs-kandahar-warriors",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Afghanistan Premier League",
-        "category": "Cricket",
-        "teamA": "Akcel United Kabul",
-        "teamB": "Kandahar Warriors",
-        "startTimeIST": "2027-01-07 09:30:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-63",
-      "title": "Royal Challengers Bengaluru vs Mumbai Indians",
-      "slug": "royal-challengers-bengaluru-vs-mumbai-indians",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Women's Premier League",
-        "category": "Cricket",
-        "teamA": "Royal Challengers Bengaluru",
-        "teamB": "Mumbai Indians",
-        "startTimeIST": "2027-01-14 08:00:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-64",
-      "title": "Delhi Capitals vs Royal Challengers Bengaluru",
-      "slug": "delhi-capitals-vs-royal-challengers-bengaluru",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Women's Premier League",
-        "category": "Cricket",
-        "teamA": "Delhi Capitals",
-        "teamB": "Royal Challengers Bengaluru",
-        "startTimeIST": "2027-01-16 08:00:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-67",
-      "title": "Sunrisers Eastern Cape vs Pretoria Capitals",
-      "slug": "sunrisers-eastern-cape-vs-pretoria-capitals",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "SA20 league",
-        "category": "Cricket",
-        "teamA": "Sunrisers Eastern Cape",
-        "teamB": "Pretoria Capitals",
-        "startTimeIST": "2027-01-17 07:30:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "SM IPTV Live",
-          "type": "hls",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-79",
-      "title": "D3 Trophy T20 vs D3 Trophy T20",
-      "slug": "d3-trophy-t20-vs-d3-trophy-t20",
-      "cat": "Cricket",
-      "status": "finished",
-      "event": {
-        "name": "D3 Trophy T20 2026",
-        "category": "Cricket",
-        "teamA": "D3 Trophy T20",
-        "teamB": "D3 Trophy T20",
-        "startTimeIST": "2026-12-29 06:30:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "T SPORTS - AQ",
-          "type": "hls",
-          "url": "http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8",
-          "key": ""
-        },
-        {
-          "title": "T SPORTS FHD",
-          "type": "hls",
-          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
-          "key": ""
-        },
-        {
-          "title": "T SPORTS HD",
-          "type": "hls",
-          "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-          "key": ""
-        }
-      ]
     },
     {
       "id": "amzn1.dv.gti.67c9b709-4463-4b32-b1df-2c9d87d7896d",
