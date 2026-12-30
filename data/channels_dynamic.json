@@ -1,7 +1,7 @@
 {
-  "last_updated": "12/30/2026, 6:27:04 PM IST",
+  "last_updated": "12/31/2026, 1:37:18 AM IST",
   "channel_count": 80,
-  "event_count": 12,
+  "event_count": 61,
   "channels": {
     "prime": {
       "type": "mpd",
@@ -652,7 +652,7 @@
     },
     "3320": {
       "title": "D3 T20 Trophy",
-      "status": "live",
+      "status": "upcoming",
       "streams": [
         {
           "stream_id": "t_sports_hd_0",
@@ -672,55 +672,309 @@
         }
       ]
     },
-    "3324": {
-      "title": "South Africa Women vs India Women",
+    "3354": {
+      "title": "Coventry City vs Brentford",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "fubo_sports___aq_0",
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gwidty3lfs/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd",
+          "kid": "75237e560e9392f5e515f6b002443789",
+          "key": "2bb293a9e3f093500afa778031b6ddab"
+        },
+        {
+          "stream_id": "sky_sport_pl___aq_1",
+          "title": "SKY SPORT PL - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd",
+          "kid": "e8d550a86ee5c31e6b62f5fa287db43d",
+          "key": "11184b37c42d384033b966dbea535b4f"
+        }
+      ]
+    },
+    "3355": {
+      "title": "Crystal Palace vs Bournemouth",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "fubo_sports___aq_0",
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tsfm6c7mia/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd",
+          "kid": "6af7dc06a03cb7b57e5a6ad97a2b88e0",
+          "key": "0a86b46d6b8a5cfbdec57f22bbd741b2"
+        }
+      ]
+    },
+    "3356": {
+      "title": "Fulham vs Arsenal",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "fubo_sports___aq_0",
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a5dd6n91il/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
+          "kid": "6a3e17a0b165805f692b4bdad4bb5a77",
+          "key": "d41e00acf4f2a82209101ead1adbe461"
+        }
+      ]
+    },
+    "3357": {
+      "title": "Manchester United vs Sunderland",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "fubo_sports___aq_0",
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
+          "kid": "e09a0900100e5ac77d4adb45a602a86b",
+          "key": "7da511a38053d3e150d38f47ac7d8298"
+        }
+      ]
+    },
+    "3358": {
+      "title": "Newcastle United vs Nottingham Forest",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "fubo_sports___aq_0",
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cqxvfyz0q9/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
+          "kid": "4e7e43bf9b8d08b84f9f4bd0e5fb1441",
+          "key": "d0a649a7c6289044e747d0c93a22d774"
+        },
+        {
+          "stream_id": "sky_sport_pl___aq_1",
+          "title": "SKY SPORT PL - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1kw2e0yi13/out/v1/575f67f6b552422dba30742c7f965bcb/cenc.mpd",
+          "kid": "8cd50695fb14e27dfd8908637f1da467",
+          "key": "2bbe80619ec5e303ef1b79781bf3b757"
+        }
+      ]
+    },
+    "3359": {
+      "title": "Aston Villa vs Liverpool FC",
       "status": "upcoming",
       "streams": [
         {
-          "stream_id": "willow___aq_0",
-          "title": "WILLOW - AQ",
+          "stream_id": "fubo_sports___aq_0",
+          "title": "FUBO SPORTS - AQ",
           "type": "mpd",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd",
-          "kid": "be6c318b606777398d364144d1242338",
-          "key": "5135a0da31b6eb9da57a52744164f681"
-        },
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
+          "kid": "42f72c025dd53039244adc13b7e31dad",
+          "key": "a7bd941a19f6dd14f3004a623a6ad3a1"
+        }
+      ]
+    },
+    "coventry-city-vs-brentford": {
+      "title": "Coventry City vs Brentford",
+      "status": "live",
+      "streams": [
         {
-          "stream_id": "willow___alt_1",
-          "title": "WILLOW - ALT",
+          "stream_id": "fubo_sports___aq_0",
+          "title": "FUBO SPORTS - AQ",
           "type": "mpd",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd",
-          "kid": "be6c318b606777398d364144d1242338",
-          "key": "5135a0da31b6eb9da57a52744164f681"
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gwidty3lfs/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd",
+          "kid": "75237e560e9392f5e515f6b002443789",
+          "key": "2bb293a9e3f093500afa778031b6ddab"
         },
         {
-          "stream_id": "a_sports_hd_2",
-          "title": "A SPORTS HD",
-          "type": "m3u8",
-          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "kid": "",
-          "key": ""
+          "stream_id": "sky_sport_pl___aq_1",
+          "title": "SKY SPORT PL - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd",
+          "kid": "e8d550a86ee5c31e6b62f5fa287db43d",
+          "key": "11184b37c42d384033b966dbea535b4f"
+        }
+      ]
+    },
+    "coventrycityvsbrentford": {
+      "title": "Coventry City vs Brentford",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "fubo_sports___aq_0",
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gwidty3lfs/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd",
+          "kid": "75237e560e9392f5e515f6b002443789",
+          "key": "2bb293a9e3f093500afa778031b6ddab"
         },
         {
-          "stream_id": "hotstar_hin___in_3",
-          "title": "HOTSTAR HIN - IN",
-          "type": "m3u8",
-          "url": "https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026/master_ap.m3u8?hdnea=exp=1798644611~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026~ttl=86400~type=free~data=ip=NOrJDKLYnuVYuRUe1zZTb2-userid=E2ob5flyPbOSgLs3SfSJOx5Mj8XbJLxAFanDxAGaJ1UW-did=ttvXe02vjJc-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=0052f7b39f65a02da4b1c44419d9c153a4467ac38ecad2a4b068e96b26ffa308",
-          "kid": "",
-          "key": ""
+          "stream_id": "sky_sport_pl___aq_1",
+          "title": "SKY SPORT PL - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd",
+          "kid": "e8d550a86ee5c31e6b62f5fa287db43d",
+          "key": "11184b37c42d384033b966dbea535b4f"
+        }
+      ]
+    },
+    "crystal-palace-vs-bournemouth": {
+      "title": "Crystal Palace vs Bournemouth",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "fubo_sports___aq_0",
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tsfm6c7mia/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd",
+          "kid": "6af7dc06a03cb7b57e5a6ad97a2b88e0",
+          "key": "0a86b46d6b8a5cfbdec57f22bbd741b2"
+        }
+      ]
+    },
+    "crystalpalacevsbournemouth": {
+      "title": "Crystal Palace vs Bournemouth",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "fubo_sports___aq_0",
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tsfm6c7mia/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd",
+          "kid": "6af7dc06a03cb7b57e5a6ad97a2b88e0",
+          "key": "0a86b46d6b8a5cfbdec57f22bbd741b2"
+        }
+      ]
+    },
+    "fulham-vs-arsenal": {
+      "title": "Fulham vs Arsenal",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "fubo_sports___aq_0",
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a5dd6n91il/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
+          "kid": "6a3e17a0b165805f692b4bdad4bb5a77",
+          "key": "d41e00acf4f2a82209101ead1adbe461"
+        }
+      ]
+    },
+    "fulhamvsarsenal": {
+      "title": "Fulham vs Arsenal",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "fubo_sports___aq_0",
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a5dd6n91il/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
+          "kid": "6a3e17a0b165805f692b4bdad4bb5a77",
+          "key": "d41e00acf4f2a82209101ead1adbe461"
+        }
+      ]
+    },
+    "manchester-united-vs-sunderland": {
+      "title": "Manchester United vs Sunderland",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "fubo_sports___aq_0",
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
+          "kid": "e09a0900100e5ac77d4adb45a602a86b",
+          "key": "7da511a38053d3e150d38f47ac7d8298"
+        }
+      ]
+    },
+    "manchesterunitedvssunderland": {
+      "title": "Manchester United vs Sunderland",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "fubo_sports___aq_0",
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
+          "kid": "e09a0900100e5ac77d4adb45a602a86b",
+          "key": "7da511a38053d3e150d38f47ac7d8298"
+        }
+      ]
+    },
+    "newcastle-united-vs-nottingham-forest": {
+      "title": "Newcastle United vs Nottingham Forest",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "fubo_sports___aq_0",
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cqxvfyz0q9/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
+          "kid": "4e7e43bf9b8d08b84f9f4bd0e5fb1441",
+          "key": "d0a649a7c6289044e747d0c93a22d774"
         },
         {
-          "stream_id": "hotstar_eng___in_4",
-          "title": "HOTSTAR ENG - IN",
-          "type": "m3u8",
-          "url": "https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026/master_ap.m3u8?a=ns&hdnea=exp=1798644621~acl=/hls/live/2123181/inallow-indvssa-2026/eng/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026~ttl=86400~type=free~data=ip=6ieWHcASKohlQQgb3vas1P-userid=k0AmaRho544WTJeq7s4mVOe1tLKrdCweWL5EpCFBviGg-did=74QTpt8i0CVx3aEDdiOXkq-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=10efc950c4c4f72bb841fde86991383a3b73b923698912010405e33e6c1adf32",
-          "kid": "",
-          "key": ""
+          "stream_id": "sky_sport_pl___aq_1",
+          "title": "SKY SPORT PL - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1kw2e0yi13/out/v1/575f67f6b552422dba30742c7f965bcb/cenc.mpd",
+          "kid": "8cd50695fb14e27dfd8908637f1da467",
+          "key": "2bbe80619ec5e303ef1b79781bf3b757"
+        }
+      ]
+    },
+    "newcastleunitedvsnottinghamforest": {
+      "title": "Newcastle United vs Nottingham Forest",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "fubo_sports___aq_0",
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cqxvfyz0q9/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
+          "kid": "4e7e43bf9b8d08b84f9f4bd0e5fb1441",
+          "key": "d0a649a7c6289044e747d0c93a22d774"
+        },
+        {
+          "stream_id": "sky_sport_pl___aq_1",
+          "title": "SKY SPORT PL - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1kw2e0yi13/out/v1/575f67f6b552422dba30742c7f965bcb/cenc.mpd",
+          "kid": "8cd50695fb14e27dfd8908637f1da467",
+          "key": "2bbe80619ec5e303ef1b79781bf3b757"
+        }
+      ]
+    },
+    "aston-villa-vs-liverpool-fc": {
+      "title": "Aston Villa vs Liverpool FC",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "fubo_sports___aq_0",
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
+          "kid": "42f72c025dd53039244adc13b7e31dad",
+          "key": "a7bd941a19f6dd14f3004a623a6ad3a1"
+        }
+      ]
+    },
+    "astonvillavsliverpoolfc": {
+      "title": "Aston Villa vs Liverpool FC",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "fubo_sports___aq_0",
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
+          "kid": "42f72c025dd53039244adc13b7e31dad",
+          "key": "a7bd941a19f6dd14f3004a623a6ad3a1"
         }
       ]
     },
     "d3-t20-trophy": {
       "title": "D3 T20 Trophy",
-      "status": "live",
+      "status": "upcoming",
       "streams": [
         {
           "stream_id": "t_sports_hd_0",
@@ -742,7 +996,7 @@
     },
     "d3t20trophy": {
       "title": "D3 T20 Trophy",
-      "status": "live",
+      "status": "upcoming",
       "streams": [
         {
           "stream_id": "t_sports_hd_0",
@@ -757,98 +1011,6 @@
           "title": "T SPORTS - LQ",
           "type": "m3u8",
           "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    "south-africa-women-vs-india-women": {
-      "title": "South Africa Women vs India Women",
-      "status": "upcoming",
-      "streams": [
-        {
-          "stream_id": "willow___aq_0",
-          "title": "WILLOW - AQ",
-          "type": "mpd",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd",
-          "kid": "be6c318b606777398d364144d1242338",
-          "key": "5135a0da31b6eb9da57a52744164f681"
-        },
-        {
-          "stream_id": "willow___alt_1",
-          "title": "WILLOW - ALT",
-          "type": "mpd",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd",
-          "kid": "be6c318b606777398d364144d1242338",
-          "key": "5135a0da31b6eb9da57a52744164f681"
-        },
-        {
-          "stream_id": "a_sports_hd_2",
-          "title": "A SPORTS HD",
-          "type": "m3u8",
-          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "stream_id": "hotstar_hin___in_3",
-          "title": "HOTSTAR HIN - IN",
-          "type": "m3u8",
-          "url": "https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026/master_ap.m3u8?hdnea=exp=1798644611~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026~ttl=86400~type=free~data=ip=NOrJDKLYnuVYuRUe1zZTb2-userid=E2ob5flyPbOSgLs3SfSJOx5Mj8XbJLxAFanDxAGaJ1UW-did=ttvXe02vjJc-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=0052f7b39f65a02da4b1c44419d9c153a4467ac38ecad2a4b068e96b26ffa308",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "stream_id": "hotstar_eng___in_4",
-          "title": "HOTSTAR ENG - IN",
-          "type": "m3u8",
-          "url": "https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026/master_ap.m3u8?a=ns&hdnea=exp=1798644621~acl=/hls/live/2123181/inallow-indvssa-2026/eng/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026~ttl=86400~type=free~data=ip=6ieWHcASKohlQQgb3vas1P-userid=k0AmaRho544WTJeq7s4mVOe1tLKrdCweWL5EpCFBviGg-did=74QTpt8i0CVx3aEDdiOXkq-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=10efc950c4c4f72bb841fde86991383a3b73b923698912010405e33e6c1adf32",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    "southafricawomenvsindiawomen": {
-      "title": "South Africa Women vs India Women",
-      "status": "upcoming",
-      "streams": [
-        {
-          "stream_id": "willow___aq_0",
-          "title": "WILLOW - AQ",
-          "type": "mpd",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd",
-          "kid": "be6c318b606777398d364144d1242338",
-          "key": "5135a0da31b6eb9da57a52744164f681"
-        },
-        {
-          "stream_id": "willow___alt_1",
-          "title": "WILLOW - ALT",
-          "type": "mpd",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd",
-          "kid": "be6c318b606777398d364144d1242338",
-          "key": "5135a0da31b6eb9da57a52744164f681"
-        },
-        {
-          "stream_id": "a_sports_hd_2",
-          "title": "A SPORTS HD",
-          "type": "m3u8",
-          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "stream_id": "hotstar_hin___in_3",
-          "title": "HOTSTAR HIN - IN",
-          "type": "m3u8",
-          "url": "https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026/master_ap.m3u8?hdnea=exp=1798644611~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026~ttl=86400~type=free~data=ip=NOrJDKLYnuVYuRUe1zZTb2-userid=E2ob5flyPbOSgLs3SfSJOx5Mj8XbJLxAFanDxAGaJ1UW-did=ttvXe02vjJc-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=0052f7b39f65a02da4b1c44419d9c153a4467ac38ecad2a4b068e96b26ffa308",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "stream_id": "hotstar_eng___in_4",
-          "title": "HOTSTAR ENG - IN",
-          "type": "m3u8",
-          "url": "https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026/master_ap.m3u8?a=ns&hdnea=exp=1798644621~acl=/hls/live/2123181/inallow-indvssa-2026/eng/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026~ttl=86400~type=free~data=ip=6ieWHcASKohlQQgb3vas1P-userid=k0AmaRho544WTJeq7s4mVOe1tLKrdCweWL5EpCFBviGg-did=74QTpt8i0CVx3aEDdiOXkq-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=10efc950c4c4f72bb841fde86991383a3b73b923698912010405e33e6c1adf32",
           "kid": "",
           "key": ""
         }
@@ -1051,6 +1213,1066 @@
           "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
           "kid": "",
           "key": ""
+        }
+      ]
+    },
+    "astonvillavsliverpool": {
+      "title": "Aston Villa vs Liverpool",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "fubo_sports_alt_0",
+          "title": "FUBO SPORTS ALT",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
+          "kid": "42f72c025dd53039244adc13b7e31dad",
+          "key": "a7bd941a19f6dd14f3004a623a6ad3a1"
+        }
+      ]
+    },
+    "coventryvsbrentford": {
+      "title": "Coventry vs Brentford",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "fubo_sports_fhd_0",
+          "title": "FUBO SPORTS FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gwidty3lfs/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd",
+          "kid": "75237e560e9392f5e515f6b002443789",
+          "key": "2bb293a9e3f093500afa778031b6ddab"
+        },
+        {
+          "stream_id": "peacock_hd_1",
+          "title": "PEACOCK HD",
+          "type": "m3u8",
+          "url": "https://chatgpt.hereisman.net/playlist/63693/load-playlist-multi",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "sd_server_2",
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "url": "http://193.47.62.59/hls/GGGGAA.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "dundeeutdvsceltic": {
+      "title": "Dundee Utd vs Celtic",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "premier_sports_fhd_0",
+          "title": "PREMIER SPORTS FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "kid": "1444f4235529f183f0a5a486befe9cdb",
+          "key": "e5e3fec67a1bb3472a2089c8a0a2557f"
+        },
+        {
+          "stream_id": "bein_english_fhd_1",
+          "title": "beIN ENGLISH FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "kid": "7995c724a13748ed970840a8ab5bb9b3",
+          "key": "67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "stream_id": "sportdigital_fussball_2",
+          "title": "SportDigital FussBall",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "kid": "0ad4080cdff8c60b1233b22087f0b340",
+          "key": "285f129c5eca01dd08a5d5a14ad801c8"
+        },
+        {
+          "stream_id": "sd_server_3",
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "url": "http://193.47.62.55/hls/GGGGA.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "estorilvsalverca": {
+      "title": "Estoril vs Alverca",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "link_1_0",
+          "title": "Link 1",
+          "type": "m3u8",
+          "url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "ipswichvschelsea": {
+      "title": "Ipswich vs Chelsea",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "link_1_0",
+          "title": "Link 1",
+          "type": "m3u8",
+          "url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "manutdvssunderland": {
+      "title": "Man Utd vs Sunderland",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "peacock_fhd_0",
+          "title": "PEACOCK FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/unuaqaefzh/out/v1/90e3b888c4cc466caefa93fef4dc56ce/cenc.mpd",
+          "kid": "d68c7f2104bcf112d5c66d5d30bf8099",
+          "key": "668c8b5be955906dc8a581d409d822b8"
+        },
+        {
+          "stream_id": "fubo_sports_fhd_1",
+          "title": "FUBO SPORTS FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
+          "kid": "e09a0900100e5ac77d4adb45a602a86b",
+          "key": "7da511a38053d3e150d38f47ac7d8298"
+        },
+        {
+          "stream_id": "dazn_es_fhd_2",
+          "title": "DAZN ES FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/06szdq8yhc/out/v1/3240baa2038f421eaa80209f6f2fcb48/cenc.mpd",
+          "kid": "e84f2600ac46dea2f441189f6fc42ffb",
+          "key": "1f7a5f063f5b811e0f740e4103ede6ba"
+        },
+        {
+          "stream_id": "sky_main_event_hd_3",
+          "title": "SKY MAIN EVENT HD",
+          "type": "m3u8",
+          "url": "https://chatgpt.hereisman.net/playlist/63698/load-playlist-multi",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "peacock_hd_4",
+          "title": "PEACOCK HD",
+          "type": "m3u8",
+          "url": "https://chatgpt.hereisman.net/playlist/63697/load-playlist-multi",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "sd_server_5",
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "url": "http://193.47.62.59/hls/UUUU.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "newcastlevsforest": {
+      "title": "Newcastle vs Forest",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "fubo_sports_fhd_0",
+          "title": "FUBO SPORTS FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cqxvfyz0q9/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
+          "kid": "4e7e43bf9b8d08b84f9f4bd0e5fb1441",
+          "key": "d0a649a7c6289044e747d0c93a22d774"
+        },
+        {
+          "stream_id": "sky_sports_pl_fhd_1",
+          "title": "SKY SPORTS PL FHD",
+          "type": "mpd",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hyp8tlzaqp/out/v1/995e12d465c24be991d3be61d911f3b5/cenc.mpd",
+          "kid": "8cd50695fb14e27dfd8908637f1da467",
+          "key": "2bbe80619ec5e303ef1b79781bf3b757"
+        },
+        {
+          "stream_id": "peacock_hd_2",
+          "title": "PEACOCK HD",
+          "type": "m3u8",
+          "url": "https://chatgpt.hereisman.net/playlist/63695/load-playlist-multi",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "arena_4_premium_fhd_3",
+          "title": "ARENA 4 PREMIUM FHD",
+          "type": "mpd",
+          "url": "https://webtvstream.bhtelecom.ba/hls15/as_premium4.mpd",
+          "kid": "c18b6aa739be4c0b774605fcfb5d6b68",
+          "key": "e41c3a6f7532b2e3a828d9580124c89d"
+        },
+        {
+          "stream_id": "sd_server_4",
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "url": "http://193.47.62.44/hls/UUUUD.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "rangersvsdundee": {
+      "title": "Rangers vs Dundee",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "hd_server_0",
+          "title": "HD SERVER",
+          "type": "m3u8",
+          "url": "https://play.lacrima2000.com/live/a45559c72e61e031.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "sd_server_1",
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "url": "http://193.47.62.59/hls/GGGG.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "auburnvslouisville": {
+      "title": "Auburn vs Louisville",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "tsn_3_fhd_0",
+          "title": "TSN 3 FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "kid": "d3250252765347a0c2603c6cb4869f8c",
+          "key": "0c19319460da7e9ed816db46ce839b37"
+        }
+      ]
+    },
+    "golfeventosvsgolfeventos": {
+      "title": "GOLF EVENTOS vs GOLF EVENTOS",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "sky_golf_fhd_0",
+          "title": "SKY GOLF FHD",
+          "type": "mpd",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd",
+          "kid": "5583887653a2df2531c22aa784c3f5fc",
+          "key": "ab47a175b1912a7985daab1ac3ea160a"
+        },
+        {
+          "stream_id": "sky_golf_alt_1",
+          "title": "SKY GOLF ALT",
+          "type": "mpd",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd",
+          "kid": "5583887653a2df2531c22aa784c3f5fc",
+          "key": "ab47a175b1912a7985daab1ac3ea160a"
+        },
+        {
+          "stream_id": "sd_server_2",
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "url": "http://193.47.62.59/hls/UUUU.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "kentuckyvspennstate": {
+      "title": "Kentucky vs Penn State",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "link_1_0",
+          "title": "Link 1",
+          "type": "m3u8",
+          "url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "aplvsapl": {
+      "title": "APL vs APL",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "link_1_0",
+          "title": "Link 1",
+          "type": "m3u8",
+          "url": "ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "ausvsnz": {
+      "title": "AUS vs NZ",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "tnt_sports_fhd_0",
+          "title": "TNT SPORTS FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "stream_id": "fancode_fhd_1",
+          "title": "FANCODE FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "stream_id": "ptv_sports_hd_2",
+          "title": "PTV SPORTS HD",
+          "type": "m3u8",
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "tapmad_fhd_3",
+          "title": "TAPMAD FHD",
+          "type": "m3u8",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "ten_sports_hd_4",
+          "title": "TEN SPORTS HD",
+          "type": "m3u8",
+          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "sd_server_5",
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "url": "http://193.47.62.44/hls/55666.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "d3t20vsd3t20": {
+      "title": "D3 T20 vs D3 T20",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "t_sports_hd_0",
+          "title": "T SPORTS HD",
+          "type": "m3u8",
+          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "t_sports_sd_1",
+          "title": "T SPORTS SD",
+          "type": "m3u8",
+          "url": "http://80.97.161.64/r/d3/master.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "indvszim": {
+      "title": "IND vs ZIM",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "link_1_0",
+          "title": "Link 1",
+          "type": "m3u8",
+          "url": "ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "savseng": {
+      "title": "SA vs ENG",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "willow_fhd_0",
+          "title": "WILLOW FHD",
+          "type": "mpd",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd",
+          "kid": "551d644ba3f2a7337b1b6d3b742d8f3a",
+          "key": "ef8a6564b358704c6f79fd2c3f97de8e"
+        },
+        {
+          "stream_id": "fancode_fhd_1",
+          "title": "FANCODE FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "kid": "59410808ba6e9198106152d447b84b3b",
+          "key": "06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "stream_id": "willow_alt_2",
+          "title": "WILLOW ALT",
+          "type": "mpd",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd",
+          "kid": "551d644ba3f2a7337b1b6d3b742d8f3a",
+          "key": "ef8a6564b358704c6f79fd2c3f97de8e"
+        },
+        {
+          "stream_id": "sky_cricket_fhd_3",
+          "title": "SKY CRICKET FHD",
+          "type": "m3u8",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "tapmad_fhd_4",
+          "title": "TAPMAD FHD",
+          "type": "m3u8",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "a_sports_hd_5",
+          "title": "A SPORTS HD",
+          "type": "m3u8",
+          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "sd_server_6",
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "url": "http://193.47.62.44/hls/55666.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "strvssta": {
+      "title": "STR vs STA",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "willow_fhd_0",
+          "title": "WILLOW FHD",
+          "type": "mpd",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd",
+          "kid": "ccc70ca9d3515c4d4328cc818c29e9f2",
+          "key": "e9f52066542deab0ed9c5fa3a94d1bc9"
+        },
+        {
+          "stream_id": "fancode_fhd_1",
+          "title": "FANCODE FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "stream_id": "willow_alt_2",
+          "title": "WILLOW ALT",
+          "type": "mpd",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd",
+          "kid": "ccc70ca9d3515c4d4328cc818c29e9f2",
+          "key": "e9f52066542deab0ed9c5fa3a94d1bc9"
+        },
+        {
+          "stream_id": "ptv_sports_hd_3",
+          "title": "PTV SPORTS HD",
+          "type": "m3u8",
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "eurosport_hd_4",
+          "title": "EUROSPORT HD",
+          "type": "m3u8",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "ten_sports_hd_5",
+          "title": "TEN SPORTS HD",
+          "type": "m3u8",
+          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "sd_server_6",
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "url": "http://193.47.62.44/hls/55666.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "centralcoastvsmelbournecity": {
+      "title": "Central Coast vs Melbourne City",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "link_1_0",
+          "title": "Link 1",
+          "type": "m3u8",
+          "url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "islvsisl": {
+      "title": "ISL vs ISL",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "sonyliv__eng__0",
+          "title": "SonyLiv (ENG)",
+          "type": "m3u8",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive2212/ENG/std_lrh-800300010.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "sonyliv__hin__1",
+          "title": "SonyLiv (HIN)",
+          "type": "m3u8",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive2212/HIN/std_lrh-800300010.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "sonyliv__ben__2",
+          "title": "SonyLiv (BEN)",
+          "type": "m3u8",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/footlive2212/BEN/std_lrh-800300010.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "sd_server_3",
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "url": "http://193.47.62.41/hls/FTTTAAAAAA.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "aewvsaew": {
+      "title": "AEW vs AEW",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "tsn_sports_fhd_0",
+          "title": "TSN SPORTS FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+          "kid": "85b277daf5aae05833fe43a68f587968",
+          "key": "d52d7e9bc0bcd98787efd547ac91eca0"
+        },
+        {
+          "stream_id": "fox_sports_fhd_1",
+          "title": "FOX SPORTS FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd",
+          "kid": "9f327d24c66fbd84e15ab5c9ead7c7a4",
+          "key": "83837185529c0c4048f81386c2d36426"
+        }
+      ]
+    },
+    "bullsvsceltic": {
+      "title": "Bulls vs Celtic",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "link_1_0",
+          "title": "Link 1",
+          "type": "m3u8",
+          "url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "formula1vsformula1": {
+      "title": "Formula 1 vs Formula 1",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "tsn_sports_fhd_0",
+          "title": "TSN SPORTS FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "kid": "14eeabf30c14b7fbf3008c03099ce011",
+          "key": "17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "stream_id": "sky_sports_f1_de_1",
+          "title": "SKY SPORTS F1 DE",
+          "type": "mpd",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd",
+          "kid": "0d7d09d646a2a4edd51b87563abe77a3",
+          "key": "a1e63461298a129daa947f42cbad4aa2"
+        },
+        {
+          "stream_id": "fancode_fhd_2",
+          "title": "FANCODE FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "kid": "59410808ba6e9198106152d447b84b3b",
+          "key": "06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "stream_id": "sportv_br_fhd_3",
+          "title": "SporTV BR FHD",
+          "type": "mpd",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd",
+          "kid": "902e5ec0e3d05e665daa32fc23f4f59e",
+          "key": "7b2322a273843921a43e2c61dac7cae3"
+        },
+        {
+          "stream_id": "sky_sports_f1_hd_4",
+          "title": "SKY SPORTS F1 HD",
+          "type": "m3u8",
+          "url": "https://chatgpt.hereisman.net/playlist/61789/load-playlist-multi",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "sportscast_fhd_5",
+          "title": "SportsCast FHD",
+          "type": "m3u8",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/0400e58f-ee78-49df-8011-e7f15379000f/master.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "hd_server_6",
+          "title": "HD SERVER",
+          "type": "m3u8",
+          "url": "https://admin2.formaturamaxi.com.br/f1.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "sd_server_7",
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "url": "http://193.47.62.44/hls/LOLOLOLO.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "ptv_sports_hd_8",
+          "title": "PTV SPORTS HD",
+          "type": "m3u8",
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "sky_f1__italy__9",
+          "title": "SKY F1 (ITALY)",
+          "type": "mpd",
+          "url": "https://g006-lin-it-cmaf-prd-ak.pcdn07.cssott02.com/v~a-0-0_e~1791804090_s~35174801-9c9a-4ac6-8180-bcceaba6c98a_u~fe3b84cbbdf5bc565dd1012e5306ba8dc943c4ee57b1c5b2555a972552c5c85df5468f3aaf797d103da27a492f48c64a_l~70_x~743ee2be13010752947f25f2eda5b1b044b9c8690dcbb5f1493a82650dd39ca2/nowitlin2/Content/CMAF_CTR_H1/Live/channel(GmNkZkEhHwZyLEqoafQKOFLW)/master_2hr-all.mpd",
+          "kid": "1118d83348830358060d408a72f56f29",
+          "key": "648378946f2f70f43af47ff9bf3e329b"
+        }
+      ]
+    },
+    "jazzvsknick": {
+      "title": "Jazz vs Knick",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "link_1_0",
+          "title": "Link 1",
+          "type": "m3u8",
+          "url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "motogpvsmotogp": {
+      "title": "MotoGP vs MotoGP",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "tnt_sports_fhd_0",
+          "title": "TNT SPORTS FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "kid": "f3df7843080ae743bf865dc5fdf64c68",
+          "key": "567c863bc12eb74788ea74888c042e1b"
+        },
+        {
+          "stream_id": "fancode_fhd_1",
+          "title": "FANCODE FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "82dfca238e8c4b430a3269db71965db9",
+          "key": "a00b28caf4ac628e77a553d440c0ddca"
+        },
+        {
+          "stream_id": "sky_sport_mix_fhd_2",
+          "title": "SKY SPORT MIX FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
+          "key": "a883237ef30932b731f71aa59a0805c0"
+        },
+        {
+          "stream_id": "sky_top_event_fhd_3",
+          "title": "SKY TOP EVENT FHD",
+          "type": "mpd",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "kid": "368bd4ebe301406897324bc777650411",
+          "key": "69d27c2c2b7de927d67aacc973259901"
+        },
+        {
+          "stream_id": "motogp_fhd_4",
+          "title": "MotoGP FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/wjeweupwyc/out/v1/8197c8e055c94a868623653ac55c10bf/cenc.mpd",
+          "kid": "e03f302ec4dabcccca82cc9f76731ec9",
+          "key": "53ea1027d2bf2893a552cf15bc0366de"
+        },
+        {
+          "stream_id": "fancode_sd_5",
+          "title": "FANCODE SD",
+          "type": "mpd",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd",
+          "kid": "286eb7dc538143790fa9913639531920",
+          "key": "e3f5cb08d14d9e9c08438c673819540f"
+        },
+        {
+          "stream_id": "sd_server_6",
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "url": "http://193.47.62.50/hls/HHHHRAAA.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "onefridayfightsvsonefridayfight": {
+      "title": "One Friday Fights vs One Friday Fight",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "one_fight_fhd_0",
+          "title": "One Fight FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd",
+          "kid": "308006101c8fd0262c0f529319b9c127",
+          "key": "37683aadc75b1450efa82d62c647984d"
+        }
+      ]
+    },
+    "pistonsvspelican": {
+      "title": "Pistons vs Pelican",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "link_1_0",
+          "title": "Link 1",
+          "type": "m3u8",
+          "url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "raptorsvswizard": {
+      "title": "Raptors vs Wizard",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "link_1_0",
+          "title": "Link 1",
+          "type": "m3u8",
+          "url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "smackdownvssmackdown": {
+      "title": "SmackDown vs SmackDown",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "usa_tv_fhd_0",
+          "title": "USA TV FHD",
+          "type": "mpd",
+          "url": "https://vi-cache01.atnicdn.com/live/edsche/viya_usa_hd/dash/viya_usa_hd.mpd",
+          "kid": "66aa6165514229672eab79ab362334ef",
+          "key": "7450daee7d7344e9fc7bcdb9b551298f"
+        },
+        {
+          "stream_id": "smack_hd_1",
+          "title": "SMACK HD",
+          "type": "m3u8",
+          "url": "https://chatgpt.hereisman.net/playlist/61171/load-playlist",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "sd_server_2",
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "url": "http://193.47.62.44/hls/kyyyA.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "sunsvs76er": {
+      "title": "Suns vs 76er",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "link_1_0",
+          "title": "Link 1",
+          "type": "m3u8",
+          "url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "utahvsmiamihurricane": {
+      "title": "Utah vs Miami Hurricane",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "link_1_0",
+          "title": "Link 1",
+          "type": "m3u8",
+          "url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "warriorsvsrocket": {
+      "title": "Warriors vs Rocket",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "link_1_0",
+          "title": "Link 1",
+          "type": "m3u8",
+          "url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "wwenxtvswwenxt": {
+      "title": "WWE NXT vs WWE NXT",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "wwe_nxt_hd_0",
+          "title": "WWE NXT HD",
+          "type": "m3u8",
+          "url": "https://navidrome.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "wwe_nxt_alt_1",
+          "title": "WWE NXT ALT",
+          "type": "m3u8",
+          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "wwe_nxt_hd_2",
+          "title": "WWE NXT HD",
+          "type": "m3u8",
+          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "hd_server_3",
+          "title": "HD SERVER",
+          "type": "m3u8",
+          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "wwerawvswweraw": {
+      "title": "WWE RAW vs WWE RAW",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "wwe_raw_hd_0",
+          "title": "WWE RAW HD",
+          "type": "m3u8",
+          "url": "https://chatgpt.hereisman.net/playlist/62654/load-playlist",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "wwe_raw_hd__1",
+          "title": "WWE RAW HD+",
+          "type": "m3u8",
+          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "sd_server_2",
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "url": "http://193.47.62.41/hls/KKKKf.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "wwe_raw_hd_3",
+          "title": "WWE RAW HD",
+          "type": "m3u8",
+          "url": "https://raw.githubusercontent.com/athenapanda26/hls/refs/heads/main/raw.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "server_1_4",
+          "title": "SERVER 1",
+          "type": "m3u8",
+          "url": "https://melancholy.fromthyheart.site/dailymotion/live/playlist/5.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "yrodriguezvssgarcia": {
+      "title": "Y. Rodriguez vs S. Garcia",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "paramount__fhd_0",
+          "title": "PARAMOUNT+ FHD",
+          "type": "mpd",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/61pvjlznzc/out/v1/46f0da09d2bc42fead033b5743218008/cenc.mpd",
+          "kid": "89254126d4d791c60652a59e70dcffe4",
+          "key": "223bde6ccce31b260323c36bd4cb751f"
+        },
+        {
+          "stream_id": "paramount__es_1",
+          "title": "PARAMOUNT+ ES",
+          "type": "mpd",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zv4fnkrrix/out/v1/5cb72377d0834bb68d7bd178dc413118/cenc.mpd",
+          "kid": "c5c9f6210768fee5b7488b0922bc3cb9",
+          "key": "09b37aa6525f7d5c7509dda304f11c19"
+        },
+        {
+          "stream_id": "paramount__por_2",
+          "title": "PARAMOUNT+ POR",
+          "type": "mpd",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/59tpvr5uek/out/v1/594a532439af49de99b724b76ef5e12e/cenc.mpd",
+          "kid": "aa5816b8fef37a0cbc58cab8180efe20",
+          "key": "ad63fea8e70ac6b4c269bc3589dea84a"
+        },
+        {
+          "stream_id": "tnt_sports_fhd_3",
+          "title": "TNT SPORTS FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "stream_id": "paramount__hd_4",
+          "title": "PARAMOUNT+ HD",
+          "type": "m3u8",
+          "url": "https://chatgpt.hereisman.net/playlist/62473/load-playlist",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "ufc_live_fhd_5",
+          "title": "UFC LIVE FHD",
+          "type": "m3u8",
+          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/24.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "paramount_2_hd_6",
+          "title": "PARAMOUNT+2 HD",
+          "type": "m3u8",
+          "url": "https://chatgpt.hereisman.net/playlist/62466/load-playlist",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "paramount_3_hd_7",
+          "title": "PARAMOUNT+3 HD",
+          "type": "m3u8",
+          "url": "https://chatgpt.hereisman.net/playlist/62471/load-playlist",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "paramount_4_hd_8",
+          "title": "PARAMOUNT+4 HD",
+          "type": "m3u8",
+          "url": "https://chatgpt.hereisman.net/playlist/62472/load-playlist",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "sd_server_9",
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "url": "http://193.47.62.55/hls/lllll.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "ufc_tv_fhd_10",
+          "title": "UFC TV FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd",
+          "kid": "a49085f8da5e65af1efff0edac830b1f",
+          "key": "4659bc58a85c062e3fe0c039a446fe47"
         }
       ]
     }

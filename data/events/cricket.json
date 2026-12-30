@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/30/2026, 6:27:04 PM IST",
+  "last_updated": "12/31/2026, 1:37:18 AM IST",
   "source": "AryanStreams Official Feed",
   "events": [
     {
@@ -7,7 +7,7 @@
       "title": "D3 T20 Trophy",
       "slug": "d3-t20-trophy",
       "cat": "Cricket",
-      "status": "live",
+      "status": "upcoming",
       "event": {
         "name": "Cricket",
         "category": "Cricket",
@@ -17,8 +17,8 @@
         "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
         "teamB": "D3 T20",
         "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "startTimeIST": "2026-12-30 17:30:08 IST",
-        "endTimeIST": "2026-12-30 22:00:11 IST"
+        "startTimeIST": "2026-12-31 12:00:30 IST",
+        "endTimeIST": "2026-12-31 22:00:33 IST"
       },
       "dashStreams": [
         {
@@ -31,57 +31,6 @@
           "title": "T SPORTS - LQ",
           "type": "hls",
           "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "3324",
-      "title": "South Africa Women vs India Women",
-      "slug": "South-Africa-Women-vs-India-Women",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "T20 International, Women",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
-        "teamA": "South Africa Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
-        "teamB": "India Women",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
-        "startTimeIST": "2026-12-30 21:30:03 IST",
-        "endTimeIST": "2026-12-31 01:30:06 IST"
-      },
-      "dashStreams": [
-        {
-          "title": "WILLOW - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd",
-          "key": "be6c318b606777398d364144d1242338:5135a0da31b6eb9da57a52744164f681"
-        },
-        {
-          "title": "WILLOW - ALT",
-          "type": "dash",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd",
-          "key": "be6c318b606777398d364144d1242338:5135a0da31b6eb9da57a52744164f681"
-        },
-        {
-          "title": "A SPORTS HD",
-          "type": "hls",
-          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "key": ""
-        },
-        {
-          "title": "HOTSTAR HIN - IN",
-          "type": "hls",
-          "url": "https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026/master_ap.m3u8?hdnea=exp=1798644611~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026~ttl=86400~type=free~data=ip=NOrJDKLYnuVYuRUe1zZTb2-userid=E2ob5flyPbOSgLs3SfSJOx5Mj8XbJLxAFanDxAGaJ1UW-did=ttvXe02vjJc-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=0052f7b39f65a02da4b1c44419d9c153a4467ac38ecad2a4b068e96b26ffa308",
-          "key": ""
-        },
-        {
-          "title": "HOTSTAR ENG - IN",
-          "type": "hls",
-          "url": "https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026/master_ap.m3u8?a=ns&hdnea=exp=1798644621~acl=/hls/live/2123181/inallow-indvssa-2026/eng/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026~ttl=86400~type=free~data=ip=6ieWHcASKohlQQgb3vas1P-userid=k0AmaRho544WTJeq7s4mVOe1tLKrdCweWL5EpCFBviGg-did=74QTpt8i0CVx3aEDdiOXkq-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=10efc950c4c4f72bb841fde86991383a3b73b923698912010405e33e6c1adf32",
           "key": ""
         }
       ]
@@ -295,6 +244,246 @@
       "dashStreams": []
     },
     {
+      "id": "monir-13",
+      "title": "APL vs APL",
+      "slug": "apl-vs-apl",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Afghanistan Premier League",
+        "category": "Cricket",
+        "teamA": "APL",
+        "teamB": "APL",
+        "startTimeIST": "2027-01-07 09:30:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "ok",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-14",
+      "title": "AUS vs NZ",
+      "slug": "aus-vs-nz",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Trans-Tasman Trophy",
+        "category": "Cricket",
+        "teamA": "AUS",
+        "teamB": "NZ",
+        "startTimeIST": "2027-01-04 05:30:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "TNT SPORTS FHD",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "title": "FANCODE FHD",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "title": "PTV SPORTS HD",
+          "type": "hls",
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "key": ""
+        },
+        {
+          "title": "TAPMAD FHD",
+          "type": "hls",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "key": ""
+        },
+        {
+          "title": "TEN SPORTS HD",
+          "type": "hls",
+          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "key": ""
+        },
+        {
+          "title": "SD SERVER",
+          "type": "hls",
+          "url": "http://193.47.62.44/hls/55666.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-15",
+      "title": "D3 T20 vs D3 T20",
+      "slug": "d3-t20-vs-d3-t20",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "D3 T20 Trophy",
+        "category": "Cricket",
+        "teamA": "D3 T20",
+        "teamB": "D3 T20",
+        "startTimeIST": "2026-12-31 12:30:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "T SPORTS HD",
+          "type": "hls",
+          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
+          "key": ""
+        },
+        {
+          "title": "T SPORTS SD",
+          "type": "hls",
+          "url": "http://80.97.161.64/r/d3/master.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-16",
+      "title": "IND vs ZIM",
+      "slug": "ind-vs-zim",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "One Day International",
+        "category": "Cricket",
+        "teamA": "IND",
+        "teamB": "ZIM",
+        "startTimeIST": "2027-01-03 02:30:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "ok",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-17",
+      "title": "SA vs ENG",
+      "slug": "sa-vs-eng",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Basil D'Oliveira Trophy",
+        "category": "Cricket",
+        "teamA": "SA",
+        "teamB": "ENG",
+        "startTimeIST": "2027-01-03 02:30:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "WILLOW FHD",
+          "type": "dash",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd",
+          "key": "551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e"
+        },
+        {
+          "title": "FANCODE FHD",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "title": "WILLOW ALT",
+          "type": "dash",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd",
+          "key": "551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e"
+        },
+        {
+          "title": "SKY CRICKET FHD",
+          "type": "hls",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8",
+          "key": ""
+        },
+        {
+          "title": "TAPMAD FHD",
+          "type": "hls",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "key": ""
+        },
+        {
+          "title": "A SPORTS HD",
+          "type": "hls",
+          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+          "key": ""
+        },
+        {
+          "title": "SD SERVER",
+          "type": "hls",
+          "url": "http://193.47.62.44/hls/55666.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-18",
+      "title": "STR vs STA",
+      "slug": "str-vs-sta",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Big Bash League",
+        "category": "Cricket",
+        "teamA": "STR",
+        "teamB": "STA",
+        "startTimeIST": "2026-12-31 02:15:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "WILLOW FHD",
+          "type": "dash",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd",
+          "key": "ccc70ca9d3515c4d4328cc818c29e9f2:e9f52066542deab0ed9c5fa3a94d1bc9"
+        },
+        {
+          "title": "FANCODE FHD",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "title": "WILLOW ALT",
+          "type": "dash",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd",
+          "key": "ccc70ca9d3515c4d4328cc818c29e9f2:e9f52066542deab0ed9c5fa3a94d1bc9"
+        },
+        {
+          "title": "PTV SPORTS HD",
+          "type": "hls",
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "key": ""
+        },
+        {
+          "title": "EUROSPORT HD",
+          "type": "hls",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+          "key": ""
+        },
+        {
+          "title": "TEN SPORTS HD",
+          "type": "hls",
+          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "key": ""
+        },
+        {
+          "title": "SD SERVER",
+          "type": "hls",
+          "url": "http://193.47.62.44/hls/55666.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
       "id": "amzn1.dv.gti.67c9b709-4463-4b32-b1df-2c9d87d7896d",
       "title": "England tour of South Africa 2026-27 - 2nd Test - South Africa vs England",
       "slug": "england-tour-of-south-africa-2026-27-2nd-test-south-africa-vs-england",
@@ -317,6 +506,21 @@
       "status": "live",
       "event": {
         "name": "Big Bash League 2026-27 - 16th Match - Hobart Hurricanes vs Melbourne Stars",
+        "category": "Cricket",
+        "teamA": "Team A",
+        "teamB": "Team B",
+        "startTimeIST": ""
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "amzn1.dv.gti.6b774cd4-fd6e-4838-a86f-1e4b497bdf95",
+      "title": "India Women tour of South Africa 2026 - 2nd T20I - South Africa Women vs India Women",
+      "slug": "india-women-tour-of-south-africa-2026-2nd-t20i-south-africa-women-vs-india-women",
+      "cat": "Live Events",
+      "status": "live",
+      "event": {
+        "name": "India Women tour of South Africa 2026 - 2nd T20I - South Africa Women vs India Women",
         "category": "Cricket",
         "teamA": "Team A",
         "teamB": "Team B",
