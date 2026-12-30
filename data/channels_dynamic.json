@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/30/2026, 10:42:08 AM IST",
+  "last_updated": "12/30/2026, 6:27:04 PM IST",
   "channel_count": 80,
   "event_count": 12,
   "channels": {
@@ -552,7 +552,7 @@
   "events": {
     "3116": {
       "title": "Australia vs New Zealand",
-      "status": "live",
+      "status": "upcoming",
       "streams": [
         {
           "stream_id": "willow___aq_0",
@@ -652,7 +652,7 @@
     },
     "3320": {
       "title": "D3 T20 Trophy",
-      "status": "upcoming",
+      "status": "live",
       "streams": [
         {
           "stream_id": "t_sports_hd_0",
@@ -718,117 +718,9 @@
         }
       ]
     },
-    "australia-vs-new-zealand": {
-      "title": "Australia vs New Zealand",
-      "status": "live",
-      "streams": [
-        {
-          "stream_id": "willow___aq_0",
-          "title": "WILLOW - AQ",
-          "type": "mpd",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ndgwfbyjud/out/v1/ae7220b5ac7b4468913ccc11c0b33d68/cenc.mpd",
-          "kid": "2c19d0298c5dce45b32cd36b1d70e2c9",
-          "key": "834a97a8263018b96da3449e2ffb07ef"
-        },
-        {
-          "stream_id": "tnt_sports___aq_1",
-          "title": "TNT SPORTS - AQ",
-          "type": "mpd",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "kid": "69a5aa835a061ce64a630d1046727e40",
-          "key": "d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "stream_id": "fancode___aq_2",
-          "title": "FANCODE - AQ",
-          "type": "mpd",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
-          "key": "f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "stream_id": "willow___alt_3",
-          "title": "WILLOW - ALT",
-          "type": "mpd",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ndgwfbyjud/out/v1/ae7220b5ac7b4468913ccc11c0b33d68/cenc.mpd",
-          "kid": "2c19d0298c5dce45b32cd36b1d70e2c9",
-          "key": "834a97a8263018b96da3449e2ffb07ef"
-        },
-        {
-          "stream_id": "ten_sports_hd_4",
-          "title": "TEN SPORTS HD",
-          "type": "m3u8",
-          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "stream_id": "ptv_sports_hd_5",
-          "title": "PTV SPORTS HD",
-          "type": "m3u8",
-          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    "australiavsnewzealand": {
-      "title": "Australia vs New Zealand",
-      "status": "live",
-      "streams": [
-        {
-          "stream_id": "willow___aq_0",
-          "title": "WILLOW - AQ",
-          "type": "mpd",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ndgwfbyjud/out/v1/ae7220b5ac7b4468913ccc11c0b33d68/cenc.mpd",
-          "kid": "2c19d0298c5dce45b32cd36b1d70e2c9",
-          "key": "834a97a8263018b96da3449e2ffb07ef"
-        },
-        {
-          "stream_id": "tnt_sports___aq_1",
-          "title": "TNT SPORTS - AQ",
-          "type": "mpd",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "kid": "69a5aa835a061ce64a630d1046727e40",
-          "key": "d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "stream_id": "fancode___aq_2",
-          "title": "FANCODE - AQ",
-          "type": "mpd",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
-          "key": "f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "stream_id": "willow___alt_3",
-          "title": "WILLOW - ALT",
-          "type": "mpd",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ndgwfbyjud/out/v1/ae7220b5ac7b4468913ccc11c0b33d68/cenc.mpd",
-          "kid": "2c19d0298c5dce45b32cd36b1d70e2c9",
-          "key": "834a97a8263018b96da3449e2ffb07ef"
-        },
-        {
-          "stream_id": "ten_sports_hd_4",
-          "title": "TEN SPORTS HD",
-          "type": "m3u8",
-          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "stream_id": "ptv_sports_hd_5",
-          "title": "PTV SPORTS HD",
-          "type": "m3u8",
-          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
     "d3-t20-trophy": {
       "title": "D3 T20 Trophy",
-      "status": "upcoming",
+      "status": "live",
       "streams": [
         {
           "stream_id": "t_sports_hd_0",
@@ -850,7 +742,7 @@
     },
     "d3t20trophy": {
       "title": "D3 T20 Trophy",
-      "status": "upcoming",
+      "status": "live",
       "streams": [
         {
           "stream_id": "t_sports_hd_0",
@@ -1049,6 +941,114 @@
           "title": "TAPMAD - AQ",
           "type": "m3u8",
           "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "australia-vs-new-zealand": {
+      "title": "Australia vs New Zealand",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "willow___aq_0",
+          "title": "WILLOW - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ndgwfbyjud/out/v1/ae7220b5ac7b4468913ccc11c0b33d68/cenc.mpd",
+          "kid": "2c19d0298c5dce45b32cd36b1d70e2c9",
+          "key": "834a97a8263018b96da3449e2ffb07ef"
+        },
+        {
+          "stream_id": "tnt_sports___aq_1",
+          "title": "TNT SPORTS - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "stream_id": "fancode___aq_2",
+          "title": "FANCODE - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "stream_id": "willow___alt_3",
+          "title": "WILLOW - ALT",
+          "type": "mpd",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ndgwfbyjud/out/v1/ae7220b5ac7b4468913ccc11c0b33d68/cenc.mpd",
+          "kid": "2c19d0298c5dce45b32cd36b1d70e2c9",
+          "key": "834a97a8263018b96da3449e2ffb07ef"
+        },
+        {
+          "stream_id": "ten_sports_hd_4",
+          "title": "TEN SPORTS HD",
+          "type": "m3u8",
+          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "ptv_sports_hd_5",
+          "title": "PTV SPORTS HD",
+          "type": "m3u8",
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    "australiavsnewzealand": {
+      "title": "Australia vs New Zealand",
+      "status": "upcoming",
+      "streams": [
+        {
+          "stream_id": "willow___aq_0",
+          "title": "WILLOW - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ndgwfbyjud/out/v1/ae7220b5ac7b4468913ccc11c0b33d68/cenc.mpd",
+          "kid": "2c19d0298c5dce45b32cd36b1d70e2c9",
+          "key": "834a97a8263018b96da3449e2ffb07ef"
+        },
+        {
+          "stream_id": "tnt_sports___aq_1",
+          "title": "TNT SPORTS - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "stream_id": "fancode___aq_2",
+          "title": "FANCODE - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "stream_id": "willow___alt_3",
+          "title": "WILLOW - ALT",
+          "type": "mpd",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ndgwfbyjud/out/v1/ae7220b5ac7b4468913ccc11c0b33d68/cenc.mpd",
+          "kid": "2c19d0298c5dce45b32cd36b1d70e2c9",
+          "key": "834a97a8263018b96da3449e2ffb07ef"
+        },
+        {
+          "stream_id": "ten_sports_hd_4",
+          "title": "TEN SPORTS HD",
+          "type": "m3u8",
+          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "ptv_sports_hd_5",
+          "title": "PTV SPORTS HD",
+          "type": "m3u8",
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
           "kid": "",
           "key": ""
         }
