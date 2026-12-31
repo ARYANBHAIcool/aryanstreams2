@@ -1,34 +1,7 @@
 {
-  "last_updated": "12/31/2026, 10:00:32 PM IST",
+  "last_updated": "1/1/2027, 3:41:46 AM IST",
   "source": "AryanStreams Official Feed",
   "events": [
-    {
-      "id": "3320",
-      "title": "D3 T20 Trophy",
-      "slug": "d3-t20-trophy",
-      "cat": "Cricket",
-      "status": "live",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "D3 T20 Trophy",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "teamA": "D3 T20",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "teamB": "D3 T20",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "startTimeIST": "2026-12-31 17:30:51 IST",
-        "endTimeIST": "2026-12-31 22:00:33 IST"
-      },
-      "dashStreams": [
-        {
-          "title": "T SPORTS - LQ",
-          "type": "hls",
-          "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
-          "key": ""
-        }
-      ]
-    },
     {
       "id": "3369",
       "title": "Melbourne Renegades vs Sydney Sixers",
@@ -46,6 +19,26 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/187764/image",
         "startTimeIST": "2027-01-01 10:30:00 IST",
         "endTimeIST": "2027-01-01 14:30:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3417",
+      "title": "D3 T20 Trophy",
+      "slug": "d3-t20-trophy",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Cricket",
+        "category": "Cricket",
+        "type": "D3 T20 Trophy",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamA": "D3 T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamB": "D3 T20",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "startTimeIST": "2027-01-01 13:15:38 IST",
+        "endTimeIST": "2027-01-01 22:30:46 IST"
       },
       "dashStreams": []
     },
@@ -218,7 +211,7 @@
       "dashStreams": []
     },
     {
-      "id": "monir-4",
+      "id": "monir-7",
       "title": "APL vs APL",
       "slug": "apl-vs-apl",
       "cat": "Cricket",
@@ -240,7 +233,7 @@
       ]
     },
     {
-      "id": "monir-5",
+      "id": "monir-8",
       "title": "AUS vs NZ",
       "slug": "aus-vs-nz",
       "cat": "Cricket",
@@ -292,7 +285,7 @@
       ]
     },
     {
-      "id": "monir-6",
+      "id": "monir-9",
       "title": "IND vs ZIM",
       "slug": "ind-vs-zim",
       "cat": "Cricket",
@@ -314,7 +307,7 @@
       ]
     },
     {
-      "id": "monir-7",
+      "id": "monir-10",
       "title": "SA vs ENG",
       "slug": "sa-vs-eng",
       "cat": "Cricket",
