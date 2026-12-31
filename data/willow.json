@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/31/2026, 1:30:33 PM IST",
+  "last_updated": "12/31/2026, 10:00:30 PM IST",
   "sources_checked": 4,
   "sources_active": 3,
   "Matches": [
@@ -532,88 +532,13 @@
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
       "cover_image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
       "status": "LIVE",
-      "time": "2026-12-31 12:00:30 IST",
+      "time": "2026-12-31 17:30:51 IST",
       "sport": "Cricket",
       "drm_key": "",
       "streams": [
         {
-          "name": "T SPORTS HD",
-          "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-          "type": "m3u8",
-          "drm_key": ""
-        },
-        {
           "name": "T SPORTS - LQ",
           "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
-          "type": "m3u8",
-          "drm_key": ""
-        }
-      ],
-      "CnpTV": {
-        "fastly_server1": "",
-        "amazon_server1": "",
-        "akamai_server1": "",
-        "cloudfront_server1": "",
-        "fastly_server2": "",
-        "amazon_server2": "",
-        "akamai_server2": "",
-        "cloudfront_server2": ""
-      },
-      "stream_url_alpha": {},
-      "stream_url_bravo": {}
-    },
-    {
-      "id": "Adelaide-Strikers-vs-Melbourne-Stars",
-      "match_id": "Adelaide-Strikers-vs-Melbourne-Stars",
-      "event_name": "Adelaide Strikers vs Melbourne Stars",
-      "title": "Adelaide Strikers vs Melbourne Stars",
-      "synopsis": "Adelaide Strikers vs Melbourne Stars",
-      "image": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-      "cover_image": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-      "status": "LIVE",
-      "time": "2026-12-31 13:45:00 IST",
-      "sport": "Cricket",
-      "drm_key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
-      "streams": [
-        {
-          "name": "WILLOW - AQ",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-          "type": "mpd",
-          "drm_key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
-        },
-        {
-          "name": "WILLOW - ALT",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-          "type": "mpd",
-          "drm_key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
-        },
-        {
-          "name": "SKY CRICKET - AQ",
-          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "type": "m3u8",
-          "drm_key": ""
-        },
-        {
-          "name": "TEN SPORTS HD",
-          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "type": "m3u8",
-          "drm_key": ""
-        },
-        {
-          "name": "PTV SPORTS HD",
-          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "type": "m3u8",
-          "drm_key": ""
-        },
-        {
-          "name": "EUROSPORT HD",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-          "type": "m3u8",
-          "drm_key": ""
-        },
-        {
-          "name": "TAPMAD - AQ",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
           "type": "m3u8",
           "drm_key": ""
         }
@@ -856,114 +781,6 @@
       "stream_url_bravo": {}
     },
     {
-      "id": "D3 T20 vs D3 T20",
-      "match_id": "D3 T20 vs D3 T20",
-      "event_name": "D3 T20 vs D3 T20",
-      "title": "D3 T20 vs D3 T20",
-      "synopsis": "D3 T20 vs D3 T20",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
-      "cover_image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
-      "status": "LIVE",
-      "time": "2026-12-31 12:30:00 PM",
-      "sport": "Cricket",
-      "drm_key": "",
-      "streams": [
-        {
-          "name": "T SPORTS HD",
-          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
-          "type": "m3u8",
-          "drm_key": ""
-        },
-        {
-          "name": "T SPORTS SD",
-          "url": "http://80.97.161.64/r/d3/master.m3u8",
-          "type": "m3u8",
-          "drm_key": ""
-        }
-      ],
-      "CnpTV": {
-        "fastly_server1": "",
-        "amazon_server1": "",
-        "akamai_server1": "",
-        "cloudfront_server1": "",
-        "fastly_server2": "",
-        "amazon_server2": "",
-        "akamai_server2": "",
-        "cloudfront_server2": ""
-      },
-      "stream_url_alpha": {},
-      "stream_url_bravo": {}
-    },
-    {
-      "id": "STR vs STA",
-      "match_id": "STR vs STA",
-      "event_name": "STR vs STA",
-      "title": "STR vs STA",
-      "synopsis": "STR vs STA",
-      "image": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-      "cover_image": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-      "status": "LIVE",
-      "time": "2026-12-31 02:15:00 PM",
-      "sport": "Cricket",
-      "drm_key": "ccc70ca9d3515c4d4328cc818c29e9f2:e9f52066542deab0ed9c5fa3a94d1bc9",
-      "streams": [
-        {
-          "name": "WILLOW FHD",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd",
-          "type": "mpd",
-          "drm_key": "ccc70ca9d3515c4d4328cc818c29e9f2:e9f52066542deab0ed9c5fa3a94d1bc9"
-        },
-        {
-          "name": "FANCODE FHD",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "type": "mpd",
-          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "name": "WILLOW ALT",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd",
-          "type": "mpd",
-          "drm_key": "ccc70ca9d3515c4d4328cc818c29e9f2:e9f52066542deab0ed9c5fa3a94d1bc9"
-        },
-        {
-          "name": "PTV SPORTS HD",
-          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "type": "m3u8",
-          "drm_key": ""
-        },
-        {
-          "name": "EUROSPORT HD",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-          "type": "m3u8",
-          "drm_key": ""
-        },
-        {
-          "name": "TEN SPORTS HD",
-          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "type": "m3u8",
-          "drm_key": ""
-        },
-        {
-          "name": "SD SERVER",
-          "url": "http://193.47.62.44/hls/55666.m3u8",
-          "type": "m3u8",
-          "drm_key": ""
-        }
-      ],
-      "CnpTV": {
-        "fastly_server1": "",
-        "amazon_server1": "",
-        "akamai_server1": "",
-        "cloudfront_server1": "",
-        "fastly_server2": "",
-        "amazon_server2": "",
-        "akamai_server2": "",
-        "cloudfront_server2": ""
-      },
-      "stream_url_alpha": {},
-      "stream_url_bravo": {}
-    },
-    {
       "id": "APL vs APL",
       "match_id": "APL vs APL",
       "event_name": "APL vs APL",
@@ -1144,6 +961,114 @@
         {
           "name": "SD SERVER",
           "url": "http://193.47.62.44/hls/55666.m3u8",
+          "type": "m3u8",
+          "drm_key": ""
+        }
+      ],
+      "CnpTV": {
+        "fastly_server1": "",
+        "amazon_server1": "",
+        "akamai_server1": "",
+        "cloudfront_server1": "",
+        "fastly_server2": "",
+        "amazon_server2": "",
+        "akamai_server2": "",
+        "cloudfront_server2": ""
+      },
+      "stream_url_alpha": {},
+      "stream_url_bravo": {}
+    },
+    {
+      "id": "D3 T20 vs D3 T20",
+      "match_id": "D3 T20 vs D3 T20",
+      "event_name": "D3 T20 vs D3 T20",
+      "title": "D3 T20 vs D3 T20",
+      "synopsis": "D3 T20 vs D3 T20",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+      "cover_image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+      "status": "LIVE",
+      "time": "2026-12-31 12:30:00 PM",
+      "sport": "Cricket",
+      "drm_key": "",
+      "streams": [
+        {
+          "name": "T SPORTS HD",
+          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
+          "type": "m3u8",
+          "drm_key": ""
+        },
+        {
+          "name": "T SPORTS SD",
+          "url": "http://80.97.161.64/r/d3/master.m3u8",
+          "type": "m3u8",
+          "drm_key": ""
+        }
+      ],
+      "CnpTV": {
+        "fastly_server1": "",
+        "amazon_server1": "",
+        "akamai_server1": "",
+        "cloudfront_server1": "",
+        "fastly_server2": "",
+        "amazon_server2": "",
+        "akamai_server2": "",
+        "cloudfront_server2": ""
+      },
+      "stream_url_alpha": {},
+      "stream_url_bravo": {}
+    },
+    {
+      "id": "STR vs STA",
+      "match_id": "STR vs STA",
+      "event_name": "STR vs STA",
+      "title": "STR vs STA",
+      "synopsis": "STR vs STA",
+      "image": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "cover_image": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "status": "LIVE",
+      "time": "2026-12-31 02:15:00 PM",
+      "sport": "Cricket",
+      "drm_key": "c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d",
+      "streams": [
+        {
+          "name": "WILLOW FHD",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd",
+          "type": "mpd",
+          "drm_key": "c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d"
+        },
+        {
+          "name": "FANCODE FHD",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "type": "mpd",
+          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "name": "WILLOW ALT",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd",
+          "type": "mpd",
+          "drm_key": "c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d"
+        },
+        {
+          "name": "PTV SPORTS HD",
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "type": "m3u8",
+          "drm_key": ""
+        },
+        {
+          "name": "EUROSPORT HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+          "type": "m3u8",
+          "drm_key": ""
+        },
+        {
+          "name": "TEN SPORTS HD",
+          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "type": "m3u8",
+          "drm_key": ""
+        },
+        {
+          "name": "SD SERVER",
+          "url": "http://193.47.62.55/hls/JJJJAA.m3u8",
           "type": "m3u8",
           "drm_key": ""
         }

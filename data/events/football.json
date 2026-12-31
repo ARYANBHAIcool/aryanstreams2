@@ -1,33 +1,13 @@
 {
-  "last_updated": "12/31/2026, 1:30:36 PM IST",
+  "last_updated": "12/31/2026, 10:00:32 PM IST",
   "source": "AryanStreams Official Feed",
   "events": [
-    {
-      "id": "3371",
-      "title": "Al-Ettifaq vs Al-Fayha",
-      "slug": "Al-Ettifaq-vs-Al-Fayha",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "Saudi Pro League",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "teamA": "Al-Ettifaq",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
-        "teamB": "Al-Fayha",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/168094/image",
-        "startTimeIST": "2026-12-31 18:40:00 IST",
-        "endTimeIST": "2026-12-31 21:00:00 IST"
-      },
-      "dashStreams": []
-    },
     {
       "id": "3372",
       "title": "Al-Kholood vs Al-Hazem",
       "slug": "Al-Kholood-vs-Al-Hazem",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -40,7 +20,14 @@
         "startTimeIST": "2026-12-31 20:40:00 IST",
         "endTimeIST": "2026-12-31 23:00:00 IST"
       },
-      "dashStreams": []
+      "dashStreams": [
+        {
+          "title": "CRICFy LIVE",
+          "type": "hls",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel2.m3u8?",
+          "key": ""
+        }
+      ]
     },
     {
       "id": "3373",
@@ -83,6 +70,326 @@
       "dashStreams": []
     },
     {
+      "id": "3375",
+      "title": "Millwall vs Wolverhampton",
+      "slug": "Millwall-vs-Wolverhampton",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Championship",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "teamA": "Millwall",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/25/image",
+        "teamB": "Wolverhampton",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image",
+        "startTimeIST": "2027-01-01 18:00:00 IST",
+        "endTimeIST": "2027-01-01 20:20:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3388",
+      "title": "Abha vs Al-Fateh",
+      "slug": "Abha-vs-Al-Fateh",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Saudi Pro League",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "teamA": "Abha",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/168090/image",
+        "teamB": "Al-Fateh",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/56023/image",
+        "startTimeIST": "2027-01-01 18:20:00 IST",
+        "endTimeIST": "2027-01-01 20:40:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3389",
+      "title": "Neom SC vs Al-Ahli",
+      "slug": "Neom-SC-vs-Al-Ahli",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Saudi Pro League",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "teamA": "Neom SC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/530631/image",
+        "teamB": "Al-Ahli",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34469/image",
+        "startTimeIST": "2027-01-01 19:30:00 IST",
+        "endTimeIST": "2027-01-01 21:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3376",
+      "title": "Birmingham City vs Portsmouth",
+      "slug": "Birmingham-City-vs-Portsmouth",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Championship",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "teamA": "Birmingham City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/9/image",
+        "teamB": "Portsmouth",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2/image",
+        "startTimeIST": "2027-01-01 20:30:00 IST",
+        "endTimeIST": "2027-01-01 22:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3377",
+      "title": "Bristol City vs West Ham United",
+      "slug": "Bristol-City-vs-West-Ham-United",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Championship",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "teamA": "Bristol City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/58/image",
+        "teamB": "West Ham United",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/37/image",
+        "startTimeIST": "2027-01-01 20:30:00 IST",
+        "endTimeIST": "2027-01-01 22:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3378",
+      "title": "Derby County vs Blackburn Rovers",
+      "slug": "Derby-County-vs-Blackburn-Rovers",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Championship",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "teamA": "Derby County",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/27/image",
+        "teamB": "Blackburn Rovers",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/46/image",
+        "startTimeIST": "2027-01-01 20:30:00 IST",
+        "endTimeIST": "2027-01-01 22:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3379",
+      "title": "Middlesbrough vs Preston North End",
+      "slug": "Middlesbrough-vs-Preston-North-End",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Championship",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "teamA": "Middlesbrough",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/36/image",
+        "teamB": "Preston North End",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/21/image",
+        "startTimeIST": "2027-01-01 20:30:00 IST",
+        "endTimeIST": "2027-01-01 22:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3380",
+      "title": "Norwich City vs Lincoln City",
+      "slug": "Norwich-City-vs-Lincoln-City",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Championship",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "teamA": "Norwich City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/263/image",
+        "teamB": "Lincoln City",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/92/image",
+        "startTimeIST": "2027-01-01 20:30:00 IST",
+        "endTimeIST": "2027-01-01 22:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3381",
+      "title": "Southampton vs Cardiff City",
+      "slug": "Southampton-vs-Cardiff-City",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Championship",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "teamA": "Southampton",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/45/image",
+        "teamB": "Cardiff City",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/61/image",
+        "startTimeIST": "2027-01-01 20:30:00 IST",
+        "endTimeIST": "2027-01-01 22:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3382",
+      "title": "Swansea City vs Charlton Athletic",
+      "slug": "Swansea-City-vs-Charlton-Athletic",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Championship",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "teamA": "Swansea City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/74/image",
+        "teamB": "Charlton Athletic",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/47/image",
+        "startTimeIST": "2027-01-01 20:30:00 IST",
+        "endTimeIST": "2027-01-01 22:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3383",
+      "title": "Watford vs Queens Park Rangers",
+      "slug": "Watford-vs-Queens-Park-Rangers",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Championship",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "teamA": "Watford",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24/image",
+        "teamB": "Queens Park Rangers",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1/image",
+        "startTimeIST": "2027-01-01 20:30:00 IST",
+        "endTimeIST": "2027-01-01 22:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3384",
+      "title": "West Bromwich Albion vs Stoke City",
+      "slug": "West-Bromwich-Albion-vs-Stoke-City",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Championship",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "teamA": "West Bromwich Albion",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/8/image",
+        "teamB": "Stoke City",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/29/image",
+        "startTimeIST": "2027-01-01 20:30:00 IST",
+        "endTimeIST": "2027-01-01 22:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3385",
+      "title": "Wrexham vs Bolton Wanderers",
+      "slug": "Wrexham-vs-Bolton-Wanderers",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Championship",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "teamA": "Wrexham",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/64/image",
+        "teamB": "Bolton Wanderers",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5/image",
+        "startTimeIST": "2027-01-01 20:30:00 IST",
+        "endTimeIST": "2027-01-01 22:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3390",
+      "title": "Al-Nassr vs Al-Hilal",
+      "slug": "Al-Nassr-vs-Al-Hilal",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Saudi Pro League",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "teamA": "Al-Nassr",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/23400/image",
+        "teamB": "Al-Hilal",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/21895/image",
+        "startTimeIST": "2027-01-01 22:00:00 IST",
+        "endTimeIST": "2027-01-02 00:20:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3386",
+      "title": "Burnley vs Sheffield United",
+      "slug": "Burnley-vs-Sheffield-United",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Championship",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "teamA": "Burnley",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6/image",
+        "teamB": "Sheffield United",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image",
+        "startTimeIST": "2027-01-01 23:00:00 IST",
+        "endTimeIST": "2027-01-02 01:20:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3387",
+      "title": "Leeds United vs Everton",
+      "slug": "Leeds-United-vs-Everton",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Premier League",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "teamA": "Leeds United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34/image",
+        "teamB": "Everton",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/48/image",
+        "startTimeIST": "2027-01-02 01:30:00 IST",
+        "endTimeIST": "2027-01-02 03:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
       "id": "3363",
       "title": "Friday Night SmackDown",
       "slug": "smackdown",
@@ -99,6 +406,526 @@
         "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
         "startTimeIST": "2027-01-02 05:30:14 IST",
         "endTimeIST": "2027-01-02 08:30:19 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3391",
+      "title": "Cagliari vs Genoa",
+      "slug": "Cagliari-vs-Genoa",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Serie A",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "teamA": "Cagliari",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2719/image",
+        "teamB": "Genoa",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2713/image",
+        "startTimeIST": "2027-01-02 17:00:00 IST",
+        "endTimeIST": "2027-01-02 19:20:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3392",
+      "title": "Brighton & Hove Albion vs Manchester United",
+      "slug": "Brighton-&-Hove-Albion-vs-Manchester-United",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Premier League",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "teamA": "Brighton & Hove Albion",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/30/image",
+        "teamB": "Manchester United",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/35/image",
+        "startTimeIST": "2027-01-02 18:00:00 IST",
+        "endTimeIST": "2027-01-02 20:20:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3393",
+      "title": "Eibar vs Real Sociedad B",
+      "slug": "Eibar-vs-Real-Sociedad-B",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "LaLiga 2",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "teamA": "Eibar",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2839/image",
+        "teamB": "Real Sociedad B",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/24360/image",
+        "startTimeIST": "2027-01-02 18:30:00 IST",
+        "endTimeIST": "2027-01-02 20:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3394",
+      "title": "Rayo Vallecano vs Atlético Madrid",
+      "slug": "Rayo-Vallecano-vs-Atlético-Madrid",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "LaLiga",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+        "teamA": "Rayo Vallecano",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2818/image",
+        "teamB": "Atlético Madrid",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
+        "startTimeIST": "2027-01-02 18:30:00 IST",
+        "endTimeIST": "2027-01-02 20:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3395",
+      "title": "Fiorentina vs Lazio",
+      "slug": "Fiorentina-vs-Lazio",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Serie A",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "teamA": "Fiorentina",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2693/image",
+        "teamB": "Lazio",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2699/image",
+        "startTimeIST": "2027-01-02 19:30:00 IST",
+        "endTimeIST": "2027-01-02 21:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3396",
+      "title": "Torino vs Venezia",
+      "slug": "Torino-vs-Venezia",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Serie A",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "teamA": "Torino",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2696/image",
+        "teamB": "Venezia",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2688/image",
+        "startTimeIST": "2027-01-02 19:30:00 IST",
+        "endTimeIST": "2027-01-02 21:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3397",
+      "title": "Arsenal vs Ipswich Town",
+      "slug": "Arsenal-vs-Ipswich-Town",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Premier League",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "teamA": "Arsenal",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/42/image",
+        "teamB": "Ipswich Town",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/32/image",
+        "startTimeIST": "2027-01-02 20:30:00 IST",
+        "endTimeIST": "2027-01-02 22:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3398",
+      "title": "Brentford vs Crystal Palace",
+      "slug": "Brentford-vs-Crystal-Palace",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Premier League",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "teamA": "Brentford",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/50/image",
+        "teamB": "Crystal Palace",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
+        "startTimeIST": "2027-01-02 20:30:00 IST",
+        "endTimeIST": "2027-01-02 22:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3399",
+      "title": "Liverpool FC vs Coventry City",
+      "slug": "Liverpool-FC-vs-Coventry-City",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Premier League",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "teamA": "Liverpool FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
+        "teamB": "Coventry City",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/11/image",
+        "startTimeIST": "2027-01-02 20:30:00 IST",
+        "endTimeIST": "2027-01-02 22:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3400",
+      "title": "Nottingham Forest vs Fulham",
+      "slug": "Nottingham-Forest-vs-Fulham",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Premier League",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "teamA": "Nottingham Forest",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/14/image",
+        "teamB": "Fulham",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/43/image",
+        "startTimeIST": "2027-01-02 20:30:00 IST",
+        "endTimeIST": "2027-01-02 22:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3401",
+      "title": "Sunderland vs Hull City",
+      "slug": "Sunderland-vs-Hull-City",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Premier League",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "teamA": "Sunderland",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/41/image",
+        "teamB": "Hull City",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/96/image",
+        "startTimeIST": "2027-01-02 20:30:00 IST",
+        "endTimeIST": "2027-01-02 22:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3402",
+      "title": "Girona FC vs CE Sabadell",
+      "slug": "Girona-FC-vs-CE-Sabadell",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "LaLiga 2",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "teamA": "Girona FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24264/image",
+        "teamB": "CE Sabadell",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/24335/image",
+        "startTimeIST": "2027-01-02 20:45:00 IST",
+        "endTimeIST": "2027-01-02 23:05:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3403",
+      "title": "Levante UD vs Valencia",
+      "slug": "Levante-UD-vs-Valencia",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "LaLiga",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+        "teamA": "Levante UD",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2849/image",
+        "teamB": "Valencia",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2828/image",
+        "startTimeIST": "2027-01-02 20:45:00 IST",
+        "endTimeIST": "2027-01-02 23:05:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3404",
+      "title": "Stade Brestois vs Olympique de Marseille",
+      "slug": "Stade-Brestois-vs-Olympique-de-Marseille",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Ligue 1",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+        "teamA": "Stade Brestois",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1715/image",
+        "teamB": "Olympique de Marseille",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1641/image",
+        "startTimeIST": "2027-01-02 21:30:00 IST",
+        "endTimeIST": "2027-01-02 23:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3405",
+      "title": "AS Roma vs Frosinone",
+      "slug": "AS-Roma-vs-Frosinone",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Serie A",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "teamA": "AS Roma",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2702/image",
+        "teamB": "Frosinone",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2801/image",
+        "startTimeIST": "2027-01-02 22:30:00 IST",
+        "endTimeIST": "2027-01-03 00:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3406",
+      "title": "Bournemouth vs Aston Villa",
+      "slug": "Bournemouth-vs-Aston-Villa",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Premier League",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "teamA": "Bournemouth",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/60/image",
+        "teamB": "Aston Villa",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/40/image",
+        "startTimeIST": "2027-01-02 23:00:00 IST",
+        "endTimeIST": "2027-01-03 01:20:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3407",
+      "title": "Real Sociedad vs Osasuna",
+      "slug": "Real-Sociedad-vs-Osasuna",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "LaLiga",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+        "teamA": "Real Sociedad",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2824/image",
+        "teamB": "Osasuna",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2820/image",
+        "startTimeIST": "2027-01-02 23:00:00 IST",
+        "endTimeIST": "2027-01-03 01:20:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3408",
+      "title": "Real Valladolid vs Burgos Club de Fútbol",
+      "slug": "Real-Valladolid-vs-Burgos-Club-de-Fútbol",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "LaLiga 2",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "teamA": "Real Valladolid",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2831/image",
+        "teamB": "Burgos Club de Fútbol",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2854/image",
+        "startTimeIST": "2027-01-02 23:00:00 IST",
+        "endTimeIST": "2027-01-03 01:20:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3409",
+      "title": "Monza vs AC Milan",
+      "slug": "Monza-vs-AC-Milan",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Serie A",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "teamA": "Monza",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2729/image",
+        "teamB": "AC Milan",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2692/image",
+        "startTimeIST": "2027-01-03 01:15:00 IST",
+        "endTimeIST": "2027-01-03 03:35:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3410",
+      "title": "AS Monaco vs OGC Nice",
+      "slug": "AS-Monaco-vs-OGC-Nice",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Ligue 1",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+        "teamA": "AS Monaco",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1653/image",
+        "teamB": "OGC Nice",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1661/image",
+        "startTimeIST": "2027-01-03 01:30:00 IST",
+        "endTimeIST": "2027-01-03 03:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3411",
+      "title": "Espanyol vs FC Barcelona",
+      "slug": "Espanyol-vs-FC-Barcelona",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "LaLiga",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+        "teamA": "Espanyol",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2814/image",
+        "teamB": "FC Barcelona",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2817/image",
+        "startTimeIST": "2027-01-03 01:30:00 IST",
+        "endTimeIST": "2027-01-03 03:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3412",
+      "title": "Granada vs Almería",
+      "slug": "Granada-vs-Almería",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "LaLiga 2",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "teamA": "Granada",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/33779/image",
+        "teamB": "Almería",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2858/image",
+        "startTimeIST": "2027-01-03 01:30:00 IST",
+        "endTimeIST": "2027-01-03 03:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3413",
+      "title": "Lorient vs AJ Auxerre",
+      "slug": "Lorient-vs-AJ-Auxerre",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Ligue 1",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+        "teamA": "Lorient",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1656/image",
+        "teamB": "AJ Auxerre",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1646/image",
+        "startTimeIST": "2027-01-03 01:30:00 IST",
+        "endTimeIST": "2027-01-03 03:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3414",
+      "title": "Toulouse vs Angers",
+      "slug": "Toulouse-vs-Angers",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Ligue 1",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+        "teamA": "Toulouse",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1681/image",
+        "teamB": "Angers",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1684/image",
+        "startTimeIST": "2027-01-03 01:30:00 IST",
+        "endTimeIST": "2027-01-03 03:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3415",
+      "title": "Troyes vs Stade Rennais",
+      "slug": "Troyes-vs-Stade-Rennais",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Ligue 1",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+        "teamA": "Troyes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1652/image",
+        "teamB": "Stade Rennais",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1658/image",
+        "startTimeIST": "2027-01-03 01:30:00 IST",
+        "endTimeIST": "2027-01-03 03:50:00 IST"
+      },
+      "dashStreams": []
+    },
+    {
+      "id": "3416",
+      "title": "Sporting CP vs Santa Clara",
+      "slug": "Sporting-CP-vs-Santa-Clara",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Liga Portugal Betclic",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "teamA": "Sporting CP",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3001/image",
+        "teamB": "Santa Clara",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3011/image",
+        "startTimeIST": "2027-01-03 02:00:00 IST",
+        "endTimeIST": "2027-01-03 04:20:00 IST"
       },
       "dashStreams": []
     },
@@ -144,34 +971,6 @@
     },
     {
       "id": "monir-2",
-      "title": "Central Coast vs Melbourne City",
-      "slug": "central-coast-vs-melbourne-city",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "A-League Men",
-        "category": "Football",
-        "teamA": "Central Coast",
-        "teamB": "Melbourne City",
-        "startTimeIST": "2026-12-31 02:00:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "TNT SPORTS FHD",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "title": "SportDigital FussBall",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        }
-      ]
-    },
-    {
-      "id": "monir-3",
       "title": "GOLF EVENTOS vs GOLF EVENTOS",
       "slug": "golf-eventos-vs-golf-eventos",
       "cat": "Football",
@@ -205,17 +1004,17 @@
       ]
     },
     {
-      "id": "monir-8",
-      "title": "Abha vs Al-Fateh",
-      "slug": "abha-vs-al-fateh",
+      "id": "monir-3",
+      "title": "Nebraska vs Florida",
+      "slug": "nebraska-vs-florida",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
-        "name": "Saudi Pro League",
+        "name": "NCAA Division FBS",
         "category": "Football",
-        "teamA": "Abha",
-        "teamB": "Al-Fateh",
-        "startTimeIST": "2027-01-01 06:50:00 PM"
+        "teamA": "Nebraska",
+        "teamB": "Florida",
+        "startTimeIST": "2026-12-31 11:00:00 PM"
       },
       "dashStreams": [
         {
@@ -227,29 +1026,7 @@
       ]
     },
     {
-      "id": "monir-12",
-      "title": "Al-Nassr vs Al-Hilal",
-      "slug": "al-nassr-vs-al-hilal",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Saudi Pro League",
-        "category": "Football",
-        "teamA": "Al-Nassr",
-        "teamB": "Al-Hilal",
-        "startTimeIST": "2027-01-01 10:30:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "Link 1",
-          "type": "hls",
-          "url": "https://no.link",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-13",
+      "id": "monir-10",
       "title": "Auckland vs Adelaide United",
       "slug": "auckland-vs-adelaide-united",
       "cat": "Football",
@@ -271,7 +1048,7 @@
       ]
     },
     {
-      "id": "monir-14",
+      "id": "monir-11",
       "title": "Barnsley vs Notts County",
       "slug": "barnsley-vs-notts-county",
       "cat": "Football",
@@ -293,7 +1070,7 @@
       ]
     },
     {
-      "id": "monir-15",
+      "id": "monir-12",
       "title": "Birmingham vs Portsmouth",
       "slug": "birmingham-vs-portsmouth",
       "cat": "Football",
@@ -315,7 +1092,7 @@
       ]
     },
     {
-      "id": "monir-16",
+      "id": "monir-13",
       "title": "Blackpool vs Doncaster",
       "slug": "blackpool-vs-doncaster",
       "cat": "Football",
@@ -337,29 +1114,7 @@
       ]
     },
     {
-      "id": "monir-17",
-      "title": "Bristol City vs West Ham",
-      "slug": "bristol-city-vs-west-ham",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Championship",
-        "category": "Football",
-        "teamA": "Bristol City",
-        "teamB": "West Ham",
-        "startTimeIST": "2027-01-01 09:00:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "Link 1",
-          "type": "hls",
-          "url": "https://no.link",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-18",
+      "id": "monir-15",
       "title": "Bromley vs Stevenage",
       "slug": "bromley-vs-stevenage",
       "cat": "Football",
@@ -381,51 +1136,7 @@
       ]
     },
     {
-      "id": "monir-19",
-      "title": "Burnley vs Sheffield Utd",
-      "slug": "burnley-vs-sheffield-utd",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Championship",
-        "category": "Football",
-        "teamA": "Burnley",
-        "teamB": "Sheffield Utd",
-        "startTimeIST": "2027-01-01 11:30:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "Link 1",
-          "type": "hls",
-          "url": "https://no.link",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-20",
-      "title": "Cagliari vs Genoa",
-      "slug": "cagliari-vs-genoa",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Serie A",
-        "category": "Football",
-        "teamA": "Cagliari",
-        "teamB": "Genoa",
-        "startTimeIST": "2027-01-02 05:30:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "Link 1",
-          "type": "hls",
-          "url": "https://no.link",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-21",
+      "id": "monir-18",
       "title": "Derby vs Blackburn",
       "slug": "derby-vs-blackburn",
       "cat": "Football",
@@ -447,7 +1158,7 @@
       ]
     },
     {
-      "id": "monir-22",
+      "id": "monir-19",
       "title": "ISL vs ISL",
       "slug": "isl-vs-isl",
       "cat": "Football",
@@ -487,7 +1198,7 @@
       ]
     },
     {
-      "id": "monir-23",
+      "id": "monir-20",
       "title": "Leeds vs Everton",
       "slug": "leeds-vs-everton",
       "cat": "Football",
@@ -509,7 +1220,7 @@
       ]
     },
     {
-      "id": "monir-24",
+      "id": "monir-21",
       "title": "Leyton Orient vs Oxford Utd",
       "slug": "leyton-orient-vs-oxford-utd",
       "cat": "Football",
@@ -531,51 +1242,7 @@
       ]
     },
     {
-      "id": "monir-25",
-      "title": "Middlesbrough vs Preston",
-      "slug": "middlesbrough-vs-preston",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Championship",
-        "category": "Football",
-        "teamA": "Middlesbrough",
-        "teamB": "Preston",
-        "startTimeIST": "2027-01-01 09:00:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "Link 1",
-          "type": "hls",
-          "url": "https://no.link",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-26",
-      "title": "Millwall vs Wolve",
-      "slug": "millwall-vs-wolve",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Championship",
-        "category": "Football",
-        "teamA": "Millwall",
-        "teamB": "Wolves",
-        "startTimeIST": "2027-01-01 06:30:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "Link 1",
-          "type": "hls",
-          "url": "https://no.link",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-27",
+      "id": "monir-24",
       "title": "Neom vs Al-Ahli",
       "slug": "neom-vs-al-ahli",
       "cat": "Football",
@@ -597,7 +1264,7 @@
       ]
     },
     {
-      "id": "monir-28",
+      "id": "monir-25",
       "title": "Norwich vs Lincoln",
       "slug": "norwich-vs-lincoln",
       "cat": "Football",
@@ -619,7 +1286,7 @@
       ]
     },
     {
-      "id": "monir-29",
+      "id": "monir-26",
       "title": "Reading vs MK Don",
       "slug": "reading-vs-mk-don",
       "cat": "Football",
@@ -641,29 +1308,7 @@
       ]
     },
     {
-      "id": "monir-30",
-      "title": "Southampton vs Cardiff",
-      "slug": "southampton-vs-cardiff",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Championship",
-        "category": "Football",
-        "teamA": "Southampton",
-        "teamB": "Cardiff",
-        "startTimeIST": "2027-01-01 09:00:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "Link 1",
-          "type": "hls",
-          "url": "https://no.link",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-31",
+      "id": "monir-28",
       "title": "Swansea vs Charlton",
       "slug": "swansea-vs-charlton",
       "cat": "Football",
@@ -685,7 +1330,7 @@
       ]
     },
     {
-      "id": "monir-32",
+      "id": "monir-29",
       "title": "Sydney FC vs Brisbane Roar",
       "slug": "sydney-fc-vs-brisbane-roar",
       "cat": "Football",
@@ -707,7 +1352,7 @@
       ]
     },
     {
-      "id": "monir-33",
+      "id": "monir-30",
       "title": "Watford vs QPR",
       "slug": "watford-vs-qpr",
       "cat": "Football",
@@ -729,7 +1374,7 @@
       ]
     },
     {
-      "id": "monir-34",
+      "id": "monir-31",
       "title": "Wellington vs Newcastle Jet",
       "slug": "wellington-vs-newcastle-jet",
       "cat": "Football",
@@ -751,7 +1396,7 @@
       ]
     },
     {
-      "id": "monir-35",
+      "id": "monir-32",
       "title": "West Brom vs Stoke",
       "slug": "west-brom-vs-stoke",
       "cat": "Football",
@@ -773,7 +1418,7 @@
       ]
     },
     {
-      "id": "monir-36",
+      "id": "monir-33",
       "title": "Western Sydney vs Macarthur",
       "slug": "western-sydney-vs-macarthur",
       "cat": "Football",
@@ -795,7 +1440,7 @@
       ]
     },
     {
-      "id": "monir-37",
+      "id": "monir-34",
       "title": "Wigan vs Bradford",
       "slug": "wigan-vs-bradford",
       "cat": "Football",
@@ -817,7 +1462,7 @@
       ]
     },
     {
-      "id": "monir-38",
+      "id": "monir-35",
       "title": "Wimbledon vs Peterborough Utd",
       "slug": "wimbledon-vs-peterborough-utd",
       "cat": "Football",
@@ -839,29 +1484,7 @@
       ]
     },
     {
-      "id": "monir-39",
-      "title": "Wrexham vs Bolton",
-      "slug": "wrexham-vs-bolton",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Championship",
-        "category": "Football",
-        "teamA": "Wrexham",
-        "teamB": "Bolton",
-        "startTimeIST": "2027-01-01 09:00:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "Link 1",
-          "type": "hls",
-          "url": "https://no.link",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-40",
+      "id": "monir-37",
       "title": "Wycombe vs Leicester",
       "slug": "wycombe-vs-leicester",
       "cat": "Football",
@@ -883,7 +1506,7 @@
       ]
     },
     {
-      "id": "monir-41",
+      "id": "monir-38",
       "title": "AEW vs AEW",
       "slug": "aew-vs-aew",
       "cat": "Football",
@@ -911,7 +1534,7 @@
       ]
     },
     {
-      "id": "monir-42",
+      "id": "monir-39",
       "title": "Bengals vs Raven",
       "slug": "bengals-vs-raven",
       "cat": "Football",
@@ -933,7 +1556,7 @@
       ]
     },
     {
-      "id": "monir-43",
+      "id": "monir-40",
       "title": "Cavaliers vs Clipper",
       "slug": "cavaliers-vs-clipper",
       "cat": "Football",
@@ -955,7 +1578,7 @@
       ]
     },
     {
-      "id": "monir-44",
+      "id": "monir-41",
       "title": "Formula 1 vs Formula 1",
       "slug": "formula-1-vs-formula-1",
       "cat": "Football",
@@ -1031,7 +1654,7 @@
       ]
     },
     {
-      "id": "monir-45",
+      "id": "monir-42",
       "title": "Hawks vs Buck",
       "slug": "hawks-vs-buck",
       "cat": "Football",
@@ -1053,7 +1676,7 @@
       ]
     },
     {
-      "id": "monir-46",
+      "id": "monir-43",
       "title": "Hornets vs Spur",
       "slug": "hornets-vs-spur",
       "cat": "Football",
@@ -1075,7 +1698,7 @@
       ]
     },
     {
-      "id": "monir-47",
+      "id": "monir-44",
       "title": "Kings vs Net",
       "slug": "kings-vs-net",
       "cat": "Football",
@@ -1097,7 +1720,7 @@
       ]
     },
     {
-      "id": "monir-48",
+      "id": "monir-45",
       "title": "Missouri vs Baylor",
       "slug": "missouri-vs-baylor",
       "cat": "Football",
@@ -1119,7 +1742,7 @@
       ]
     },
     {
-      "id": "monir-49",
+      "id": "monir-46",
       "title": "MotoGP vs MotoGP",
       "slug": "motogp-vs-motogp",
       "cat": "Football",
@@ -1177,29 +1800,7 @@
       ]
     },
     {
-      "id": "monir-50",
-      "title": "Nebraska vs Florida",
-      "slug": "nebraska-vs-florida",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "NCAA Division FBS",
-        "category": "Football",
-        "teamA": "Nebraska",
-        "teamB": "Florida",
-        "startTimeIST": "2026-12-31 11:00:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "Link 1",
-          "type": "hls",
-          "url": "https://no.link",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-51",
+      "id": "monir-47",
       "title": "Ole Miss vs USC",
       "slug": "ole-miss-vs-usc",
       "cat": "Football",
@@ -1221,7 +1822,7 @@
       ]
     },
     {
-      "id": "monir-52",
+      "id": "monir-48",
       "title": "One Friday Fights vs One Friday Fight",
       "slug": "one-friday-fights-vs-one-friday-fight",
       "cat": "Football",
@@ -1243,7 +1844,7 @@
       ]
     },
     {
-      "id": "monir-53",
+      "id": "monir-49",
       "title": "Pacers vs Magic",
       "slug": "pacers-vs-magic",
       "cat": "Football",
@@ -1265,7 +1866,7 @@
       ]
     },
     {
-      "id": "monir-54",
+      "id": "monir-50",
       "title": "Pelicans vs Laker",
       "slug": "pelicans-vs-laker",
       "cat": "Football",
@@ -1287,7 +1888,7 @@
       ]
     },
     {
-      "id": "monir-55",
+      "id": "monir-51",
       "title": "SmackDown vs SmackDown",
       "slug": "smackdown-vs-smackdown",
       "cat": "Football",
@@ -1321,7 +1922,7 @@
       ]
     },
     {
-      "id": "monir-56",
+      "id": "monir-52",
       "title": "Suns vs Knick",
       "slug": "suns-vs-knick",
       "cat": "Football",
@@ -1343,7 +1944,7 @@
       ]
     },
     {
-      "id": "monir-57",
+      "id": "monir-53",
       "title": "Thunder vs Heat",
       "slug": "thunder-vs-heat",
       "cat": "Football",
@@ -1365,7 +1966,7 @@
       ]
     },
     {
-      "id": "monir-58",
+      "id": "monir-54",
       "title": "Timberwolves vs Nugget",
       "slug": "timberwolves-vs-nugget",
       "cat": "Football",
@@ -1387,7 +1988,7 @@
       ]
     },
     {
-      "id": "monir-59",
+      "id": "monir-55",
       "title": "UCLA vs SMU",
       "slug": "ucla-vs-smu",
       "cat": "Football",
@@ -1409,7 +2010,7 @@
       ]
     },
     {
-      "id": "monir-60",
+      "id": "monir-56",
       "title": "WWE NXT vs WWE NXT",
       "slug": "wwe-nxt-vs-wwe-nxt",
       "cat": "Football",
@@ -1449,7 +2050,7 @@
       ]
     },
     {
-      "id": "monir-61",
+      "id": "monir-57",
       "title": "WWE RAW vs WWE RAW",
       "slug": "wwe-raw-vs-wwe-raw",
       "cat": "Football",
@@ -1495,7 +2096,7 @@
       ]
     },
     {
-      "id": "monir-62",
+      "id": "monir-58",
       "title": "Y. Rodriguez vs S. Garcia",
       "slug": "y-rodriguez-vs-s-garcia",
       "cat": "Football",
