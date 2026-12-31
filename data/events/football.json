@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/31/2026, 6:37:46 AM IST",
+  "last_updated": "12/31/2026, 1:30:36 PM IST",
   "source": "AryanStreams Official Feed",
   "events": [
     {
@@ -143,57 +143,35 @@
       "dashStreams": []
     },
     {
-      "id": "monir-0",
-      "title": "AEW vs AEW",
-      "slug": "aew-vs-aew",
+      "id": "monir-2",
+      "title": "Central Coast vs Melbourne City",
+      "slug": "central-coast-vs-melbourne-city",
       "cat": "Football",
       "status": "live",
       "event": {
-        "name": "AEW Dynamite",
+        "name": "A-League Men",
         "category": "Football",
-        "teamA": "AEW",
-        "teamB": "AEW",
-        "startTimeIST": "2026-12-31 06:00:00 AM"
+        "teamA": "Central Coast",
+        "teamB": "Melbourne City",
+        "startTimeIST": "2026-12-31 02:00:00 PM"
       },
       "dashStreams": [
         {
-          "title": "TSN SPORTS FHD",
+          "title": "TNT SPORTS FHD",
           "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
-          "key": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
         },
         {
-          "title": "FOX SPORTS FHD",
+          "title": "SportDigital FussBall",
           "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd",
-          "key": "9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426"
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
         }
       ]
     },
     {
-      "id": "monir-1",
-      "title": "Bulls vs Celtic",
-      "slug": "bulls-vs-celtic",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "NBA",
-        "category": "Football",
-        "teamA": "Bulls",
-        "teamB": "Celtics",
-        "startTimeIST": "2026-12-31 07:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "Link 1",
-          "type": "hls",
-          "url": "https://no.link",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-2",
+      "id": "monir-3",
       "title": "GOLF EVENTOS vs GOLF EVENTOS",
       "slug": "golf-eventos-vs-golf-eventos",
       "cat": "Football",
@@ -227,17 +205,17 @@
       ]
     },
     {
-      "id": "monir-3",
-      "title": "Jazz vs Knick",
-      "slug": "jazz-vs-knick",
+      "id": "monir-8",
+      "title": "Abha vs Al-Fateh",
+      "slug": "abha-vs-al-fateh",
       "cat": "Football",
-      "status": "live",
+      "status": "upcoming",
       "event": {
-        "name": "NBA",
+        "name": "Saudi Pro League",
         "category": "Football",
-        "teamA": "Jazz",
-        "teamB": "Knicks",
-        "startTimeIST": "2026-12-31 08:00:00 AM"
+        "teamA": "Abha",
+        "teamB": "Al-Fateh",
+        "startTimeIST": "2027-01-01 06:50:00 PM"
       },
       "dashStreams": [
         {
@@ -249,17 +227,17 @@
       ]
     },
     {
-      "id": "monir-4",
-      "title": "Pistons vs Pelican",
-      "slug": "pistons-vs-pelican",
+      "id": "monir-12",
+      "title": "Al-Nassr vs Al-Hilal",
+      "slug": "al-nassr-vs-al-hilal",
       "cat": "Football",
-      "status": "live",
+      "status": "upcoming",
       "event": {
-        "name": "NBA",
+        "name": "Saudi Pro League",
         "category": "Football",
-        "teamA": "Pistons",
-        "teamB": "Pelicans",
-        "startTimeIST": "2026-12-31 06:00:00 AM"
+        "teamA": "Al-Nassr",
+        "teamB": "Al-Hilal",
+        "startTimeIST": "2027-01-01 10:30:00 PM"
       },
       "dashStreams": [
         {
@@ -271,107 +249,39 @@
       ]
     },
     {
-      "id": "monir-5",
-      "title": "Raptors vs Wizard",
-      "slug": "raptors-vs-wizard",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "NBA",
-        "category": "Football",
-        "teamA": "Raptors",
-        "teamB": "Wizards",
-        "startTimeIST": "2026-12-31 06:30:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "TSN 1 FHD",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "title": "TSN 4 FHD",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
-        },
-        {
-          "title": "NBA TV FHD",
-          "type": "dash",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd",
-          "key": "84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef"
-        },
-        {
-          "title": "NBA FHD (2)",
-          "type": "hls",
-          "url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8",
-          "key": ""
-        },
-        {
-          "title": "5Sport FHD",
-          "type": "hls",
-          "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-6",
-      "title": "Suns vs 76er",
-      "slug": "suns-vs-76er",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "NBA",
-        "category": "Football",
-        "teamA": "Suns",
-        "teamB": "76ers",
-        "startTimeIST": "2026-12-31 08:00:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "5Sport LIVE",
-          "type": "hls",
-          "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-7",
-      "title": "Utah vs Miami Hurricane",
-      "slug": "utah-vs-miami-hurricane",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "NCAA Division FBS",
-        "category": "Football",
-        "teamA": "Utah",
-        "teamB": "Miami Hurricanes",
-        "startTimeIST": "2026-12-31 06:30:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "TSN 3 FHD",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-        }
-      ]
-    },
-    {
-      "id": "monir-14",
-      "title": "Central Coast vs Melbourne City",
-      "slug": "central-coast-vs-melbourne-city",
+      "id": "monir-13",
+      "title": "Auckland vs Adelaide United",
+      "slug": "auckland-vs-adelaide-united",
       "cat": "Football",
       "status": "upcoming",
       "event": {
         "name": "A-League Men",
         "category": "Football",
-        "teamA": "Central Coast",
-        "teamB": "Melbourne City",
-        "startTimeIST": "2026-12-31 02:00:00 PM"
+        "teamA": "Auckland",
+        "teamB": "Adelaide United",
+        "startTimeIST": "2027-01-01 10:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-14",
+      "title": "Barnsley vs Notts County",
+      "slug": "barnsley-vs-notts-county",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "League One",
+        "category": "Football",
+        "teamA": "Barnsley",
+        "teamB": "Notts County",
+        "startTimeIST": "2027-01-01 09:00:00 PM"
       },
       "dashStreams": [
         {
@@ -384,6 +294,160 @@
     },
     {
       "id": "monir-15",
+      "title": "Birmingham vs Portsmouth",
+      "slug": "birmingham-vs-portsmouth",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Championship",
+        "category": "Football",
+        "teamA": "Birmingham",
+        "teamB": "Portsmouth",
+        "startTimeIST": "2027-01-01 09:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-16",
+      "title": "Blackpool vs Doncaster",
+      "slug": "blackpool-vs-doncaster",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "League One",
+        "category": "Football",
+        "teamA": "Blackpool",
+        "teamB": "Doncaster",
+        "startTimeIST": "2027-01-01 09:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-17",
+      "title": "Bristol City vs West Ham",
+      "slug": "bristol-city-vs-west-ham",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Championship",
+        "category": "Football",
+        "teamA": "Bristol City",
+        "teamB": "West Ham",
+        "startTimeIST": "2027-01-01 09:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-18",
+      "title": "Bromley vs Stevenage",
+      "slug": "bromley-vs-stevenage",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "League One",
+        "category": "Football",
+        "teamA": "Bromley",
+        "teamB": "Stevenage",
+        "startTimeIST": "2027-01-01 09:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-19",
+      "title": "Burnley vs Sheffield Utd",
+      "slug": "burnley-vs-sheffield-utd",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Championship",
+        "category": "Football",
+        "teamA": "Burnley",
+        "teamB": "Sheffield Utd",
+        "startTimeIST": "2027-01-01 11:30:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-20",
+      "title": "Cagliari vs Genoa",
+      "slug": "cagliari-vs-genoa",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Serie A",
+        "category": "Football",
+        "teamA": "Cagliari",
+        "teamB": "Genoa",
+        "startTimeIST": "2027-01-02 05:30:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-21",
+      "title": "Derby vs Blackburn",
+      "slug": "derby-vs-blackburn",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Championship",
+        "category": "Football",
+        "teamA": "Derby",
+        "teamB": "Blackburn",
+        "startTimeIST": "2027-01-01 09:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-22",
       "title": "ISL vs ISL",
       "slug": "isl-vs-isl",
       "cat": "Football",
@@ -423,7 +487,475 @@
       ]
     },
     {
-      "id": "monir-16",
+      "id": "monir-23",
+      "title": "Leeds vs Everton",
+      "slug": "leeds-vs-everton",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Premier League",
+        "category": "Football",
+        "teamA": "Leeds",
+        "teamB": "Everton",
+        "startTimeIST": "2027-01-02 02:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-24",
+      "title": "Leyton Orient vs Oxford Utd",
+      "slug": "leyton-orient-vs-oxford-utd",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "League One",
+        "category": "Football",
+        "teamA": "Leyton Orient",
+        "teamB": "Oxford Utd",
+        "startTimeIST": "2027-01-01 09:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-25",
+      "title": "Middlesbrough vs Preston",
+      "slug": "middlesbrough-vs-preston",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Championship",
+        "category": "Football",
+        "teamA": "Middlesbrough",
+        "teamB": "Preston",
+        "startTimeIST": "2027-01-01 09:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-26",
+      "title": "Millwall vs Wolve",
+      "slug": "millwall-vs-wolve",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Championship",
+        "category": "Football",
+        "teamA": "Millwall",
+        "teamB": "Wolves",
+        "startTimeIST": "2027-01-01 06:30:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-27",
+      "title": "Neom vs Al-Ahli",
+      "slug": "neom-vs-al-ahli",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Saudi Pro League",
+        "category": "Football",
+        "teamA": "Neom",
+        "teamB": "Al-Ahli",
+        "startTimeIST": "2027-01-01 08:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-28",
+      "title": "Norwich vs Lincoln",
+      "slug": "norwich-vs-lincoln",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Championship",
+        "category": "Football",
+        "teamA": "Norwich",
+        "teamB": "Lincoln",
+        "startTimeIST": "2027-01-01 09:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-29",
+      "title": "Reading vs MK Don",
+      "slug": "reading-vs-mk-don",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "League One",
+        "category": "Football",
+        "teamA": "Reading",
+        "teamB": "MK Dons",
+        "startTimeIST": "2027-01-01 09:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-30",
+      "title": "Southampton vs Cardiff",
+      "slug": "southampton-vs-cardiff",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Championship",
+        "category": "Football",
+        "teamA": "Southampton",
+        "teamB": "Cardiff",
+        "startTimeIST": "2027-01-01 09:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-31",
+      "title": "Swansea vs Charlton",
+      "slug": "swansea-vs-charlton",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Championship",
+        "category": "Football",
+        "teamA": "Swansea",
+        "teamB": "Charlton",
+        "startTimeIST": "2027-01-01 09:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-32",
+      "title": "Sydney FC vs Brisbane Roar",
+      "slug": "sydney-fc-vs-brisbane-roar",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "A-League Men",
+        "category": "Football",
+        "teamA": "Sydney FC",
+        "teamB": "Brisbane Roar",
+        "startTimeIST": "2027-01-02 02:40:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-33",
+      "title": "Watford vs QPR",
+      "slug": "watford-vs-qpr",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Championship",
+        "category": "Football",
+        "teamA": "Watford",
+        "teamB": "QPR",
+        "startTimeIST": "2027-01-01 09:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-34",
+      "title": "Wellington vs Newcastle Jet",
+      "slug": "wellington-vs-newcastle-jet",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "A-League Men",
+        "category": "Football",
+        "teamA": "Wellington",
+        "teamB": "Newcastle Jets",
+        "startTimeIST": "2027-01-02 10:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-35",
+      "title": "West Brom vs Stoke",
+      "slug": "west-brom-vs-stoke",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Championship",
+        "category": "Football",
+        "teamA": "West Brom",
+        "teamB": "Stoke",
+        "startTimeIST": "2027-01-01 09:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-36",
+      "title": "Western Sydney vs Macarthur",
+      "slug": "western-sydney-vs-macarthur",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "A-League Men",
+        "category": "Football",
+        "teamA": "Western Sydney",
+        "teamB": "Macarthur",
+        "startTimeIST": "2027-01-01 02:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-37",
+      "title": "Wigan vs Bradford",
+      "slug": "wigan-vs-bradford",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "League One",
+        "category": "Football",
+        "teamA": "Wigan",
+        "teamB": "Bradford",
+        "startTimeIST": "2027-01-01 09:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-38",
+      "title": "Wimbledon vs Peterborough Utd",
+      "slug": "wimbledon-vs-peterborough-utd",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "League One",
+        "category": "Football",
+        "teamA": "Wimbledon",
+        "teamB": "Peterborough Utd",
+        "startTimeIST": "2027-01-01 09:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-39",
+      "title": "Wrexham vs Bolton",
+      "slug": "wrexham-vs-bolton",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Championship",
+        "category": "Football",
+        "teamA": "Wrexham",
+        "teamB": "Bolton",
+        "startTimeIST": "2027-01-01 09:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-40",
+      "title": "Wycombe vs Leicester",
+      "slug": "wycombe-vs-leicester",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "League One",
+        "category": "Football",
+        "teamA": "Wycombe",
+        "teamB": "Leicester",
+        "startTimeIST": "2027-01-01 09:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-41",
+      "title": "AEW vs AEW",
+      "slug": "aew-vs-aew",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "AEW Dynamite",
+        "category": "Football",
+        "teamA": "AEW",
+        "teamB": "AEW",
+        "startTimeIST": "2027-01-07 06:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "TSN SPORTS FHD",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+          "key": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
+        },
+        {
+          "title": "FOX SPORTS FHD",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd",
+          "key": "9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426"
+        }
+      ]
+    },
+    {
+      "id": "monir-42",
+      "title": "Bengals vs Raven",
+      "slug": "bengals-vs-raven",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "NFL",
+        "category": "Football",
+        "teamA": "Bengals",
+        "teamB": "Ravens",
+        "startTimeIST": "2027-01-01 07:15:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-43",
+      "title": "Cavaliers vs Clipper",
+      "slug": "cavaliers-vs-clipper",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "NBA",
+        "category": "Football",
+        "teamA": "Cavaliers",
+        "teamB": "Clippers",
+        "startTimeIST": "2027-01-01 02:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-44",
       "title": "Formula 1 vs Formula 1",
       "slug": "formula-1-vs-formula-1",
       "cat": "Football",
@@ -499,7 +1031,95 @@
       ]
     },
     {
-      "id": "monir-17",
+      "id": "monir-45",
+      "title": "Hawks vs Buck",
+      "slug": "hawks-vs-buck",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "NBA",
+        "category": "Football",
+        "teamA": "Hawks",
+        "teamB": "Bucks",
+        "startTimeIST": "2027-01-01 02:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-46",
+      "title": "Hornets vs Spur",
+      "slug": "hornets-vs-spur",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "NBA",
+        "category": "Football",
+        "teamA": "Hornets",
+        "teamB": "Spurs",
+        "startTimeIST": "2027-01-01 12:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-47",
+      "title": "Kings vs Net",
+      "slug": "kings-vs-net",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "NBA",
+        "category": "Football",
+        "teamA": "Kings",
+        "teamB": "Nets",
+        "startTimeIST": "2027-01-01 05:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-48",
+      "title": "Missouri vs Baylor",
+      "slug": "missouri-vs-baylor",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "NCAA Division FBS",
+        "category": "Football",
+        "teamA": "Missouri",
+        "teamB": "Baylor",
+        "startTimeIST": "2027-01-01 06:30:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-49",
       "title": "MotoGP vs MotoGP",
       "slug": "motogp-vs-motogp",
       "cat": "Football",
@@ -557,7 +1177,51 @@
       ]
     },
     {
-      "id": "monir-18",
+      "id": "monir-50",
+      "title": "Nebraska vs Florida",
+      "slug": "nebraska-vs-florida",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "NCAA Division FBS",
+        "category": "Football",
+        "teamA": "Nebraska",
+        "teamB": "Florida",
+        "startTimeIST": "2026-12-31 11:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-51",
+      "title": "Ole Miss vs USC",
+      "slug": "ole-miss-vs-usc",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "NCAA Division FBS",
+        "category": "Football",
+        "teamA": "Ole Miss",
+        "teamB": "USC",
+        "startTimeIST": "2027-01-01 02:45:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-52",
       "title": "One Friday Fights vs One Friday Fight",
       "slug": "one-friday-fights-vs-one-friday-fight",
       "cat": "Football",
@@ -579,7 +1243,51 @@
       ]
     },
     {
-      "id": "monir-19",
+      "id": "monir-53",
+      "title": "Pacers vs Magic",
+      "slug": "pacers-vs-magic",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "NBA",
+        "category": "Football",
+        "teamA": "Pacers",
+        "teamB": "Magic",
+        "startTimeIST": "2027-01-01 02:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-54",
+      "title": "Pelicans vs Laker",
+      "slug": "pelicans-vs-laker",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "NBA",
+        "category": "Football",
+        "teamA": "Pelicans",
+        "teamB": "Lakers",
+        "startTimeIST": "2027-01-01 07:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-55",
       "title": "SmackDown vs SmackDown",
       "slug": "smackdown-vs-smackdown",
       "cat": "Football",
@@ -613,47 +1321,95 @@
       ]
     },
     {
-      "id": "monir-20",
-      "title": "Warriors vs Rocket",
-      "slug": "warriors-vs-rocket",
+      "id": "monir-56",
+      "title": "Suns vs Knick",
+      "slug": "suns-vs-knick",
       "cat": "Football",
       "status": "upcoming",
       "event": {
         "name": "NBA",
         "category": "Football",
-        "teamA": "Warriors",
-        "teamB": "Rockets",
-        "startTimeIST": "2026-12-31 09:00:00 AM"
+        "teamA": "Suns",
+        "teamB": "Knicks",
+        "startTimeIST": "2027-01-01 08:00:00 AM"
       },
       "dashStreams": [
         {
-          "title": "NBA TV FHD",
-          "type": "dash",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd",
-          "key": "84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef"
-        },
-        {
-          "title": "NBA FHD (2)",
+          "title": "Link 1",
           "type": "hls",
-          "url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8",
-          "key": ""
-        },
-        {
-          "title": "5Sport FHD",
-          "type": "hls",
-          "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
-          "key": ""
-        },
-        {
-          "title": "5Sport 4K",
-          "type": "hls",
-          "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8",
+          "url": "https://no.link",
           "key": ""
         }
       ]
     },
     {
-      "id": "monir-21",
+      "id": "monir-57",
+      "title": "Thunder vs Heat",
+      "slug": "thunder-vs-heat",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "NBA",
+        "category": "Football",
+        "teamA": "Thunder",
+        "teamB": "Heat",
+        "startTimeIST": "2027-01-01 07:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-58",
+      "title": "Timberwolves vs Nugget",
+      "slug": "timberwolves-vs-nugget",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "NBA",
+        "category": "Football",
+        "teamA": "Timberwolves",
+        "teamB": "Nuggets",
+        "startTimeIST": "2027-01-01 03:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-59",
+      "title": "UCLA vs SMU",
+      "slug": "ucla-vs-smu",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "NCAA Division FBS",
+        "category": "Football",
+        "teamA": "UCLA",
+        "teamB": "SMU",
+        "startTimeIST": "2027-01-01 01:00:00 AM"
+      },
+      "dashStreams": [
+        {
+          "title": "Link 1",
+          "type": "hls",
+          "url": "https://no.link",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-60",
       "title": "WWE NXT vs WWE NXT",
       "slug": "wwe-nxt-vs-wwe-nxt",
       "cat": "Football",
@@ -693,7 +1449,7 @@
       ]
     },
     {
-      "id": "monir-22",
+      "id": "monir-61",
       "title": "WWE RAW vs WWE RAW",
       "slug": "wwe-raw-vs-wwe-raw",
       "cat": "Football",
@@ -739,7 +1495,7 @@
       ]
     },
     {
-      "id": "monir-23",
+      "id": "monir-62",
       "title": "Y. Rodriguez vs S. Garcia",
       "slug": "y-rodriguez-vs-s-garcia",
       "cat": "Football",
