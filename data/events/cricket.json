@@ -1,103 +1,7 @@
 {
-  "last_updated": "1/1/2027, 4:14:59 PM IST",
+  "last_updated": "1/2/2027, 12:15:23 AM IST",
   "source": "AryanStreams Official Feed",
   "events": [
-    {
-      "id": "3417",
-      "title": "D3 T20 Trophy",
-      "slug": "d3-t20-trophy",
-      "cat": "Cricket",
-      "status": "live",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "D3 T20 Trophy",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "teamA": "D3 T20",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "teamB": "D3 T20",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "startTimeIST": "2027-01-01 13:15:38 IST",
-        "endTimeIST": "2027-01-01 22:30:46 IST"
-      },
-      "dashStreams": [
-        {
-          "title": "T SPORTS - LQ",
-          "type": "hls",
-          "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "3370",
-      "title": "Brisbane Heat vs Hobart Hurricanes",
-      "slug": "Brisbane-Heat-vs-Hobart-Hurricanes",
-      "cat": "Cricket",
-      "status": "live",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Big Bash League",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "teamA": "Brisbane Heat",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187736/image",
-        "teamB": "Hobart Hurricanes",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-        "startTimeIST": "2027-01-01 13:45:00 IST",
-        "endTimeIST": "2027-01-01 17:45:00 IST"
-      },
-      "dashStreams": [
-        {
-          "title": "WILLOW - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd",
-          "key": "8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc"
-        },
-        {
-          "title": "FOX CRICKET - AQ",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
-          "key": "3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e"
-        },
-        {
-          "title": "WILLOW - ALT",
-          "type": "dash",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd",
-          "key": "8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc"
-        },
-        {
-          "title": "SKY CRICKET - AQ",
-          "type": "hls",
-          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "key": ""
-        },
-        {
-          "title": "TEN SPORTS HD",
-          "type": "hls",
-          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "key": ""
-        },
-        {
-          "title": "PTV SPORTS HD",
-          "type": "hls",
-          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "key": ""
-        },
-        {
-          "title": "EUROSPORT HD",
-          "type": "hls",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-          "key": ""
-        },
-        {
-          "title": "TAPMAD - AQ",
-          "type": "hls",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-          "key": ""
-        }
-      ]
-    },
     {
       "id": "3420",
       "title": "Sydney Thunder vs Perth Scorchers",
@@ -117,6 +21,33 @@
         "endTimeIST": "2027-01-02 17:45:00 IST"
       },
       "dashStreams": []
+    },
+    {
+      "id": "3417",
+      "title": "D3 T20 Trophy",
+      "slug": "d3-t20-trophy",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Cricket",
+        "category": "Cricket",
+        "type": "D3 T20 Trophy",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamA": "D3 T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamB": "D3 T20",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "startTimeIST": "2027-01-03 12:00:37 IST",
+        "endTimeIST": "2027-01-03 22:00:45 IST"
+      },
+      "dashStreams": [
+        {
+          "title": "T SPORTS - LQ",
+          "type": "hls",
+          "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
+          "key": ""
+        }
+      ]
     },
     {
       "id": "3421",
@@ -287,150 +218,76 @@
       "dashStreams": []
     },
     {
-      "id": "monir-0",
-      "title": "D3 T20 vs D3 T20",
+      "id": "monir-27",
+      "title": "D3 T20 Vs D3 T20",
       "slug": "d3-t20-vs-d3-t20",
       "cat": "Cricket",
-      "status": "live",
+      "status": "upcoming",
       "event": {
         "name": "D3 T20 Trophy",
         "category": "Cricket",
         "teamA": "D3 T20",
         "teamB": "D3 T20",
-        "startTimeIST": "2027-01-01 01:45:00 PM"
+        "startTimeIST": "02/01/2027 12:30:00 PM"
       },
       "dashStreams": [
         {
-          "title": "T SPORTS HD",
+          "title": "T SPORTS TV",
           "type": "hls",
           "url": "http://103.209.196.22:84/feed1001/index.m3u8",
           "key": ""
         },
         {
-          "title": "T SPORTS SD",
+          "title": "T SPORTS HD",
           "type": "hls",
-          "url": "http://80.97.161.64/r/d3/master.m3u8",
+          "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
           "key": ""
         }
       ]
     },
     {
-      "id": "monir-1",
-      "title": "HEA vs HUR",
-      "slug": "hea-vs-hur",
+      "id": "monir-30",
+      "title": "BBL Vs BBL",
+      "slug": "bbl-vs-bbl",
       "cat": "Cricket",
-      "status": "live",
+      "status": "upcoming",
       "event": {
         "name": "Big Bash League",
         "category": "Cricket",
-        "teamA": "HEA",
-        "teamB": "HUR",
-        "startTimeIST": "2027-01-01 02:15:00 PM"
+        "teamA": "BBL",
+        "teamB": "BBL",
+        "startTimeIST": "02/01/2027 02:00:00 PM"
       },
       "dashStreams": [
         {
           "title": "WILLOW FHD",
           "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd",
-          "key": "8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc"
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd",
+          "key": "9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831"
         },
         {
-          "title": "FOX CRICKET FHD",
+          "title": "FOX SPORTS FHD",
           "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
           "key": "3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e"
         },
         {
-          "title": "FANCODE2 FHD",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+          "title": "SERVER TV+ HD.",
+          "type": "hls",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "key": ""
         },
         {
           "title": "WILLOW ALT",
           "type": "dash",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd",
-          "key": "8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc"
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd",
+          "key": "9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831"
         },
         {
-          "title": "SKY CRICKET FHD",
-          "type": "hls",
-          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8",
-          "key": ""
-        },
-        {
-          "title": "TEN SPORTS HD",
-          "type": "hls",
-          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "key": ""
-        },
-        {
-          "title": "TAPMAD FHD",
-          "type": "hls",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-          "key": ""
-        },
-        {
-          "title": "PTV SPORTS HD",
-          "type": "hls",
-          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "key": ""
-        },
-        {
-          "title": "EUROSPORT HD",
-          "type": "hls",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-          "key": ""
-        },
-        {
-          "title": "SD SERVER",
+          "title": "LOW QUALITY (USE VPN)",
           "type": "hls",
           "url": "http://193.47.62.50/hls/SSSSAA.m3u8",
           "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-3",
-      "title": "APL vs APL",
-      "slug": "apl-vs-apl",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Afghanistan Premier League",
-        "category": "Cricket",
-        "teamA": "APL",
-        "teamB": "APL",
-        "startTimeIST": "2027-01-07 09:30:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "Link 1",
-          "type": "hls",
-          "url": "ok",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-4",
-      "title": "AUS vs NZ",
-      "slug": "aus-vs-nz",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Trans-Tasman Trophy",
-        "category": "Cricket",
-        "teamA": "AUS",
-        "teamB": "NZ",
-        "startTimeIST": "2027-01-04 05:30:00 AM"
-      },
-      "dashStreams": [
-        {
-          "title": "TNT SPORTS FHD",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
         },
         {
           "title": "FANCODE FHD",
@@ -439,130 +296,16 @@
           "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
         },
         {
-          "title": "PTV SPORTS HD",
-          "type": "hls",
-          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "key": ""
-        },
-        {
-          "title": "TAPMAD FHD",
-          "type": "hls",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-          "key": ""
-        },
-        {
-          "title": "TEN SPORTS HD",
-          "type": "hls",
-          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "key": ""
-        },
-        {
-          "title": "SD SERVER",
-          "type": "hls",
-          "url": "http://193.47.62.44/hls/55666.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-5",
-      "title": "IND vs ZIM",
-      "slug": "ind-vs-zim",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "One Day International",
-        "category": "Cricket",
-        "teamA": "IND",
-        "teamB": "ZIM",
-        "startTimeIST": "2027-01-03 02:30:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "Link 1",
-          "type": "hls",
-          "url": "ok",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-6",
-      "title": "SA vs ENG",
-      "slug": "sa-vs-eng",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Basil D'Oliveira Trophy",
-        "category": "Cricket",
-        "teamA": "SA",
-        "teamB": "ENG",
-        "startTimeIST": "2027-01-03 02:30:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "WILLOW FHD",
-          "type": "dash",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd",
-          "key": "551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e"
-        },
-        {
-          "title": "FANCODE FHD",
+          "title": "FANCODE FHD 2",
           "type": "dash",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
           "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
         },
         {
-          "title": "WILLOW ALT",
+          "title": "EUROSPORTS FHD",
           "type": "dash",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd",
-          "key": "551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e"
-        },
-        {
-          "title": "SKY CRICKET FHD",
-          "type": "hls",
-          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8",
-          "key": ""
-        },
-        {
-          "title": "TAPMAD FHD",
-          "type": "hls",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "key": ""
-        },
-        {
-          "title": "A SPORTS HD",
-          "type": "hls",
-          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "key": ""
-        },
-        {
-          "title": "SD SERVER",
-          "type": "hls",
-          "url": "http://193.47.62.44/hls/55666.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-7",
-      "title": "THU vs SCO",
-      "slug": "thu-vs-sco",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Big Bash League",
-        "category": "Cricket",
-        "teamA": "THU",
-        "teamB": "SCO",
-        "startTimeIST": "2027-01-02 02:15:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "Link 1",
-          "type": "hls",
-          "url": "https://no.link",
-          "key": ""
+          "url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+          "key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
         }
       ]
     },
