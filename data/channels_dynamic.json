@@ -1,7 +1,7 @@
 {
-  "last_updated": "1/1/2027, 3:41:46 AM IST",
+  "last_updated": "1/1/2027, 8:21:47 AM IST",
   "channel_count": 80,
-  "event_count": 60,
+  "event_count": 57,
   "channels": {
     "prime": {
       "type": "mpd",
@@ -650,6 +650,120 @@
         }
       ]
     },
+    "3366": {
+      "title": "Cincinnati Bengals vs Baltimore Ravens",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "tsn_sports_1___aq_0",
+          "title": "TSN SPORTS 1 - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "kid": "14eeabf30c14b7fbf3008c03099ce011",
+          "key": "17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "stream_id": "tsn_sports_4___aq_1",
+          "title": "TSN SPORTS 4 - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "kid": "abc5b2883121012850ebda05b528c5ec",
+          "key": "e5250924f4b738905f7163a0134587a7"
+        },
+        {
+          "stream_id": "tsn_sports_5___aq_2",
+          "title": "TSN SPORTS 5 - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "kid": "385ceb9714b75e0cef61254f80b31002",
+          "key": "18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "stream_id": "sky_top_event___aq_3",
+          "title": "SKY TOP EVENT - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "kid": "368bd4ebe301406897324bc777650411",
+          "key": "69d27c2c2b7de927d67aacc973259901"
+        }
+      ]
+    },
+    "cincinnati-bengals-vs-baltimore-ravens": {
+      "title": "Cincinnati Bengals vs Baltimore Ravens",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "tsn_sports_1___aq_0",
+          "title": "TSN SPORTS 1 - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "kid": "14eeabf30c14b7fbf3008c03099ce011",
+          "key": "17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "stream_id": "tsn_sports_4___aq_1",
+          "title": "TSN SPORTS 4 - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "kid": "abc5b2883121012850ebda05b528c5ec",
+          "key": "e5250924f4b738905f7163a0134587a7"
+        },
+        {
+          "stream_id": "tsn_sports_5___aq_2",
+          "title": "TSN SPORTS 5 - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "kid": "385ceb9714b75e0cef61254f80b31002",
+          "key": "18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "stream_id": "sky_top_event___aq_3",
+          "title": "SKY TOP EVENT - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "kid": "368bd4ebe301406897324bc777650411",
+          "key": "69d27c2c2b7de927d67aacc973259901"
+        }
+      ]
+    },
+    "cincinnatibengalsvsbaltimoreravens": {
+      "title": "Cincinnati Bengals vs Baltimore Ravens",
+      "status": "live",
+      "streams": [
+        {
+          "stream_id": "tsn_sports_1___aq_0",
+          "title": "TSN SPORTS 1 - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "kid": "14eeabf30c14b7fbf3008c03099ce011",
+          "key": "17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "stream_id": "tsn_sports_4___aq_1",
+          "title": "TSN SPORTS 4 - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "kid": "abc5b2883121012850ebda05b528c5ec",
+          "key": "e5250924f4b738905f7163a0134587a7"
+        },
+        {
+          "stream_id": "tsn_sports_5___aq_2",
+          "title": "TSN SPORTS 5 - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "kid": "385ceb9714b75e0cef61254f80b31002",
+          "key": "18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "stream_id": "sky_top_event___aq_3",
+          "title": "SKY TOP EVENT - AQ",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "kid": "368bd4ebe301406897324bc777650411",
+          "key": "69d27c2c2b7de927d67aacc973259901"
+        }
+      ]
+    },
     "south-africa-vs-england": {
       "title": "South Africa vs England",
       "status": "upcoming",
@@ -850,23 +964,55 @@
         }
       ]
     },
-    "cavaliersvsclipper": {
-      "title": "Cavaliers vs Clipper",
+    "bengalsvsraven": {
+      "title": "Bengals vs Raven",
       "status": "live",
       "streams": [
         {
-          "stream_id": "hd_server_0",
-          "title": "HD SERVER",
+          "stream_id": "tsn_1_fhd_0",
+          "title": "TSN 1 FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "kid": "14eeabf30c14b7fbf3008c03099ce011",
+          "key": "17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "stream_id": "tsn_4_fhd_1",
+          "title": "TSN 4 FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "kid": "abc5b2883121012850ebda05b528c5ec",
+          "key": "e5250924f4b738905f7163a0134587a7"
+        },
+        {
+          "stream_id": "tsn_5_fhd_2",
+          "title": "TSN 5 FHD",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "kid": "385ceb9714b75e0cef61254f80b31002",
+          "key": "18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "stream_id": "sky_top_event_de_3",
+          "title": "SKY TOP EVENT DE",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "kid": "368bd4ebe301406897324bc777650411",
+          "key": "69d27c2c2b7de927d67aacc973259901"
+        },
+        {
+          "stream_id": "5sport_live_4",
+          "title": "5Sport LIVE",
           "type": "m3u8",
-          "url": "https://live-ng.kinescopecdn.net/6ef6da13-38b4-493a-9dd3-cd220ee79819/master.m3u8",
+          "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8",
           "kid": "",
           "key": ""
         },
         {
-          "stream_id": "low_quality_1",
-          "title": "LOW QUALITY",
+          "stream_id": "nfl_fhd_5",
+          "title": "NFL FHD",
           "type": "m3u8",
-          "url": "http://193.47.62.59/hls/SBBBA.m3u8",
+          "url": "http://193.47.62.55/hls/NNNN.m3u8",
           "kid": "",
           "key": ""
         }
@@ -902,119 +1048,113 @@
         }
       ]
     },
-    "hawksvsbuck": {
-      "title": "Hawks vs Buck",
+    "missourivsbaylor": {
+      "title": "Missouri vs Baylor",
       "status": "live",
       "streams": [
         {
-          "stream_id": "hd_server_0",
-          "title": "HD SERVER",
+          "stream_id": "cfb_hd_0",
+          "title": "CFB HD",
           "type": "m3u8",
-          "url": "https://chatgpt.hereisman.net/playlist/63768/load-playlist.m3u8",
+          "url": "https://chatgpt.hereisman.net/playlist/63802/load-playlist",
           "kid": "",
           "key": ""
         },
         {
-          "stream_id": "nba_live_1",
-          "title": "NBA LIVE",
+          "stream_id": "sd_server_1",
+          "title": "SD SERVER",
           "type": "m3u8",
-          "url": "https://chatgpt.hereisman.net/playlist/63777/load-playlist.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "stream_id": "hd_quality_2",
-          "title": "HD QUALITY",
-          "type": "m3u8",
-          "url": "https://live-ng.kinescopecdn.net/68f88f8e-53e6-4570-b34e-bb5cfe225619/master.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "stream_id": "low_quality_3",
-          "title": "LOW QUALITY",
-          "type": "m3u8",
-          "url": "http://193.47.62.50/hls/SBBB.m3u8",
+          "url": "http://193.47.62.59/hls/J888.m3u8",
           "kid": "",
           "key": ""
         }
       ]
     },
-    "kingsvsnet": {
-      "title": "Kings vs Net",
+    "pelicansvslaker": {
+      "title": "Pelicans vs Laker",
       "status": "live",
       "streams": [
         {
-          "stream_id": "link_1_0",
-          "title": "Link 1",
+          "stream_id": "nba_fhd_0",
+          "title": "NBA FHD",
           "type": "m3u8",
-          "url": "https://no.link",
+          "url": "https://live-ng.kinescopecdn.net/fd34effa-a798-4943-861e-631b6c241e3d/master.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "sd_server_1",
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "url": "http://193.47.62.59/hls/OPPPAAA.m3u8",
           "kid": "",
           "key": ""
         }
       ]
     },
-    "olemissvsusc": {
-      "title": "Ole Miss vs USC",
+    "sunsvsknick": {
+      "title": "Suns vs Knick",
       "status": "live",
       "streams": [
         {
-          "stream_id": "espn_deportes_fhd_0",
-          "title": "ESPN DEPORTES FHD",
+          "stream_id": "nba_tv_fhd_0",
+          "title": "NBA TV FHD",
           "type": "mpd",
-          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "kid": "65cb9621899ef1b3815e01f9d441aa9f",
-          "key": "a4fa4d7cb0525057990cd5a34802b0e7"
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd",
+          "kid": "84077d18bcf234a42de3745be106a87f",
+          "key": "aee3069c062ec8ee6bfdd32985f287ef"
+        },
+        {
+          "stream_id": "nba_fhd_1",
+          "title": "NBA FHD",
+          "type": "m3u8",
+          "url": "https://live-ng.kinescopecdn.net/418ed5ea-bca2-4a53-9865-82371d2007dc/master.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "nba_fhd__2__2",
+          "title": "NBA FHD (2)",
+          "type": "m3u8",
+          "url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "5sport_fhd_3",
+          "title": "5Sport FHD",
+          "type": "m3u8",
+          "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "stream_id": "sd_server_4",
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "url": "http://193.47.62.41/hls/OPPPA.m3u8",
+          "kid": "",
+          "key": ""
         }
       ]
     },
-    "pacersvsmagic": {
-      "title": "Pacers vs Magic",
+    "thundervsheat": {
+      "title": "Thunder vs Heat",
       "status": "live",
       "streams": [
         {
-          "stream_id": "hd_server_0",
-          "title": "HD SERVER",
+          "stream_id": "nba_fhd_0",
+          "title": "NBA FHD",
           "type": "m3u8",
-          "url": "https://chatgpt.hereisman.net/playlist/63774/load-playlist.m3u8",
+          "url": "https://live-ng.kinescopecdn.net/8696a979-b055-4817-8076-f99e87032fb6/master.m3u8",
           "kid": "",
           "key": ""
         },
         {
-          "stream_id": "hd_quality_1",
-          "title": "HD QUALITY",
+          "stream_id": "sd_server_1",
+          "title": "SD SERVER",
           "type": "m3u8",
-          "url": "https://live-ng.kinescopecdn.net/5caa7394-a6fe-479f-9abf-0c99ba0838a5/master.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "stream_id": "low_quality_2",
-          "title": "LOW QUALITY",
-          "type": "m3u8",
-          "url": "http://193.47.62.44/hls/SBBBAA.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    "timberwolvesvsnugget": {
-      "title": "Timberwolves vs Nugget",
-      "status": "live",
-      "streams": [
-        {
-          "stream_id": "hd_server_0",
-          "title": "HD SERVER",
-          "type": "m3u8",
-          "url": "https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/master.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "stream_id": "low_quality_1",
-          "title": "LOW QUALITY",
-          "type": "m3u8",
-          "url": "http://193.47.62.41/hls/SBBBAAA.m3u8",
+          "url": "http://193.47.62.44/hls/OPPPAA.m3u8",
           "kid": "",
           "key": ""
         }
@@ -1197,12 +1337,12 @@
       "status": "upcoming",
       "streams": [
         {
-          "stream_id": "link_1_0",
-          "title": "Link 1",
-          "type": "m3u8",
-          "url": "https://no.link",
-          "kid": "",
-          "key": ""
+          "stream_id": "tnt_sports_1_0",
+          "title": "TNT SPORTS 1",
+          "type": "mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749"
         }
       ]
     },
@@ -1630,52 +1770,6 @@
         }
       ]
     },
-    "bengalsvsraven": {
-      "title": "Bengals vs Raven",
-      "status": "upcoming",
-      "streams": [
-        {
-          "stream_id": "tsn_1_fhd_0",
-          "title": "TSN 1 FHD",
-          "type": "mpd",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "kid": "14eeabf30c14b7fbf3008c03099ce011",
-          "key": "17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "stream_id": "tsn_4_fhd_1",
-          "title": "TSN 4 FHD",
-          "type": "mpd",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "kid": "abc5b2883121012850ebda05b528c5ec",
-          "key": "e5250924f4b738905f7163a0134587a7"
-        },
-        {
-          "stream_id": "tsn_5_fhd_2",
-          "title": "TSN 5 FHD",
-          "type": "mpd",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "kid": "385ceb9714b75e0cef61254f80b31002",
-          "key": "18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "stream_id": "sky_top_event_de_3",
-          "title": "SKY TOP EVENT DE",
-          "type": "mpd",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "kid": "368bd4ebe301406897324bc777650411",
-          "key": "69d27c2c2b7de927d67aacc973259901"
-        },
-        {
-          "stream_id": "5sport_live_4",
-          "title": "5Sport LIVE",
-          "type": "m3u8",
-          "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
     "formula1vsformula1": {
       "title": "Formula 1 vs Formula 1",
       "status": "upcoming",
@@ -1762,20 +1856,6 @@
         }
       ]
     },
-    "missourivsbaylor": {
-      "title": "Missouri vs Baylor",
-      "status": "upcoming",
-      "streams": [
-        {
-          "stream_id": "link_1_0",
-          "title": "Link 1",
-          "type": "m3u8",
-          "url": "https://no.link",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
     "motogpvsmotogp": {
       "title": "MotoGP vs MotoGP",
       "status": "upcoming",
@@ -1852,20 +1932,6 @@
         }
       ]
     },
-    "pelicansvslaker": {
-      "title": "Pelicans vs Laker",
-      "status": "upcoming",
-      "streams": [
-        {
-          "stream_id": "link_1_0",
-          "title": "Link 1",
-          "type": "m3u8",
-          "url": "https://no.link",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
     "smackdownvssmackdown": {
       "title": "SmackDown vs SmackDown",
       "status": "upcoming",
@@ -1891,50 +1957,6 @@
           "title": "SD SERVER",
           "type": "m3u8",
           "url": "http://193.47.62.44/hls/kyyyA.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    "sunsvsknick": {
-      "title": "Suns vs Knick",
-      "status": "upcoming",
-      "streams": [
-        {
-          "stream_id": "nba_tv_fhd_0",
-          "title": "NBA TV FHD",
-          "type": "mpd",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd",
-          "kid": "84077d18bcf234a42de3745be106a87f",
-          "key": "aee3069c062ec8ee6bfdd32985f287ef"
-        },
-        {
-          "stream_id": "nba_fhd__2__1",
-          "title": "NBA FHD (2)",
-          "type": "m3u8",
-          "url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "stream_id": "5sport_fhd_2",
-          "title": "5Sport FHD",
-          "type": "m3u8",
-          "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    "thundervsheat": {
-      "title": "Thunder vs Heat",
-      "status": "upcoming",
-      "streams": [
-        {
-          "stream_id": "link_1_0",
-          "title": "Link 1",
-          "type": "m3u8",
-          "url": "https://no.link",
           "kid": "",
           "key": ""
         }
