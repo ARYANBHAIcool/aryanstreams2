@@ -2430,8 +2430,8 @@
                     }
                 }
 
-                // Dynamic event resolution FIRST for event IDs (m-, tim-, adil-, futx-) or explicit multi-server match lookups
-                if (!ch && (streamKey.startsWith('m-') || streamKey.startsWith('tim-') || streamKey.startsWith('adil-') || streamKey.startsWith('futx-') || (explicitSer && /psg|paris|f1|qatar/i.test(streamKey)))) {
+                // Dynamic event resolution FIRST for event IDs (m-, tim-, adil-, futx-, ppv-, *-m) or explicit multi-server match lookups
+                if (!ch && (streamKey.startsWith('m-') || streamKey.startsWith('tim-') || streamKey.startsWith('adil-') || streamKey.startsWith('futx-') || streamKey.startsWith('ppv-') || /-m$/i.test(streamKey) || (explicitSer && /psg|paris|f1|qatar/i.test(streamKey)))) {
                     resolveTrendyMatch(streamKey, serParam, function(dynamicCh) {
                         if (dynamicCh) {
                             renderChannel(dynamicCh);

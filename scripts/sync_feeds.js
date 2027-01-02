@@ -1599,6 +1599,34 @@ async function syncDynamicChannels() {
     return false;
 }
 
+async function syncPpvEvents() {
+    console.log('🔄 Syncing PPV.ms multi-sport streams...');
+    const endpoints = ['https://api.ppv.ms/api/streams', 'https://api.ppv.st/api/streams'];
+    for (const url of endpoints) {
+        try {
+            const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(8000) });
+            if (!res.ok) continue;
+            const data = await res.json();
+            if (data && Array.isArray(data.streams) && data.streams.length > 0) {
+                const eventsDir = path.join(__dirname, '..', 'data', 'events');
+                if (!fs.existsSync(eventsDir)) fs.mkdirSync(eventsDir, { recursive: true });
+                const outPath = path.join(eventsDir, 'ppv.json');
+                fs.writeFileSync(outPath, JSON.stringify({
+                    updated_at: new Date().toISOString(),
+                    source: url,
+                    streams: data.streams
+                }), 'utf8');
+                const totalStreams = data.streams.reduce((acc, c) => acc + ((c.streams && c.streams.length) || 0), 0);
+                console.log(`✅ Saved ${data.streams.length} PPV.ms categories (${totalStreams} streams) to data/events/ppv.json`);
+                return true;
+            }
+        } catch (e) {
+            console.warn(`⚠️ syncPpvEvents (${url}) error:`, e.message);
+        }
+    }
+    return false;
+}
+
 async function main() {
     const vOk = await syncVercelLive();
     const sOk = await syncSports();
@@ -1606,12 +1634,13 @@ async function main() {
     const mOk = await syncSonyM3U8();
     const tOk = await syncTrendyChannels();
     const eOk = await syncEvents();
+    const pOk = await syncPpvEvents();
     const dOk = await syncDynamicChannels();
-    if (!sOk && !wOk && !mOk && !eOk && !tOk && !dOk) {
+    if (!sOk && !wOk && !mOk && !eOk && !tOk && !pOk && !dOk) {
         console.error('❌ Failed to sync any feeds');
         process.exit(1);
     }
-    console.log('🎉 All live feeds (Sports, Willow, Sony M3U8, Trendy Master, Dynamic Channels & Own Events) successfully synchronized!');
+    console.log('🎉 All live feeds (Sports, Willow, Sony M3U8, Trendy Master, PPV.ms, Dynamic Channels & Own Events) successfully synchronized!');
 }
 
 main();

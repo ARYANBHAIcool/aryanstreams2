@@ -1,5 +1,5 @@
 {
-  "last_updated": "1/2/2027, 5:49:00 PM IST",
+  "last_updated": "1/2/2027, 6:04:45 PM IST",
   "source": "AryanStreams Official Feed",
   "events": [
     {
@@ -196,6 +196,98 @@
         "endTimeIST": "2027-01-08 01:30:04 IST"
       },
       "dashStreams": []
+    },
+    {
+      "id": "monir-1",
+      "title": "D3 T20 Vs D3 T20",
+      "slug": "d3-t20-vs-d3-t20",
+      "cat": "Cricket",
+      "status": "live",
+      "event": {
+        "name": "D3 T20 Trophy",
+        "category": "Cricket",
+        "teamA": "D3 T20",
+        "teamB": "D3 T20",
+        "startTimeIST": "02/01/2027 12:30:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "T SPORTS TV",
+          "type": "hls",
+          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
+          "key": ""
+        },
+        {
+          "title": "T SPORTS HD",
+          "type": "hls",
+          "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "id": "monir-2",
+      "title": "BBL Vs BBL",
+      "slug": "bbl-vs-bbl",
+      "cat": "Cricket",
+      "status": "live",
+      "event": {
+        "name": "Big Bash League",
+        "category": "Cricket",
+        "teamA": "BBL",
+        "teamB": "BBL",
+        "startTimeIST": "02/01/2027 02:00:00 PM"
+      },
+      "dashStreams": [
+        {
+          "title": "FOX SPORTS FHD",
+          "type": "dash",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
+          "key": "3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e"
+        },
+        {
+          "title": "TAPMAD - BDIX",
+          "type": "hls",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "key": ""
+        },
+        {
+          "title": "SERVER TV+ HD.",
+          "type": "hls",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "key": ""
+        },
+        {
+          "title": "EUROSPORT HD",
+          "type": "hls",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+          "key": ""
+        },
+        {
+          "title": "PTV SPORTS HD",
+          "type": "hls",
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "key": ""
+        },
+        {
+          "title": "TEN SPORTS HD",
+          "type": "hls",
+          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "key": ""
+        },
+        {
+          "title": "LOW QUALITY (USE VPN)",
+          "type": "hls",
+          "url": "http://193.47.62.55/hls/bbbbAAAA.m3u8",
+          "key": ""
+        },
+        {
+          "title": "WILLOW FHD",
+          "type": "dash",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+        }
+      ]
     },
     {
       "id": "amzn1.dv.gti.67c9b709-4463-4b32-b1df-2c9d87d7896d",

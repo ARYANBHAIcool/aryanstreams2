@@ -202,6 +202,9 @@
                 <button onclick="setSportFilter('american-football')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-[#121218] text-neutral-300 border border-neutral-800 hover:border-amber-500/30 hover:text-amber-200 whitespace-nowrap" data-sport="american-football">🏈 NFL</button>
                 <button onclick="setSportFilter('hockey')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-[#121218] text-neutral-300 border border-neutral-800 hover:border-amber-500/30 hover:text-amber-200 whitespace-nowrap" data-sport="hockey">🏒 Hockey</button>
                 <button onclick="setSportFilter('darts')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-[#121218] text-neutral-300 border border-neutral-800 hover:border-amber-500/30 hover:text-amber-200 whitespace-nowrap" data-sport="darts">🎯 Darts</button>
+                <button onclick="setSportFilter('tennis')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-[#121218] text-neutral-300 border border-neutral-800 hover:border-amber-500/30 hover:text-amber-200 whitespace-nowrap" data-sport="tennis">🎾 Tennis</button>
+                <button onclick="setSportFilter('rugby')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-[#121218] text-neutral-300 border border-neutral-800 hover:border-amber-500/30 hover:text-amber-200 whitespace-nowrap" data-sport="rugby">🏉 Rugby</button>
+                <button onclick="setSportFilter('afl')" class="sport-pill px-3 py-1 rounded-full font-semibold bg-[#121218] text-neutral-300 border border-neutral-800 hover:border-amber-500/30 hover:text-amber-200 whitespace-nowrap" data-sport="afl">🏉 AFL</button>
             </div>
         </div>
     </div>
@@ -345,7 +348,11 @@
             'ufc': '🥊',
             'mma': '🥊',
             'wwe': '🤼',
-            'tennis': '🎾'
+            'wrestling': '🤼',
+            'tennis': '🎾',
+            'rugby': '🏉',
+            'afl': '🏉',
+            'golf': '⛳'
         };
 
         // Old static direct embeds removed automatically — all feeds resolve dynamically
@@ -388,7 +395,8 @@
             if (Array.isArray(match.sources) && match.sources.length > 0) {
                 return match.sources;
             }
-            var primaryUrl = match.watch_url || ('https://trendy48.online/event/' + match.id);
+            var trendBase = (window.UnifiedStreams && UnifiedStreams.getActiveTrendBase) ? UnifiedStreams.getActiveTrendBase() : 'https://rigiy.st';
+            var primaryUrl = match.watch_url || (trendBase + '/event/' + match.id);
             return [{
                 index: 1,
                 name: 'Server 1',
@@ -402,7 +410,7 @@
         // Split match title into two teams
         function parseTeams(title) {
             if (!title) return { t1: 'Match', t2: 'Live' };
-            var parts = title.split(/\s+vs\.?\s+|\s+v\.?\s+|\s+-\s+/i);
+            var parts = title.split(/\s+vs\.?\s+|\s+v\.?\s+|\s+-\s+|\s+@\s+|\s+at\s+/i);
             if (parts.length >= 2) {
                 return { t1: parts[0].trim(), t2: parts[1].trim() };
             }
@@ -440,10 +448,16 @@
             if (selected === 'all') return true;
             var c = (cat || 'football').toLowerCase();
             if (selected === 'fights') {
-                return c === 'fights' || c === 'fight' || c === 'boxing' || c === 'wwe' || c === 'ufc' || c === 'mma';
+                return c === 'fights' || c === 'fight' || c === 'boxing' || c === 'wwe' || c === 'wrestling' || c === 'ufc' || c === 'mma';
             }
             if (selected === 'f1') {
                 return c === 'f1' || c === 'motor-sports' || c === 'motorsports';
+            }
+            if (selected === 'american-football') {
+                return c === 'american-football' || c === 'nfl' || c === 'ncaaf';
+            }
+            if (selected === 'basketball') {
+                return c === 'basketball' || c === 'nba' || c === 'ncaab';
             }
             return c === selected;
         }
