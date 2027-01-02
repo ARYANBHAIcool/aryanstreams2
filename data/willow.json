@@ -1,5 +1,5 @@
 {
-  "last_updated": "1/2/2027, 12:15:20 AM IST",
+  "last_updated": "1/2/2027, 12:35:18 PM IST",
   "sources_checked": 4,
   "sources_active": 3,
   "Matches": [
@@ -879,6 +879,105 @@
           "url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
           "type": "mpd",
           "drm_key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
+        }
+      ],
+      "CnpTV": {
+        "fastly_server1": "",
+        "amazon_server1": "",
+        "akamai_server1": "",
+        "cloudfront_server1": "",
+        "fastly_server2": "",
+        "amazon_server2": "",
+        "akamai_server2": "",
+        "cloudfront_server2": ""
+      },
+      "stream_url_alpha": {},
+      "stream_url_bravo": {}
+    },
+    {
+      "id": "Sydney Sixers Vs Adelaide Strikers",
+      "match_id": "Sydney Sixers Vs Adelaide Strikers",
+      "event_name": "Sydney Sixers Vs Adelaide Strikers",
+      "title": "Sydney Sixers Vs Adelaide Strikers",
+      "synopsis": "Sydney Sixers Vs Adelaide Strikers",
+      "image": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "cover_image": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "status": "LIVE",
+      "time": "03/01/2027 02:15:00 PM",
+      "sport": "Cricket",
+      "drm_key": "",
+      "streams": [
+        {
+          "name": "STREAM+ HD",
+          "url": "https://file.genoads.com/ch1.m3u8",
+          "type": "m3u8",
+          "drm_key": ""
+        }
+      ],
+      "CnpTV": {
+        "fastly_server1": "",
+        "amazon_server1": "",
+        "akamai_server1": "",
+        "cloudfront_server1": "",
+        "fastly_server2": "",
+        "amazon_server2": "",
+        "akamai_server2": "",
+        "cloudfront_server2": ""
+      },
+      "stream_url_alpha": {},
+      "stream_url_bravo": {}
+    },
+    {
+      "id": "South Africa Vs England",
+      "match_id": "South Africa Vs England",
+      "event_name": "South Africa Vs England",
+      "title": "South Africa Vs England",
+      "synopsis": "South Africa Vs England",
+      "image": "http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
+      "cover_image": "http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
+      "status": "LIVE",
+      "time": "03/01/2027 02:30:00 PM",
+      "sport": "Cricket",
+      "drm_key": "",
+      "streams": [
+        {
+          "name": "STREAM+ HD",
+          "url": "https://file.genoads.com/ch1.m3u8",
+          "type": "m3u8",
+          "drm_key": ""
+        }
+      ],
+      "CnpTV": {
+        "fastly_server1": "",
+        "amazon_server1": "",
+        "akamai_server1": "",
+        "cloudfront_server1": "",
+        "fastly_server2": "",
+        "amazon_server2": "",
+        "akamai_server2": "",
+        "cloudfront_server2": ""
+      },
+      "stream_url_alpha": {},
+      "stream_url_bravo": {}
+    },
+    {
+      "id": "India Vs Zimbabwe",
+      "match_id": "India Vs Zimbabwe",
+      "event_name": "India Vs Zimbabwe",
+      "title": "India Vs Zimbabwe",
+      "synopsis": "India Vs Zimbabwe",
+      "image": "http://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+      "cover_image": "http://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+      "status": "LIVE",
+      "time": "LIVE NOW • Bilateral Series",
+      "sport": "Cricket",
+      "drm_key": "",
+      "streams": [
+        {
+          "name": "STREAM+ HD",
+          "url": "https://file.genoads.com/ch1.m3u8",
+          "type": "m3u8",
+          "drm_key": ""
         }
       ],
       "CnpTV": {
