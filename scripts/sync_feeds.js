@@ -712,11 +712,11 @@ const CRICKET_CHANNELS = {
     },
     asports: {
         name: 'A Sports HD (Pakistan)',
-        url: 'https://pijirege.st/live-tv?ch=asports-pk'
+        url: 'https://rigiy.st/live-tv?ch=asports-pk'
     },
     tensports_pk: {
         name: 'Ten Sports PK',
-        url: 'https://pijirege.st/live-tv?ch=tensports-pk'
+        url: 'https://rigiy.st/live-tv?ch=tensports-pk'
     },
     sony_sports: {
         name: 'Sony Sports Ten 1 HD',
@@ -732,11 +732,11 @@ const CRICKET_CHANNELS = {
     },
     ptv_sports: {
         name: 'PTV Sports HD',
-        url: 'https://pijirege.st/live-tv?ch=ptvsports-pk'
+        url: 'https://rigiy.st/live-tv?ch=ptvsports-pk'
     },
     star_sports1: {
         name: 'Star Sports 1 HD',
-        url: 'https://pijirege.st/live-tv?ch=starsports1-in'
+        url: 'https://rigiy.st/live-tv?ch=starsports1-in'
     }
 };
 
@@ -1353,15 +1353,39 @@ async function syncVercelLive() {
 }
 
 async function syncTrendyChannels() {
-    console.log("🔄 Syncing Trend v2 / pijirege.st live & upcoming events...");
+    console.log("🔄 Syncing Trend v2 live & upcoming events (auto-discovering active mirror)...");
     let ok = false;
-    for (const url of ['https://pijirege.st/', 'https://rigiy.st/']) {
+    const trendyPath = path.join(__dirname, '..', 'data', 'events', 'trendy.json');
+    const candidateHosts = ['https://rigiy.st', 'https://trengdft.st', 'https://pijirege.st'];
+    if (fs.existsSync(trendyPath)) {
         try {
-            const resp = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(6000) });
+            const prev = JSON.parse(fs.readFileSync(trendyPath, 'utf8'));
+            if (prev && prev.site_base && !candidateHosts.includes(prev.site_base)) {
+                candidateHosts.unshift(prev.site_base.replace(/\/+$/, ''));
+            }
+        } catch (e) {}
+    }
+
+    for (const candidate of candidateHosts) {
+        try {
+            const resp = await fetch(candidate + '/', { redirect: 'follow', signal: AbortSignal.timeout(6000) });
             if (!resp.ok) continue;
             const html = await resp.text();
             const m = html.match(/var\s+EVENTS\s*=\s*(\{[\s\S]*?\});\s*\n/);
             if (m) {
+                const siteMatch = html.match(/var\s+SITE\s*=\s*['"]([^'"]+)['"]/i);
+                let activeSiteBase = (siteMatch && siteMatch[1]) ? siteMatch[1].replace(/\/+$/, '') : '';
+                if (!activeSiteBase) {
+                    try { activeSiteBase = new URL(resp.url).origin; } catch (e) { activeSiteBase = candidate; }
+                }
+                // Verify activeSiteBase/live-tv actually responds 200; otherwise fall back to candidate origin
+                try {
+                    const testLive = await fetch(activeSiteBase + '/live-tv?ch=willow-usa', { signal: AbortSignal.timeout(4000) });
+                    if (!testLive.ok) activeSiteBase = candidate;
+                } catch (e) {
+                    activeSiteBase = candidate;
+                }
+
                 const parsed = JSON.parse(m[1]);
                 const byDate = (parsed && parsed.byDate) || {};
                 const eventsList = [];
@@ -1380,8 +1404,7 @@ async function syncTrendyChannels() {
                                 date: Number(item.start || 0),
                                 tm: item.tm || '',
                                 isLive: String(item.tm || '').toLowerCase() === 'live' || Number(item.start || 0) === 0,
-                                watch_url: 'https://pijirege.st/event/' + encodeURIComponent(item.pathPart),
-                                mirror_url: 'https://rigiy.st/event/' + encodeURIComponent(item.pathPart)
+                                watch_url: activeSiteBase + '/event/' + encodeURIComponent(item.pathPart)
                             });
                         });
                     });
@@ -1389,18 +1412,19 @@ async function syncTrendyChannels() {
                 if (eventsList.length > 0) {
                     const eventsDir = path.join(__dirname, '..', 'data', 'events');
                     if (!fs.existsSync(eventsDir)) fs.mkdirSync(eventsDir, { recursive: true });
-                    fs.writeFileSync(path.join(eventsDir, 'trendy.json'), JSON.stringify({
+                    fs.writeFileSync(trendyPath, JSON.stringify({
                         updated_at: new Date().toISOString(),
+                        site_base: activeSiteBase,
                         total: eventsList.length,
                         events: eventsList
                     }, null, 2), 'utf8');
-                    console.log(`✅ Saved ${eventsList.length} Trend v2 events to data/events/trendy.json`);
+                    console.log(`✅ Saved ${eventsList.length} Trend v2 events (site_base=${activeSiteBase}) to data/events/trendy.json`);
                     ok = true;
                     break;
                 }
             }
         } catch (e) {
-            console.warn(`⚠️ syncTrendyChannels (${url}) error:`, e.message);
+            console.warn(`⚠️ syncTrendyChannels (${candidate}) error:`, e.message);
         }
     }
 
@@ -1414,8 +1438,8 @@ async function syncTrendyChannels() {
             channels.push({
                 slug: match[1],
                 name: match[2],
-                url: 'https://pijirege.st/live-tv?ch=' + match[1],
-                embed_url: 'https://pijirege.st/live-tv?ch=' + match[1]
+                url: 'https://rigiy.st/live-tv?ch=' + match[1],
+                embed_url: 'https://rigiy.st/live-tv?ch=' + match[1]
             });
         }
         if (channels.length > 0) {

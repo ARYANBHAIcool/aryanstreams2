@@ -1,27 +1,7 @@
 {
-  "last_updated": "1/2/2027, 12:35:21 PM IST",
+  "last_updated": "1/2/2027, 5:49:00 PM IST",
   "source": "AryanStreams Official Feed",
   "events": [
-    {
-      "id": "3420",
-      "title": "Sydney Thunder vs Perth Scorchers",
-      "slug": "Sydney-Thunder-vs-Perth-Scorchers",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Big Bash League",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "teamA": "Sydney Thunder",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-        "teamB": "Perth Scorchers",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187735/image",
-        "startTimeIST": "2027-01-02 13:45:00 IST",
-        "endTimeIST": "2027-01-02 17:45:00 IST"
-      },
-      "dashStreams": []
-    },
     {
       "id": "3417",
       "title": "D3 T20 Trophy",
@@ -216,98 +196,6 @@
         "endTimeIST": "2027-01-08 01:30:04 IST"
       },
       "dashStreams": []
-    },
-    {
-      "id": "monir-3",
-      "title": "D3 T20 Vs D3 T20",
-      "slug": "d3-t20-vs-d3-t20",
-      "cat": "Cricket",
-      "status": "live",
-      "event": {
-        "name": "D3 T20 Trophy",
-        "category": "Cricket",
-        "teamA": "D3 T20",
-        "teamB": "D3 T20",
-        "startTimeIST": "02/01/2027 12:30:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "T SPORTS TV",
-          "type": "hls",
-          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
-          "key": ""
-        },
-        {
-          "title": "T SPORTS HD",
-          "type": "hls",
-          "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "id": "monir-6",
-      "title": "BBL Vs BBL",
-      "slug": "bbl-vs-bbl",
-      "cat": "Cricket",
-      "status": "live",
-      "event": {
-        "name": "Big Bash League",
-        "category": "Cricket",
-        "teamA": "BBL",
-        "teamB": "BBL",
-        "startTimeIST": "02/01/2027 02:00:00 PM"
-      },
-      "dashStreams": [
-        {
-          "title": "WILLOW FHD",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd",
-          "key": "9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831"
-        },
-        {
-          "title": "FOX SPORTS FHD",
-          "type": "dash",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
-          "key": "3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e"
-        },
-        {
-          "title": "SERVER TV+ HD.",
-          "type": "hls",
-          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "key": ""
-        },
-        {
-          "title": "WILLOW ALT",
-          "type": "dash",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd",
-          "key": "9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831"
-        },
-        {
-          "title": "LOW QUALITY (USE VPN)",
-          "type": "hls",
-          "url": "http://193.47.62.50/hls/SSSSAA.m3u8",
-          "key": ""
-        },
-        {
-          "title": "FANCODE FHD",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "title": "FANCODE FHD 2",
-          "type": "dash",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-        },
-        {
-          "title": "EUROSPORTS FHD",
-          "type": "dash",
-          "url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
-          "key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
-        }
-      ]
     },
     {
       "id": "amzn1.dv.gti.67c9b709-4463-4b32-b1df-2c9d87d7896d",

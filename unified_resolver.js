@@ -284,12 +284,25 @@
 
     var cachedTimChannelMap = null;
     var cachedTimChannelPromise = null;
-    var UNIFIED_CACHE_KEY = 'asop_unified_cache_v5';
+    var activeTrendBase = 'https://rigiy.st';
+    var TREND_MIRRORS = ['https://rigiy.st', 'https://trengdft.st'];
+    var UNIFIED_CACHE_KEY = 'asop_unified_cache_v6';
     var UNIFIED_CACHE_TTL_MS = 45 * 1000;
 
-    function parsePijiregeEventsFromHtml(html) {
+    function rewriteTrendHost(url, preferredBase) {
+        var base = (preferredBase || activeTrendBase || 'https://rigiy.st').replace(/\/+$/, '');
+        if (!url) return url;
+        return String(url).replace(/^https?:\/\/(?:pijirege\.st|trend48\.st|trend8\.st|trendy48\.online|trendy48\.site)/i, base);
+    }
+
+    function parsePijiregeEventsFromHtml(html, fallbackOrigin) {
         var list = [];
         if (!html) return list;
+        var siteM = html.match(/var\s+SITE\s*=\s*['"]([^'"]+)['"]/i);
+        var discoveredBase = (siteM && siteM[1]) ? siteM[1].replace(/\/+$/, '') : (fallbackOrigin || activeTrendBase);
+        if (discoveredBase && !/pijirege\.st|trendy48\.online/i.test(discoveredBase)) {
+            activeTrendBase = discoveredBase;
+        }
         var m = html.match(/var\s+EVENTS\s*=\s*(\{[\s\S]*?\});\s*\n/);
         if (!m) return list;
         try {
@@ -309,8 +322,7 @@
                             date: Number(item.start || 0),
                             tm: item.tm || '',
                             isLive: String(item.tm || '').toLowerCase() === 'live' || Number(item.start || 0) === 0,
-                            watch_url: 'https://pijirege.st/event/' + encodeURIComponent(item.pathPart),
-                            mirror_url: 'https://rigiy.st/event/' + encodeURIComponent(item.pathPart)
+                            watch_url: activeTrendBase + '/event/' + encodeURIComponent(item.pathPart)
                         });
                     });
                 });
@@ -320,15 +332,24 @@
     }
 
     function fetchTrendyEvents(basePrefix, signal) {
-        var proxyPijirege = 'https://aryan-sony.pages.dev/api/proxy?url=' + encodeURIComponent('https://pijirege.st/');
-        var pLive = fetch(proxyPijirege, { signal: signal }).then(function (r) {
+        var pSynced = fetchJsonWithTimeout(basePrefix + 'data/events/trendy.json?_=' + Date.now(), 2500, { events: [] }, signal)
+            .then(function (d) {
+                if (d && d.site_base && !/pijirege\.st|trendy48\.online/i.test(d.site_base)) {
+                    activeTrendBase = String(d.site_base).replace(/\/+$/, '');
+                }
+                var evs = (d && Array.isArray(d.events)) ? d.events : [];
+                return evs.map(function (ev) {
+                    if (ev && ev.watch_url) ev.watch_url = rewriteTrendHost(ev.watch_url, activeTrendBase);
+                    return ev;
+                });
+            });
+
+        var proxyBase = 'https://aryan-sony.pages.dev/api/proxy?url=';
+        var pLive = fetch(proxyBase + encodeURIComponent(activeTrendBase + '/'), { signal: signal }).then(function (r) {
             return r.ok ? r.text() : '';
         }).then(function (html) {
-            return parsePijiregeEventsFromHtml(html);
+            return parsePijiregeEventsFromHtml(html, activeTrendBase);
         }).catch(function () { return []; });
-
-        var pSynced = fetchJsonWithTimeout(basePrefix + 'data/events/trendy.json?_=' + Date.now(), 2500, { events: [] }, signal)
-            .then(function (d) { return (d && Array.isArray(d.events)) ? d.events : []; });
 
         return Promise.all([pLive, pSynced]).then(function (res) {
             return (res[0] && res[0].length > 0) ? res[0] : (res[1] || []);
@@ -415,15 +436,12 @@
             return Promise.resolve(cachedTimChannelMap);
         }
         if (cachedTimChannelPromise) return cachedTimChannelPromise;
-        cachedTimChannelPromise = fetchJsonWithTimeout('https://tim-streams.com/api/channels', 1200, null, signal)
-            .then(function (data) {
-                var map = buildTimChannelMap(data && data.channels);
-                if (Object.keys(map).length > 0) {
-                    cachedTimChannelMap = map;
-                } else {
-                    cachedTimChannelPromise = null;
+        cachedTimChannelPromise = fetchJsonWithTimeout('data/events/trendy.json?_=' + Date.now(), 1500, null, signal)
+            .then(function (d) {
+                if (d && d.site_base && !/pijirege\.st|trendy48\.online/i.test(d.site_base)) {
+                    activeTrendBase = String(d.site_base).replace(/\/+$/, '');
                 }
-                return map;
+                return {};
             });
         return cachedTimChannelPromise;
     }
@@ -433,7 +451,7 @@
         var cleanSlug = slug.toLowerCase().trim();
         var timKey = SLUG_TO_TIM_CHANNEL[cleanSlug] || cleanSlug;
         if (timMap && timMap[timKey]) return timMap[timKey];
-        return 'https://pijirege.st/live-tv?ch=' + cleanSlug;
+        return activeTrendBase + '/live-tv?ch=' + cleanSlug;
     }
 
     function refreshChannelUrl(url, timMap, streamKey) {
@@ -441,7 +459,7 @@
         var timKey = STREAMKEY_TO_TIM_CHANNEL[kLower];
         if (timKey && timMap && timMap[timKey]) return timMap[timKey];
         if (!url) return url;
-        var m = url.match(/(?:pijirege\.st\/live-tv\?ch=|trend48\.st\/live-tv\?ch=|trend8\.st\/live-tv\?ch=|trendy48\.site\/embed\/)([a-z0-9\-_]+)/i);
+        var m = url.match(/(?:rigiy\.st\/live-tv\?ch=|pijirege\.st\/live-tv\?ch=|trend48\.st\/live-tv\?ch=|trend8\.st\/live-tv\?ch=|trendy48\.site\/embed\/)([a-z0-9\-_]+)/i);
         if (m && m[1]) {
             var resolved = resolveChannelBySlug(m[1], timMap);
             if (resolved) return resolved;
@@ -450,9 +468,9 @@
             var fallbackSlug = Object.keys(STATIC_CHANNEL_FALLBACKS).find(function (k) {
                 return STATIC_CHANNEL_FALLBACKS[k] === url;
             });
-            if (fallbackSlug) return 'https://pijirege.st/live-tv?ch=' + fallbackSlug;
+            if (fallbackSlug) return activeTrendBase + '/live-tv?ch=' + fallbackSlug;
         }
-        return url;
+        return rewriteTrendHost(url, activeTrendBase);
     }
 
     function normalizeAscii(str) {
@@ -600,7 +618,7 @@
         var cat = (m.category || 'football').toLowerCase();
         var eventSlug = m.id || '';
 
-        var pUrl = m.watch_url || ('https://pijirege.st/event/' + eventSlug);
+        var pUrl = rewriteTrendHost(m.watch_url, activeTrendBase) || (activeTrendBase + '/event/' + eventSlug);
         servers.push({
             index: 1,
             name: 'Server 1',
@@ -610,15 +628,18 @@
             playerUrl: pUrl
         });
 
-        var webUrl = m.mirror_url || ('https://rigiy.st/event/' + eventSlug);
-        servers.push({
-            index: 2,
-            name: 'Server 2',
-            detail: 'Trendy48 Mirror',
-            type: 'iframe',
-            url: webUrl,
-            playerUrl: webUrl
-        });
+        var mirrorHost = (TREND_MIRRORS.find(function (h) { return h !== activeTrendBase; }) || 'https://trengdft.st');
+        var webUrl = rewriteTrendHost(m.mirror_url, mirrorHost) || (mirrorHost + '/event/' + eventSlug);
+        if (webUrl !== pUrl && mirrorHost.indexOf('trengdft') === -1) {
+            servers.push({
+                index: 2,
+                name: 'Server 2',
+                detail: 'Trendy48 Mirror',
+                type: 'iframe',
+                url: webUrl,
+                playerUrl: webUrl
+            });
+        }
 
         function addMasterChannel(detail, chSlug) {
             var chUrl = resolveChannelBySlug(chSlug, timMap);
@@ -924,10 +945,19 @@
                 });
             });
 
-            // 5. Drop any expired or sourceless matches and finalize sequential server numbers
+            // 5. Prioritize Direct DASH / HLS feeds ahead of external iframe embeds, drop expired, and number sequentially
             unified = unified.filter(function (m) {
                 if (!m || !Array.isArray(m.sources) || m.sources.length === 0) return false;
                 if (isMatchExpired(m, 0, false, m.category, now)) return false;
+                m.sources.sort(function (a, b) {
+                    var rank = function (s) {
+                        if (s.type === 'dash') return 0;
+                        if (s.type === 'hls' && !s.isFutx) return 1;
+                        if (s.isFutx) return 2;
+                        return 3;
+                    };
+                    return rank(a) - rank(b);
+                });
                 m.sources.forEach(function (s, idx) {
                     s.index = idx + 1;
                     s.name = 'Server ' + (idx + 1);
